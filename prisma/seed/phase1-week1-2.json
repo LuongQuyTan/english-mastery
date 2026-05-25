@@ -1,0 +1,1186 @@
+[
+  {
+    "id": "w01-d01",
+    "week": 1,
+    "day": 1,
+    "order": 1,
+    "title": "Mô tả việc team đang làm và thói quen team (do vs am doing)",
+    "technicalName": "Present Simple vs Present Continuous",
+    "estimatedMinutes": 25,
+    "conceptMd": "Hai thì này diễn đạt **2 ý khác hẳn nhau** dù cùng nói về \"hiện tại\".\n\n**Present Simple** (V / V-s) → việc lặp lại, thói quen, sự thật chung:\n\n- *Our team **deploys** every Friday.* (việc lặp đi lặp lại)\n- *I **work** with 3 enterprise clients.* (sự thật về hiện tại)\n\n**Present Continuous** (am/is/are + V-ing) → việc đang diễn ra ngay bây giờ hoặc trong giai đoạn này:\n\n- *We **are testing** the new feature.* (đang làm, chưa xong)\n- *I **am leading** the Q4 migration this month.* (giai đoạn hiện tại)\n\n**3 tín hiệu nhận biết nhanh:**\n\n- \"usually, often, always, every day, every sprint\" → Simple\n- \"now, right now, at the moment, currently\" → Continuous\n- \"this week / this month / this sprint\" → thường là Continuous (giai đoạn đang diễn ra)\n\nKhi báo cáo cho client: dùng **Simple** cho quy trình/cách làm việc thường xuyên, dùng **Continuous** cho task đang chạy trong sprint.\n\n(tên kỹ thuật: Present Simple vs Present Continuous — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "Sarah ___ on the API integration this sprint.",
+        "options": ["works", "is working", "work", "worked"],
+        "correctAnswer": 1,
+        "explanation": "'this sprint' = giai đoạn hiện tại đang diễn ra → Present Continuous (is working)."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Our team ___ a standup at 9:30 every morning.",
+        "options": ["is having", "has", "have", "had"],
+        "correctAnswer": 1,
+        "explanation": "'every morning' = thói quen lặp lại → Present Simple. 'Team' (collective noun) ở văn bản business thường được coi là singular → 'has'."
+      },
+      {
+        "id": "r3",
+        "type": "multiple-choice",
+        "question": "Câu nào phù hợp để báo cáo cho client về task team đang triển khai tuần này?",
+        "options": [
+          "We deploy the payment service.",
+          "We are deploying the payment service.",
+          "We deployed the payment service.",
+          "We will deploy the payment service."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Task đang được làm trong giai đoạn hiện tại (tuần này) → Present Continuous."
+      },
+      {
+        "id": "r4",
+        "type": "fill-in-blank",
+        "question": "I usually ___ PRs in the morning, but today I ___ on the new feature spec instead.",
+        "options": [
+          "review / am focusing",
+          "am reviewing / focus",
+          "review / focus",
+          "am reviewing / am focusing"
+        ],
+        "correctAnswer": 0,
+        "explanation": "'usually' → Present Simple (review). 'today...instead' = đang làm khác thường lệ → Present Continuous (am focusing)."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Câu nào sai về mặt ngữ pháp?",
+        "options": [
+          "I am knowing the client well.",
+          "I know the client well.",
+          "I work with this client.",
+          "I am working on this proposal."
+        ],
+        "correctAnswer": 0,
+        "explanation": "'Know' là state verb (diễn tả trạng thái, không phải hành động) — không dùng dạng Continuous. Sẽ học chi tiết ở Day 2."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "Marketing team ___ a new campaign this month.",
+        "options": ["launches", "is launching", "launch", "launched"],
+        "correctAnswer": 1,
+        "explanation": "'this month' = giai đoạn hiện tại đang diễn ra → Present Continuous (is launching)."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 câu mô tả quy trình standup hằng ngày của team bạn cho 1 client mới onboard (dùng Present Simple).",
+        "sampleAnswer": "Our engineering team holds a daily standup at 9:30 AM where each member shares yesterday's progress, today's plan, and any blockers.",
+        "evaluationCriteria": [
+          "Dùng Present Simple đúng cấu trúc (V hoặc V-s tùy chủ ngữ)",
+          "Có context cụ thể về quy trình (thời gian, nội dung), không nói chung chung",
+          "Tone professional, phù hợp gửi client mới"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 câu báo cáo cho client về 1 task mà team bạn đang triển khai trong sprint hiện tại (dùng Present Continuous).",
+        "sampleAnswer": "Our team is currently integrating the third-party payment gateway, and we expect to finish API testing by end of week.",
+        "evaluationCriteria": [
+          "Dùng Present Continuous đúng cấu trúc (am/is/are + V-ing)",
+          "Đề cập đến task cụ thể đang diễn ra, không phải task tương lai hay đã xong",
+          "Có thêm thông tin context (timeline / scope) để client hiểu trạng thái"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 1 câu kết hợp **cả Present Simple và Present Continuous**: nói về quy trình team thường làm + việc đặc biệt đang làm trong sprint này.",
+        "sampleAnswer": "We deploy to production every Wednesday, but this sprint we are running an additional Friday deployment to clear the feature backlog before the client demo.",
+        "evaluationCriteria": [
+          "Câu chứa cả Simple (quy trình thường) và Continuous (việc đang làm)",
+          "2 vế có sự đối lập rõ ràng (thường lệ vs đặc biệt)",
+          "Lý do dùng Continuous rõ ràng (gắn với sprint/giai đoạn cụ thể)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w01-d02",
+    "week": 1,
+    "day": 2,
+    "order": 2,
+    "title": "Động từ chỉ trạng thái không dùng -ing (know, need, prefer)",
+    "technicalName": "State Verbs (Stative Verbs)",
+    "estimatedMinutes": 25,
+    "conceptMd": "Một số động từ chỉ **trạng thái, cảm xúc, suy nghĩ, sở hữu** — không phải hành động — KHÔNG dùng dạng Continuous.\n\n**4 nhóm state verbs phổ biến:**\n\n1. **Mental state:** know, believe, understand, remember, forget, think (= opinion), realize\n2. **Feelings:** love, hate, like, prefer, want, need\n3. **Possession:** have (= own), own, belong to\n4. **Sense (involuntary):** see, hear, smell, taste, seem, appear\n\n**Ví dụ trong context client:**\n\n- ❌ *I am knowing the requirements.* → ✅ *I know the requirements.*\n- ❌ *We are needing more information.* → ✅ *We need more information.*\n- ❌ *The client is preferring option B.* → ✅ *The client prefers option B.*\n\n**Cẩn thận: vài động từ có 2 nghĩa** — nghĩa 'state' không Continuous, nghĩa 'action' thì OK:\n\n- *I **think** it's a good idea.* (opinion) vs *I **am thinking** about it.* (process)\n- *We **have** 3 clients.* (own) vs *We **are having** a meeting.* (experiencing)\n\nKhi báo cáo client, nếu diễn đạt **opinion, knowledge, need, preference** — luôn dùng Simple.\n\n(tên kỹ thuật: State Verbs — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "I ___ the client expects the demo on Friday.",
+        "options": ["am believing", "believe", "am understanding", "am thinking"],
+        "correctAnswer": 1,
+        "explanation": "'believe' là state verb (opinion) → không dùng Continuous."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Câu nào SAI trong email gửi client?",
+        "options": [
+          "We are reviewing your proposal.",
+          "We are needing your approval.",
+          "We are preparing the contract.",
+          "We are waiting for feedback."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'need' là state verb → phải dùng 'We need your approval' (Simple). 3 câu kia dùng action verb nên Continuous đúng."
+      },
+      {
+        "id": "r3",
+        "type": "multiple-choice",
+        "question": "'Have' có 2 nghĩa — câu nào dùng đúng?",
+        "options": [
+          "We are having 5 enterprise clients.",
+          "We have 5 enterprise clients.",
+          "I am having an opinion on this.",
+          "I am understanding the issue now."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Have' nghĩa sở hữu = state, không dùng Continuous. (Have nghĩa 'experiencing' như 'having a meeting' thì OK.)"
+      },
+      {
+        "id": "r4",
+        "type": "fill-in-blank",
+        "question": "I ___ the deadline is tight. Let me ___ about how to compress the timeline.",
+        "options": [
+          "think / think",
+          "am thinking / think",
+          "think / am thinking",
+          "am thinking / am thinking"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Vế 1: think = opinion → Simple. Vế 2: think = process (đang xử lý suy nghĩ) → Continuous OK."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Client hỏi 'Do you understand the scope?'. Câu trả lời nào tự nhiên nhất?",
+        "options": [
+          "Yes, I am understanding it.",
+          "Yes, I understand it.",
+          "Yes, I am understand it.",
+          "Yes, I understanding it."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'understand' là state verb → luôn dùng Simple."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "The client ___ option A, but our PM ___ currently ___ the trade-offs with the engineering team.",
+        "options": [
+          "prefers / is / discussing",
+          "is preferring / / discusses",
+          "prefers / / discusses",
+          "is preferring / is / discussing"
+        ],
+        "correctAnswer": 0,
+        "explanation": "'prefer' = state → Simple. 'discuss' = action + 'currently' = đang làm → Continuous (is discussing)."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 câu báo cáo cho client về 1 requirement mà bạn đã hiểu rõ (dùng understand, know, hoặc be aware of).",
+        "sampleAnswer": "I fully understand the constraints around the Q4 deadline and have already aligned the engineering team on the priority order for the remaining features.",
+        "evaluationCriteria": [
+          "Dùng đúng state verb ở dạng Simple (không -ing)",
+          "Câu mô tả understanding/knowledge cụ thể về 1 requirement",
+          "Có thêm hành động/cam kết tiếp theo cho client thấy mình proactive"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 câu push-back lịch sự với client (dùng 'we need' hoặc 'we believe' — KHÔNG dùng 'we are needing').",
+        "sampleAnswer": "We believe shipping all 3 features by Friday is not realistic, and we need at least one additional sprint to deliver them at the quality bar we agreed on.",
+        "evaluationCriteria": [
+          "Dùng state verb (need / believe) ở Simple",
+          "Tone lịch sự nhưng rõ ràng (không vòng vo, không gay gắt)",
+          "Có giải pháp/đề xuất kèm theo (không chỉ từ chối)"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 1 câu trong đó dùng 'have' theo cả 2 nghĩa khác nhau (sở hữu = Simple, trải nghiệm = có thể Continuous).",
+        "sampleAnswer": "Our team has a strict code review policy, and right now we are having a workshop with the new hires to walk them through the process step by step.",
+        "evaluationCriteria": [
+          "Vế 1: have = own/possess → Simple (has/have)",
+          "Vế 2: have = experience/conduct (meeting, workshop) → Continuous OK",
+          "Câu liên kết tự nhiên, không khiên cưỡng"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w01-d03",
+    "week": 1,
+    "day": 3,
+    "order": 3,
+    "title": "Diễn đạt thói quen khó chịu hoặc nổi bật (be always doing)",
+    "technicalName": "Present Continuous with 'always'",
+    "estimatedMinutes": 25,
+    "conceptMd": "Bình thường 'always' đi với Present Simple. Nhưng khi muốn diễn đạt **thói quen lặp lại tới mức khó chịu, bất thường, hoặc nổi bật** — dùng `am/is/are + always + V-ing`.\n\n**3 use case thực tế:**\n\n1. **Complaint nhẹ nhàng:**\n   - *The client **is always changing** the requirements at the last minute.* (than phiền)\n   - *Our staging environment **is always going** down on Friday afternoons.* (frustration)\n\n2. **Thói quen positive đáng chú ý:**\n   - *Sarah **is always finding** edge cases in our PRs.* (khen)\n   - *The new hire **is always asking** great questions.* (ấn tượng tốt)\n\n3. **Xu hướng đang thay đổi:**\n   - *We **are constantly evolving** our deployment process.*\n\n**Khác biệt với 'always' + Simple:**\n\n- *Sarah **always reviews** PRs.* (sự thật trung tính)\n- *Sarah **is always reviewing** PRs.* (nhấn mạnh: tới mức ai cũng để ý)\n\nTrong business context, dùng pattern này khi muốn **gửi tín hiệu cảm xúc** mà không nói thẳng — phù hợp diplomatic communication.\n\n(tên kỹ thuật: Present Continuous with 'always' — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "Câu nào diễn đạt complaint nhẹ về client?",
+        "options": [
+          "The client always reviews our deliverables carefully.",
+          "The client is always pushing back on our estimates.",
+          "The client always responds within 24 hours.",
+          "The client reviews our work on Fridays."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'is always pushing back' = lặp lại tới mức khó chịu (complaint). Các câu khác là sự thật trung tính."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "So sánh: 'Our CI pipeline always fails on integration tests.' vs 'Our CI pipeline is always failing on integration tests.'",
+        "options": [
+          "Nghĩa giống hệt nhau",
+          "Câu 1 = sự thật trung tính, câu 2 = frustration",
+          "Câu 1 = quá khứ, câu 2 = hiện tại",
+          "Câu 2 sai ngữ pháp"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Câu 1: chỉ nêu sự kiện. Câu 2: nhấn mạnh cảm xúc bực bội về việc lặp lại."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "The QA team ___ creative ways to break the app — and that's actually great for product quality.",
+        "options": ["always finds", "is always finding", "always found", "always find"],
+        "correctAnswer": 1,
+        "explanation": "Context 'creative ways' + 'great for quality' = nhấn mạnh thói quen tốt đáng chú ý → Continuous với always."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Trong daily standup, câu nào diễn đạt complain nhẹ về staging unstable tốt nhất?",
+        "options": [
+          "Staging always crashes.",
+          "Staging is always crashing this sprint.",
+          "Staging crashed.",
+          "Staging will crash."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'is always crashing this sprint' = vừa nhấn frustration vừa có context giai đoạn. Câu A quá flat, thiếu emotion."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Câu nào tự nhiên nhất khi khen ngợi 1 teammate?",
+        "options": [
+          "Alex is always asking for clarifications upfront — it really helps the team align early.",
+          "Alex always ask for clarification upfront.",
+          "Alex always is asking for clarifications upfront.",
+          "Alex is asking always for clarifications upfront."
+        ],
+        "correctAnswer": 0,
+        "explanation": "Cấu trúc đúng: am/is/are + always + V-ing. Câu B sai SV agreement, C và D sai word order."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "Viết câu complain professional: The client ___ the scope mid-sprint, which makes estimation difficult.",
+        "options": ["always changes", "is always changing", "always changed", "always change"],
+        "correctAnswer": 1,
+        "explanation": "Diễn đạt frustration nhẹ về pattern lặp lại → Present Continuous với always."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 câu complain nhẹ (KHÔNG gay gắt) về 1 thói quen của client hoặc team mà bạn thấy phiền (dùng be always + V-ing).",
+        "sampleAnswer": "The client is always requesting last-minute changes the day before each release, which puts unnecessary pressure on the QA team and pushes our delivery into the weekend.",
+        "evaluationCriteria": [
+          "Cấu trúc be + always + V-ing chính xác",
+          "Tone diplomatic — không gay gắt, không trách móc trực diện",
+          "Có nêu hệ quả/impact cụ thể (để feedback có tính constructive)"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 câu khen ngợi pattern tích cực của 1 teammate (dùng be always + V-ing).",
+        "sampleAnswer": "Mai is always volunteering to mentor junior developers during onboarding, and the whole team benefits from her knowledge-sharing sessions every other Friday.",
+        "evaluationCriteria": [
+          "Cấu trúc be + always + V-ing chính xác",
+          "Mô tả 1 pattern hành vi cụ thể (không khen chung chung)",
+          "Có nêu lý do tại sao đáng khen / impact tới team"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 2 câu liên tiếp cùng chủ ngữ: câu 1 dùng 'always' + Simple (sự thật trung tính), câu 2 dùng 'always' + Continuous (nhấn mạnh cảm xúc).",
+        "sampleAnswer": "Our deployment script always runs on Wednesday at 3 PM as part of the release calendar. But lately it is always failing on the database migration step — we need to investigate the root cause this sprint.",
+        "evaluationCriteria": [
+          "Câu 1: 'always' + Simple, mang nghĩa trung tính / sự thật",
+          "Câu 2: be + always + V-ing, mang nghĩa emotional emphasis",
+          "2 câu có liên kết logic (cùng topic, flow tự nhiên)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w01-d04",
+    "week": 1,
+    "day": 4,
+    "order": 4,
+    "title": "Chủ ngữ tập thể và số nhiều đặc biệt (team, data, criteria)",
+    "technicalName": "Subject-Verb Agreement Traps",
+    "estimatedMinutes": 25,
+    "conceptMd": "Trong context business, vài chủ ngữ hay gây nhầm lẫn — quyết định dùng V (số ít) hay V-s (số nhiều).\n\n**1. Collective nouns (team, staff, management, committee):**\n- US English: thường coi là **singular** → *'The team **is** shipping.'*\n- UK English: có thể plural nếu nhấn cá nhân → *'The team **are** discussing.'*\n- **Trong client communication (default US):** dùng singular cho an toàn.\n\n**2. Latin-origin plurals — dễ nhầm:**\n- *Data* — kỹ thuật là plural nhưng business chấp nhận singular: *'The data **shows**...'* OK\n- *Criteria* — plural (singular: criterion). Đúng: *'These criteria **are**...'*\n- *Media* — plural. *'The media **are** covering this story.'*\n- *Analyses* — plural (singular: analysis).\n\n**3. 'Each' / 'every' / 'either...or':**\n- *'Each engineer **has** their own laptop.'* (each → singular)\n- *'Every PR **requires** review.'* (every → singular)\n- *'Either Alex or Mai **is** leading the call.'* (verb match noun gần)\n\n**4. Phần trăm / số đo:**\n- *'80% of the team **is** remote.'* (group = singular)\n- *'80% of engineers **are** remote.'* (countable plural)\n\n(tên kỹ thuật: Subject-Verb Agreement — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "Email cho client (US English): câu nào tự nhiên nhất?",
+        "options": [
+          "The engineering team are working on the integration.",
+          "The engineering team is working on the integration.",
+          "The engineering teams is working on the integration.",
+          "The engineering team be working on the integration."
+        ],
+        "correctAnswer": 1,
+        "explanation": "US English: collective noun (team) → singular verb (is)."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Câu nào SAI về Latin plurals?",
+        "options": [
+          "These criteria are clearly defined.",
+          "The data shows a strong trend.",
+          "Our analysis suggest a new approach.",
+          "The media are covering the launch."
+        ],
+        "correctAnswer": 2,
+        "explanation": "'Analysis' (singular) → 'suggests'. Hoặc dùng 'analyses' (plural) → 'suggest'."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "Each engineer ___ access to the staging environment via the VPN.",
+        "options": ["have", "has", "are having", "having"],
+        "correctAnswer": 1,
+        "explanation": "'Each' → singular → 'has'."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Câu báo cáo client nào đúng?",
+        "options": [
+          "Either Mai or Alex are owning the deployment this week.",
+          "Either Mai or Alex is owning the deployment this week.",
+          "Either Mai or Alex own the deployment this week.",
+          "Either Mai or Alex be owning the deployment this week."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Either...or: verb match noun gần nhất (Alex = singular) → is."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Trong product spec, câu nào về criteria đúng?",
+        "options": [
+          "The acceptance criteria is documented in Notion.",
+          "The acceptance criteria are documented in Notion.",
+          "The acceptance criterions are documented in Notion.",
+          "Acceptance criteria is documented in Notion."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Criteria' là plural (singular: criterion) → 'are'."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "60% of our backend traffic ___ from mobile clients.",
+        "options": ["come", "comes", "are coming", "is coming"],
+        "correctAnswer": 1,
+        "explanation": "60% of traffic = uncountable (traffic) → singular → 'comes'. Nếu là '60% of users' thì plural."
+      },
+      {
+        "id": "r7",
+        "type": "multiple-choice",
+        "question": "Câu nào tốt nhất cho status report?",
+        "options": [
+          "The management is reviewing the proposal.",
+          "The managements is reviewing the proposal.",
+          "The management are reviewing the proposal.",
+          "The management reviewing the proposal."
+        ],
+        "correctAnswer": 0,
+        "explanation": "US default: 'management' (collective noun) → singular → 'is'."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 câu báo cáo sprint cho client, chủ ngữ là 'our team' (chú ý SV agreement, dùng US English).",
+        "sampleAnswer": "Our team is on track to complete the dashboard redesign by end of sprint, and we have already merged 7 of the 10 planned PRs into the main branch.",
+        "evaluationCriteria": [
+          "Verb sau 'our team' là singular (is, has) — US English default",
+          "Có thông tin cụ thể về tiến độ (số liệu hoặc deliverable)",
+          "Câu có sự kết nối logic giữa các vế (and, but, so)"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 câu phân tích insight từ data sản phẩm, dùng cả 'data' và 'criteria' đúng SV agreement.",
+        "sampleAnswer": "The data shows that 75% of users abandon the onboarding flow at step 3, and the success criteria we defined last quarter are clearly not being met.",
+        "evaluationCriteria": [
+          "'data shows' (business chấp nhận data là singular)",
+          "'criteria are' (criteria là plural)",
+          "Có thông tin định lượng cụ thể (% hoặc số) để insight có giá trị"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 1 câu khi assign owner cho task, dùng cấu trúc 'either...or' hoặc 'each' (chú ý SV agreement).",
+        "sampleAnswer": "Each team lead is responsible for posting weekly progress updates in the shared Slack channel, and either Nam or I will compile them into the client report every Friday.",
+        "evaluationCriteria": [
+          "Cấu trúc each / either...or dùng verb singular đúng",
+          "Có ownership rõ ràng (ai làm gì, khi nào)",
+          "Câu rõ ràng, không mơ hồ về trách nhiệm"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w01-d05",
+    "week": 1,
+    "day": 5,
+    "order": 5,
+    "title": "Tổng hợp Present — viết email status gửi client (rewriting)",
+    "technicalName": "Present Tense Review",
+    "estimatedMinutes": 30,
+    "conceptMd": "Tuần này bạn đã học 4 khía cạnh của Present Simple & Continuous. Tổng kết để áp dụng vào client communication.\n\n**Decision tree khi viết email cho client:**\n\n1. **Quy trình team / cách làm việc đều đặn** → Present Simple\n   - *Our standups happen at 9:30 AM every weekday.*\n\n2. **Task đang triển khai trong sprint hiện tại** → Present Continuous\n   - *We are currently integrating the new payment provider.*\n\n3. **State (know, understand, need, prefer)** → luôn Present Simple\n   - *We understand your priorities for Q4.*\n\n4. **Complain nhẹ / khen pattern nổi bật** → be always + V-ing\n   - *The QA team is always finding edge cases we missed.*\n\n5. **Collective subject (team, management)** → singular verb (US English)\n   - *Our team is on track.*\n\n**Common mistakes trong client emails:**\n\n- ❌ *We are needing more info.* → ✅ *We need more info.*\n- ❌ *The team are working.* (UK) → ✅ *The team is working.* (US default)\n- ❌ *We always are pushing updates.* → ✅ *We are always pushing updates.*\n\nTuần này luyện rewrite — biến email vụng thành email professional.\n\n(tên kỹ thuật: Present Tense Review — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "Email gửi client có 1 lỗi — câu nào sai?",
+        "options": [
+          "Our team is working on the migration this week.",
+          "We are needing your sign-off by Friday.",
+          "The QA team always finds critical bugs early.",
+          "I understand the urgency of this request."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'need' là state verb → 'We need your sign-off' (Simple). Các câu khác đúng."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Rewrite câu: 'We are launching a new feature next month, the team are very excited.'",
+        "options": [
+          "We are launching a new feature next month, and the team is very excited.",
+          "We launch a new feature next month, and the team are excited.",
+          "We are launching a new feature next month, the teams are excited.",
+          "We launching a new feature next month, the team are excited."
+        ],
+        "correctAnswer": 0,
+        "explanation": "Lỗi gốc: 'team are' → US default 'team is'. Thêm 'and' để nối 2 mệnh đề."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "Our engineering team ___ features bi-weekly. This sprint, we ___ on performance improvements.",
+        "options": [
+          "release / focus",
+          "releases / are focusing",
+          "is releasing / focus",
+          "releases / focuses"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Team = singular → 'releases' (Simple, quy trình). 'This sprint' = giai đoạn → 'are focusing' (Continuous, chủ ngữ 'we')."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Câu nào báo cáo project status TỐT NHẤT?",
+        "options": [
+          "Currently we have 3 features in development. Each engineer working on one. We are needing more QA support.",
+          "Currently we have 3 features in development. Each engineer is working on one. We need more QA support.",
+          "Currently we are having 3 features in development. Each engineer is working on one. We are needing more QA support.",
+          "Currently we have 3 features in development. Each engineer work on one. We need more QA support."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'have' = state (Simple). 'each engineer is working' = action đang diễn ra. 'need' = state (Simple)."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Câu nào diplomatic nhất khi complain nhẹ về client?",
+        "options": [
+          "You always change requirements late.",
+          "The requirements are always changing close to release.",
+          "You are always changing the requirements.",
+          "Requirements always change here."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Câu B dùng passive subject (requirements) + Continuous với always → tránh 'đổ lỗi' trực diện. Câu C đúng grammar nhưng trực diện hơn."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "Sarah and Nam ___ feature teams this quarter. Each team ___ 4 engineers.",
+        "options": [
+          "both lead / has",
+          "both leads / have",
+          "are both leading / has",
+          "are both leading / have"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Quý này = giai đoạn → Continuous (are leading). 'Each team' = singular → 'has'."
+      },
+      {
+        "id": "r7",
+        "type": "multiple-choice",
+        "question": "Email opening nào tốt nhất?",
+        "options": [
+          "I am understanding your concerns and the team work on it.",
+          "I understand your concerns, and the team is actively working on it.",
+          "I understand your concerns, and the team are actively working on it.",
+          "I am understand your concerns, and the team works on it."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'understand' = state (Simple). 'team is' = US singular. 'actively working' = đang diễn ra (Continuous)."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Rewrite câu sau cho professional: 'We are needing your approval. The team are working hard. We always are pushing fixes.'",
+        "sampleAnswer": "We need your approval at your earliest convenience. The team is working hard to address all the open items, and we are always pushing fixes as soon as they pass QA.",
+        "evaluationCriteria": [
+          "Sửa 'are needing' → 'need' (state verb)",
+          "Sửa 'team are' → 'team is' (US singular)",
+          "Sửa word order: 'are always pushing' (không phải 'always are pushing')"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 đoạn email status (3 câu) cho client — gồm 1 quy trình team (Simple), 1 task đang chạy sprint này (Continuous), và 1 state verb (understand / appreciate / know).",
+        "sampleAnswer": "Our team ships releases every 2 weeks, with the next release scheduled for Friday. This sprint, we are wrapping up the search API performance work and beginning UAT for the new dashboard. We appreciate your team's quick turnaround on the requirements clarifications last week.",
+        "evaluationCriteria": [
+          "Có ít nhất 1 câu Present Simple (quy trình)",
+          "Có ít nhất 1 câu Present Continuous (task đang làm trong sprint)",
+          "Có 1 state verb (understand, appreciate, know, need...) ở Simple"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 1 email ngắn (2-3 câu) push-back lịch sự về 1 scope thay đổi — dùng state verbs cho tone diplomatic + 'we are always [doing X positive]' để soften.",
+        "sampleAnswer": "We understand the new requirement is important to you, but adding it to the current sprint would put our existing commitments at risk. Our team is always open to scope discussions — could we schedule a 15-minute call to re-prioritize together before the sprint ends?",
+        "evaluationCriteria": [
+          "Dùng state verbs (understand, know, appreciate) ở Simple cho tone diplomatic",
+          "Có 'be always + V-ing' để soft-launch sự cởi mở/willingness",
+          "Đề xuất giải pháp/next step rõ ràng (không chỉ từ chối)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w02-d01",
+    "week": 2,
+    "day": 1,
+    "order": 6,
+    "title": "Báo cáo việc đã xong và đang xảy ra trong quá khứ (did vs was doing)",
+    "technicalName": "Past Simple vs Past Continuous",
+    "estimatedMinutes": 25,
+    "conceptMd": "2 thì để diễn đạt quá khứ với góc nhìn khác nhau.\n\n**Past Simple** (V2 / V-ed) → việc **đã xong tại 1 thời điểm cụ thể trong quá khứ**:\n\n- *We **shipped** v2.0 last Friday.* (xong, kết thúc)\n- *The client **approved** the proposal yesterday.* (sự kiện hoàn tất)\n\n**Past Continuous** (was/were + V-ing) → việc **đang diễn ra tại 1 thời điểm trong quá khứ**:\n\n- *At 3 PM yesterday, we **were debugging** the payment flow.* (đang làm tại lúc đó)\n- *During the demo, the engineers **were watching** the metrics closely.* (đang diễn ra trong khoảng đó)\n\n**3 use case business:**\n\n1. **Báo cáo sự kiện hoàn tất** → Past Simple: *We deployed at 10 AM.*\n2. **Mô tả context khi sự cố xảy ra** → Past Continuous: *The team was running a load test when the DB went down.*\n3. **Background + foreground:** Continuous = background, Simple = foreground:\n   - *While I **was reviewing** the PR, Mai **pinged** me about a hotfix.*\n\n**Tín hiệu nhận biết:**\n\n- 'yesterday, last week, at 3 PM, in 2023' → thường Simple\n- 'at that moment, during X, while Y' → thường Continuous\n\n(tên kỹ thuật: Past Simple vs Past Continuous — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "We ___ to production at 10 AM yesterday.",
+        "options": ["were deploying", "deployed", "deploy", "are deploying"],
+        "correctAnswer": 1,
+        "explanation": "Sự kiện xong tại thời điểm cụ thể (10 AM yesterday) → Past Simple."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "At 3 PM yesterday, the team ___ the new feature with the client.",
+        "options": ["demoed", "was demoing", "is demoing", "demo"],
+        "correctAnswer": 1,
+        "explanation": "'At 3 PM yesterday' = thời điểm cụ thể, hành động đang diễn ra tại lúc đó → Past Continuous."
+      },
+      {
+        "id": "r3",
+        "type": "multiple-choice",
+        "question": "Câu báo cáo incident cho client nào tự nhiên nhất?",
+        "options": [
+          "When the alert fired, we ran a load test.",
+          "When the alert fired, we were running a load test.",
+          "When the alert fires, we ran a load test.",
+          "When the alert fired, we are running a load test."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Load test = đang diễn ra (background, Continuous) khi alert (foreground, Simple) xảy ra."
+      },
+      {
+        "id": "r4",
+        "type": "fill-in-blank",
+        "question": "While the deployment ___, I ___ the dashboard for anomalies.",
+        "options": [
+          "ran / checked",
+          "was running / was checking",
+          "ran / was checking",
+          "was running / checked"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Cả 2 hành động cùng đang diễn ra song song → cả 2 dùng Past Continuous."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Câu nào đúng cho post-mortem?",
+        "options": [
+          "The cache invalidation bug occurred while we were rolling out the feature.",
+          "The cache invalidation bug was occurring while we rolled out the feature.",
+          "The cache invalidation bug occur while we rolled out the feature.",
+          "The cache invalidation bug occurs while we were rolling out the feature."
+        ],
+        "correctAnswer": 0,
+        "explanation": "Bug occurred = sự kiện điểm (Simple). Rolling out = background đang diễn ra (Continuous)."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "I ___ the requirements document yesterday afternoon.",
+        "options": ["was reading", "read", "am reading", "reading"],
+        "correctAnswer": 1,
+        "explanation": "'yesterday afternoon' không có sự kiện chen giữa → Past Simple để báo cáo việc đã làm."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 câu báo cáo client về deliverable team bạn đã hoàn thành tuần trước (dùng Past Simple).",
+        "sampleAnswer": "Last Friday, we shipped the user analytics dashboard to production after successfully completing UAT with your team on Thursday.",
+        "evaluationCriteria": [
+          "Dùng Past Simple đúng (V-ed hoặc V2 bất quy tắc)",
+          "Có thời điểm cụ thể trong quá khứ (Friday, yesterday, last week...)",
+          "Có context nghiệp vụ rõ ràng (không chỉ 'we finished it')"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 câu báo cáo về 1 incident: dùng Past Continuous cho context đang diễn ra + Past Simple cho sự cố xảy ra.",
+        "sampleAnswer": "Our team was running an end-of-sprint regression test on staging when the database connection pool unexpectedly hit its limit, causing 30 minutes of read failures.",
+        "evaluationCriteria": [
+          "Past Continuous (was/were + V-ing) cho context đang diễn ra",
+          "Past Simple cho sự cố/sự kiện xảy ra giữa context đó",
+          "Có thông tin cụ thể: duration, impact, hoặc số liệu"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 1 câu mô tả 2 hành động cùng diễn ra song song trong quá khứ (dùng While + Past Continuous + Past Continuous).",
+        "sampleAnswer": "While the frontend team was finalizing the design system tokens, the backend team was migrating the legacy auth service to OAuth 2.0 to prepare for the Q4 release.",
+        "evaluationCriteria": [
+          "Cả 2 vế dùng Past Continuous (was/were + V-ing)",
+          "2 hành động liên quan đến cùng dự án/sprint (có liên kết)",
+          "Câu thể hiện 2 luồng công việc parallel rõ ràng"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w02-d02",
+    "week": 2,
+    "day": 2,
+    "order": 7,
+    "title": "Diễn đạt thời điểm và khoảng thời gian quá khứ (when vs while)",
+    "technicalName": "When vs While in Past Tenses",
+    "estimatedMinutes": 25,
+    "conceptMd": "Hai từ nối **when** và **while** có quy tắc dùng khác nhau với Past Simple và Past Continuous.\n\n**'When' — báo hiệu MỘT THỜI ĐIỂM cụ thể:**\n\n- *When the alert fired, we paged the on-call engineer.* (Simple + Simple = 2 sự kiện liên tiếp)\n- *When the deploy started, the team was monitoring the metrics.* (Simple + Continuous)\n\n**'While' — báo hiệu KHOẢNG THỜI GIAN có hành động đang diễn ra:**\n\n- *While the migration **was running**, we paused all new feature deploys.*\n- *While I **was reviewing** the PR, Mai **was preparing** the demo.* (Continuous + Continuous = song song)\n\n**Nguyên tắc:**\n\n- Mệnh đề sau **while** → thường Continuous\n- Mệnh đề sau **when** → thường Simple\n- Mệnh đề chính tùy ngữ cảnh\n\n**Trong incident reports:** when/while giúp tả timeline rõ ràng:\n\n- *When the on-call engineer joined the call, the database **was already failing over**.*\n\n**Lưu ý:** 'while' + Simple cũng OK nếu nhấn 2 sự kiện song song nhưng ngắn:\n\n- *While I checked the logs, Mai rolled back the deploy.* (cùng lúc, đều xong)\n\n(tên kỹ thuật: When vs While + Past Tenses — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "___ the QA team was running smoke tests, the staging DB crashed.",
+        "options": ["When", "While", "After", "Before"],
+        "correctAnswer": 1,
+        "explanation": "Smoke tests = đang chạy (Continuous) → dùng 'While'. 'When' thường đi với sự kiện điểm thời gian."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Câu nào đúng nhất?",
+        "options": [
+          "When the demo started, all engineers were watching the metrics dashboard.",
+          "While the demo started, all engineers were watching the metrics dashboard.",
+          "When the demo was starting, all engineers watched the metrics dashboard.",
+          "While the demo was started, all engineers were watching the metrics dashboard."
+        ],
+        "correctAnswer": 0,
+        "explanation": "Demo started = sự kiện điểm (Simple + When). Engineers were watching = context đang diễn ra (Continuous)."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "While the frontend team ___ the navbar, the design team ___ the new color tokens.",
+        "options": [
+          "refactored / finalized",
+          "was refactoring / was finalizing",
+          "was refactoring / finalized",
+          "refactored / was finalizing"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Sau 'while' → Continuous. Cả 2 hành động song song dùng Continuous."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Báo cáo incident cho client — câu nào tốt nhất?",
+        "options": [
+          "When the timeout error appeared, the load balancer was already saturated.",
+          "While the timeout error appeared, the load balancer was already saturated.",
+          "When the timeout error was appearing, the load balancer saturated.",
+          "While the timeout error was appearing, the load balancer was saturated."
+        ],
+        "correctAnswer": 0,
+        "explanation": "Error appeared = sự kiện điểm (Simple + When). LB was saturated = context đã đang xảy ra (Continuous)."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Trong post-mortem, câu nào timeline rõ nhất?",
+        "options": [
+          "While I monitored the logs, Mai rolled back the deploy.",
+          "When I was monitoring the logs, Mai was rolling back the deploy.",
+          "While I was monitoring the logs, Mai rolled back the deploy.",
+          "When I monitor the logs, Mai rolled back the deploy."
+        ],
+        "correctAnswer": 2,
+        "explanation": "Sau 'while' = Continuous (đang monitor). Mai's rollback = action điểm thời gian xảy ra trong khoảng đó (Simple)."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "While the migration script ___, the on-call team ___ the error rate dashboard.",
+        "options": [
+          "ran / watched",
+          "was running / was watching",
+          "was running / watched",
+          "ran / was watching"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Sau 'while' → Continuous. Cả 2 hành động kéo dài song song → đều Continuous."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 câu mô tả incident: dùng 'when' + sự kiện điểm + context đang diễn ra (Continuous).",
+        "sampleAnswer": "When the on-call alert fired at 2 AM, our team was already investigating an unrelated latency spike on the API gateway, which delayed our initial response by about 5 minutes.",
+        "evaluationCriteria": [
+          "'When' theo sau là Past Simple (sự kiện điểm thời gian)",
+          "Mệnh đề chính dùng Past Continuous (context đang diễn ra)",
+          "Có thông tin cụ thể: thời gian, hệ thống, hoặc impact"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 câu mô tả 2 hoạt động song song trong sprint vừa rồi (dùng 'while' + cả 2 Past Continuous).",
+        "sampleAnswer": "While our backend team was refactoring the notification service, our mobile team was preparing the iOS 18 compatibility update in parallel, which let us ship both within the same release.",
+        "evaluationCriteria": [
+          "Sau 'while' là Past Continuous",
+          "Mệnh đề chính cũng Past Continuous (song song)",
+          "2 hoạt động thuộc cùng dự án/sprint (có liên kết)"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 1 câu mô tả timeline: 1 hành động dài đang diễn ra (while + Continuous) + 1 sự kiện chen vào (Past Simple).",
+        "sampleAnswer": "While the QA team was executing the full regression suite on Friday afternoon, the client unexpectedly requested an additional accessibility audit before sign-off, which pushed our release into Monday.",
+        "evaluationCriteria": [
+          "Mệnh đề 'while + Past Continuous' rõ ràng",
+          "Mệnh đề chính Past Simple — sự kiện điểm thời gian chen vào",
+          "Câu mô tả tình huống business plausible (không scenario giả tưởng)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w02-d03",
+    "week": 2,
+    "day": 3,
+    "order": 8,
+    "title": "Kể chuyện theo trình tự thời gian (sequence markers)",
+    "technicalName": "Past Tense Sequence Markers",
+    "estimatedMinutes": 25,
+    "conceptMd": "Khi báo cáo 1 chuỗi sự kiện đã xảy ra (post-mortem, sprint retro, weekly update), cần dùng **time markers** để client dễ theo dõi.\n\n**Markers theo loại:**\n\n1. **Khởi đầu:** First, To start with, Initially, At the beginning of the sprint\n2. **Tiếp theo:** Then, Next, After that, Later, Following that\n3. **Song song:** Meanwhile, At the same time, Simultaneously\n4. **Kết thúc:** Finally, In the end, As a result, Eventually\n5. **Mốc cụ thể:** On Monday, By Wednesday, At 3 PM yesterday\n\n**Ví dụ chuỗi sự kiện trong incident report:**\n\n> *At 9:15 AM yesterday, our monitoring system **detected** elevated error rates on the checkout API. **Initially**, the on-call engineer **investigated** the application logs. **Meanwhile**, the SRE team **was checking** the database health. **After** about 20 minutes, we **identified** the root cause as a misconfigured cache TTL. **Finally**, we **rolled back** the previous deploy and **resolved** the incident at 9:45 AM.*\n\n**Pattern:**\n\n- Mở đầu: timestamp cụ thể + Past Simple\n- Mid-story: time markers + tense phù hợp\n- Closure: 'finally / in the end' + Past Simple\n\n(tên kỹ thuật: Past Tense Sequence Markers — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "Marker nào dùng cho sự kiện SONG SONG?",
+        "options": ["Finally", "Initially", "Meanwhile", "After that"],
+        "correctAnswer": 2,
+        "explanation": "'Meanwhile' = trong khoảng thời gian đó (song song). 'Initially' = mở đầu, 'After that' = tiếp theo, 'Finally' = cuối cùng."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Câu nào dùng marker đúng nhất để MỞ ĐẦU post-mortem?",
+        "options": [
+          "Finally, our monitoring detected the error.",
+          "Meanwhile, our monitoring detected the error.",
+          "At 9:15 AM yesterday, our monitoring detected the error.",
+          "After that, our monitoring detected the error."
+        ],
+        "correctAnswer": 2,
+        "explanation": "Mở đầu cần timestamp cụ thể. Các marker khác dùng cho mid/end của story."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "Sắp xếp đúng marker: ___ we identified the issue. ___, we rolled back. ___, the system recovered.",
+        "options": [
+          "First / Then / Finally",
+          "Finally / Meanwhile / Initially",
+          "Meanwhile / Finally / First",
+          "Then / Finally / Meanwhile"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Chuỗi sự kiện theo trình tự: First → Then → Finally."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Đoạn nào mô tả timeline rõ nhất?",
+        "options": [
+          "We deployed yesterday. Bugs appeared. We fixed them.",
+          "At 10 AM we deployed v2. Within 15 minutes, error rates spiked. Eventually, we rolled back at 10:45 AM.",
+          "Yesterday we did a deployment and some bugs and fix.",
+          "We deploy v2 then errors then rollback."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Câu B có timestamp cụ thể, marker 'within X minutes', 'eventually' — giúp client theo dõi timeline."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Trong sprint retro, dùng marker nào cho việc xảy ra ĐẦU sprint?",
+        "options": ["Finally", "Meanwhile", "At the beginning of the sprint", "Eventually"],
+        "correctAnswer": 2,
+        "explanation": "'At the beginning of the sprint' rõ ràng và contextual."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "We started the migration on Monday. ___, we ran into a dependency conflict. ___ 2 days of debugging, we ___ it on Wednesday.",
+        "options": [
+          "Initially / After / resolved",
+          "Finally / Meanwhile / resolved",
+          "Then / Before / was resolving",
+          "After that / Meanwhile / resolve"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Initially = ban đầu. After 2 days = sau 2 ngày. Resolved = Past Simple cho sự kiện xong."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 2-3 câu báo cáo chuỗi sự kiện đã xảy ra trong sprint vừa rồi — dùng ít nhất 2 sequence markers.",
+        "sampleAnswer": "At the beginning of the sprint, we scoped 3 features for delivery. After the mid-sprint review, we descoped one due to a backend dependency. Finally, we shipped the remaining 2 features on Friday as committed.",
+        "evaluationCriteria": [
+          "Có ít nhất 2 sequence markers (Initially, Then, Meanwhile, Finally...)",
+          "Tất cả động từ ở Past Simple/Continuous đúng",
+          "Câu chuyện có flow logic — mở đầu, diễn biến, kết thúc"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết mini incident report (3-4 câu): detection → investigation → root cause → resolution. Dùng timestamps và markers.",
+        "sampleAnswer": "At 2:13 PM yesterday, our monitoring detected a 5x spike in 500 errors on the payment API. Initially, the on-call engineer suspected a recent code deploy. Meanwhile, the SRE team was checking the database load. After about 15 minutes, we identified a misconfigured circuit breaker as the root cause and rolled back the change at 2:35 PM.",
+        "evaluationCriteria": [
+          "Có timestamp cụ thể (ít nhất 1 mốc đầu, 1 mốc cuối)",
+          "Có markers cho từng phase: detection / investigation / resolution",
+          "Tense phù hợp: Past Simple cho events, Past Continuous cho background work"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 2-3 câu mô tả tiến trình 1 feature từ design đến launch, dùng sequence markers + 'meanwhile' cho 2 workstreams song song.",
+        "sampleAnswer": "Initially, our design team prototyped the new onboarding flow in Figma over 2 weeks. Meanwhile, the backend team was scaffolding the API endpoints. After design sign-off, we integrated both within 1 sprint and launched to 10% of users last Wednesday.",
+        "evaluationCriteria": [
+          "Có ít nhất 'Initially' / 'First' + 'Meanwhile' + 'Finally' / mốc kết thúc",
+          "'Meanwhile' dùng đúng — thể hiện 2 workstreams parallel",
+          "Có ít nhất 1 timestamp / duration cụ thể"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w02-d04",
+    "week": 2,
+    "day": 4,
+    "order": 9,
+    "title": "Mô tả thói quen cũ không còn nữa (used to do, would do)",
+    "technicalName": "Used to / Would for Past Habits",
+    "estimatedMinutes": 25,
+    "conceptMd": "Khi muốn nói về **thói quen hoặc trạng thái trong quá khứ mà hiện tại không còn**, có 2 cấu trúc.\n\n**1. Used to + V (nguyên mẫu):**\n\n- *We **used to deploy** manually every Friday — now we have CI/CD.*\n- *Our team **used to be** fully on-site, but we switched to remote in 2020.*\n- Dùng cho **cả hành động lặp lại VÀ trạng thái** trong quá khứ.\n\n**2. Would + V (nguyên mẫu):**\n\n- *In the early days, the founder **would review** every PR personally.*\n- *During crunch time, we **would work** late on Thursdays to prep for Friday demos.*\n- Chỉ dùng cho **hành động lặp lại** — KHÔNG dùng cho trạng thái.\n\n**Phân biệt:**\n\n- ❌ *We would be a small team.* (sai — 'be' là state, không dùng would)\n- ✅ *We used to be a small team.* (đúng)\n- ✅ *We used to / would run weekly demos.* (action lặp lại — cả 2 OK)\n\n**Câu phủ định:**\n\n- *We **didn't use to** have a QA team.* (lưu ý: KHÔNG có 'd' khi negative)\n- *Did you use to work with this client?*\n\n**Use case business:** so sánh quy trình cũ vs mới — *We used to do manual QA — now we have automated tests.*\n\n(tên kỹ thuật: Used to / Would — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "Our team ___ Jenkins for CI, but we migrated to GitHub Actions last year.",
+        "options": ["uses", "used to use", "would use", "was using"],
+        "correctAnswer": 1,
+        "explanation": "Diễn đạt trạng thái quá khứ không còn nữa → 'used to use'. 'Would' không dùng cho stative meaning ('use' ở đây = 'rely on')."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Câu nào SAI?",
+        "options": [
+          "We used to be a 5-person team.",
+          "We would be a 5-person team.",
+          "We would meet weekly with the client.",
+          "We used to meet weekly with the client."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Would' không dùng cho trạng thái (be). 'Used to be' mới đúng."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "In 2020, the founder ___ every PR personally — now the team is too large for that.",
+        "options": [
+          "reviews",
+          "would review",
+          "is reviewing",
+          "review"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Hành động lặp lại trong quá khứ + giờ không còn → 'would review' (hoặc 'used to review' cũng OK)."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Câu phủ định nào đúng?",
+        "options": [
+          "We didn't used to have a QA team.",
+          "We didn't use to have a QA team.",
+          "We don't use to have a QA team.",
+          "We hadn't used to have a QA team."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Negative form: 'didn't use to' (bỏ 'd' ở 'use'). Đây là mistake phổ biến."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Sales pitch: 'Trước đây quy trình QA của khách hàng manual' — câu nào tự nhiên nhất?",
+        "options": [
+          "Your QA team used to do everything manually.",
+          "Your QA team would be doing everything manually.",
+          "Your QA team did everything manually.",
+          "Your QA team was using to do everything manually."
+        ],
+        "correctAnswer": 0,
+        "explanation": "'Used to do' diễn đạt thói quen quá khứ không còn — phù hợp pitch 'before vs after'. Câu C (did) cũng đúng nhưng không nhấn 'không còn nữa' bằng."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "When I joined, we ___ only ___ 3 engineers. We ___ features once a month.",
+        "options": [
+          "/ have / ship",
+          "/ had / shipped",
+          "used to / have / would ship",
+          "used to / had / would shipped"
+        ],
+        "correctAnswer": 2,
+        "explanation": "'have' (state) → 'used to have'. 'ship' (repeated action) → 'would ship' (hoặc 'used to ship' đều OK)."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 câu so sánh quy trình deploy/QA/tools team bạn hồi xưa vs bây giờ (dùng 'used to').",
+        "sampleAnswer": "Our team used to deploy manually via SSH every Friday afternoon — now we have a fully automated CI/CD pipeline that ships changes within 10 minutes of merge.",
+        "evaluationCriteria": [
+          "'used to + V' đúng cấu trúc (V nguyên mẫu)",
+          "Có so sánh rõ giữa quá khứ và hiện tại",
+          "Context cụ thể (tool, frequency, hoặc impact)"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 câu kể về thói quen của founder/sếp/PM trong giai đoạn early stage của team (dùng 'would').",
+        "sampleAnswer": "In the first year of the startup, our CEO would personally onboard every new enterprise client over a 2-hour video call to deeply understand their workflows before any technical integration.",
+        "evaluationCriteria": [
+          "'would + V' đúng cấu trúc",
+          "Mô tả hành động lặp lại (KHÔNG phải state)",
+          "Có context cụ thể về thời gian/giai đoạn (early days, first year, in 2020...)"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 1 câu dạng phủ định dùng 'didn't use to' để nói về 1 thứ team bạn chưa có hồi xưa, nay đã có.",
+        "sampleAnswer": "We didn't use to have a dedicated security review process, but after the 2023 incident we established a mandatory threat modeling step for all new features.",
+        "evaluationCriteria": [
+          "Dạng phủ định: 'didn't use to' (không có 'd' ở 'use')",
+          "Nói về thứ gì đó CHƯA có trong quá khứ, NAY đã có",
+          "Có lý do/context giải thích sự thay đổi"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w02-d05",
+    "week": 2,
+    "day": 5,
+    "order": 10,
+    "title": "Tổng hợp Past — viết weekly update + incident summary",
+    "technicalName": "Past Tense Review",
+    "estimatedMinutes": 30,
+    "conceptMd": "Tuần này bạn đã học 4 cách diễn đạt quá khứ. Tổng kết để **chọn đúng** trong context business.\n\n**1. Past Simple** → sự kiện hoàn tất tại thời điểm cụ thể:\n- *We shipped v3 last Tuesday.*\n\n**2. Past Continuous** → hành động đang diễn ra tại thời điểm quá khứ (background):\n- *At 3 PM, we were running the load test.*\n\n**3. When/While clauses** → kết hợp 2 hành động trong quá khứ:\n- *When the alert fired, the team was already on the call.*\n\n**4. Used to / Would** → thói quen quá khứ không còn nữa:\n- *We used to deploy weekly — now we deploy daily.*\n\n**Decision flow khi viết weekly update:**\n\n1. Sự kiện chính tuần này (deliverables) → **Past Simple**\n2. Mô tả context khi incident xảy ra → **Past Continuous + Past Simple**\n3. Cải tiến quy trình so với trước → **Used to / Would**\n\n**Pattern weekly update:**\n\n> *Last week, we **shipped** X and **completed** Y. While we **were testing** Z, we **discovered** an edge case. We **used to** handle this manually; now we have an automated check.*\n\n(tên kỹ thuật: Past Tense Review — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "Trong weekly update, câu nào báo cáo deliverable đã xong tốt nhất?",
+        "options": [
+          "We were shipping v2.1 last Friday.",
+          "We shipped v2.1 last Friday.",
+          "We have shipped v2.1 last Friday.",
+          "We used to ship v2.1 last Friday."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Sự kiện hoàn tất tại thời điểm cụ thể (last Friday) → Past Simple."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Câu nào dùng đúng thì để mô tả incident?",
+        "options": [
+          "When the DB failed over, we ran the smoke tests.",
+          "When the DB failed over, we were running the smoke tests.",
+          "While the DB was failing over, we ran the smoke tests.",
+          "When the DB was failed over, we were running the smoke tests."
+        ],
+        "correctAnswer": 1,
+        "explanation": "DB failed over = sự kiện điểm (When + Past Simple). Smoke tests = context đang diễn ra (Past Continuous)."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "We ___ deploys manually. Now everything ___ automated.",
+        "options": [
+          "used to handle / is",
+          "would handle / is",
+          "used to handled / is",
+          "was using to handle / is"
+        ],
+        "correctAnswer": 0,
+        "explanation": "'used to' + V nguyên mẫu → 'used to handle'. Hiện tại → 'is'."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Câu nào kể sprint retro tự nhiên nhất?",
+        "options": [
+          "Initially, we planned 5 stories. Meanwhile, the client requested a new feature. Finally, we delivered 4 stories and the new feature.",
+          "Initially, we plan 5 stories. Meanwhile, the client requests a new feature. Finally, we deliver 4 stories.",
+          "Initially, we were planning 5 stories. Meanwhile, the client was requesting a new feature. Finally, we were delivering 4 stories.",
+          "Initially we plans 5 stories meanwhile the client requested a new feature."
+        ],
+        "correctAnswer": 0,
+        "explanation": "Past Simple cho sự kiện. Markers (Initially, Meanwhile, Finally) cho timeline rõ."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Câu nào tự nhiên hơn trong post-mortem?",
+        "options": [
+          "The bug occurred while we were running the deployment.",
+          "The bug was occurring while we ran the deployment.",
+          "The bug occur while we ran the deployment.",
+          "The bug were occurring while we were running the deployment."
+        ],
+        "correctAnswer": 0,
+        "explanation": "Bug occurred = sự kiện điểm (Simple). Deployment = context đang chạy (Continuous). Câu B đảo ngược nghe lạ."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "When the client called at 5 PM, our team ___ already ___ for the day.",
+        "options": [
+          "/ left",
+          "was / leaving",
+          "had / left",
+          "was / left"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Team đã rời đi TRƯỚC khi client gọi → Past Perfect (had left). Past Perfect sẽ học chi tiết Week 5 — đây là teaser."
+      },
+      {
+        "id": "r7",
+        "type": "multiple-choice",
+        "question": "Sentence sequence nào tốt nhất cho weekly update?",
+        "options": [
+          "We were shipping v2 yesterday. The client are happy.",
+          "Yesterday, we shipped v2 and the client confirmed the rollout went smoothly.",
+          "Yesterday, we used to ship v2 and the client confirmed.",
+          "Yesterday, we ship v2 and the client confirms."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Past Simple cho sự kiện hoàn tất + thông tin liền mạch."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 weekly update ngắn (2-3 câu) cho client — 1 deliverable đã xong (Past Simple) + 1 sự cố nhỏ và cách xử lý (Past Continuous + Past Simple).",
+        "sampleAnswer": "Last week, we delivered the new payment provider integration and migrated 50% of merchant accounts. While we were testing the rollback path, we discovered a race condition in the webhook handler, which we patched and re-verified before completing the migration.",
+        "evaluationCriteria": [
+          "Past Simple cho deliverables hoàn tất",
+          "Past Continuous + Past Simple kết hợp cho sự cố trong context",
+          "Tone professional và confident — sự cố trình bày như chuyện 'đã xử lý xong'"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 câu so sánh quy trình team hồi đầu dự án vs bây giờ (dùng 'used to' hoặc 'would').",
+        "sampleAnswer": "When the project started 6 months ago, we would manually coordinate releases over Slack every Friday; now we use a release calendar with automated pre-flight checks, which has cut release coordination time by 70%.",
+        "evaluationCriteria": [
+          "'used to' hoặc 'would' đúng cấu trúc",
+          "Có so sánh rõ rệt quá khứ vs hiện tại",
+          "Bao gồm thông tin định lượng hoặc impact (% improvement, time saved...)"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết mini incident summary (3-4 câu) cho client — kết hợp: timestamp + Past Continuous (context) + When + Past Simple (sự kiện) + used to/would (so sánh cách xử lý cũ).",
+        "sampleAnswer": "At 11:42 AM yesterday, our team was preparing for the v4 release demo when our monitoring detected elevated latency on the auth service. Initially, we suspected a recent config change. We used to take 30+ minutes to triage these incidents, but with our new on-call playbook we identified the misconfigured rate limit and rolled back within 8 minutes — well before the demo started.",
+        "evaluationCriteria": [
+          "Có timestamp cụ thể + Past Continuous (context) + Past Simple (sự kiện chen vào)",
+          "'used to' hoặc 'would' để so sánh với cách xử lý trước đây",
+          "Câu chuyện logic, có closure tích cực (showcase team capability)"
+        ]
+      }
+    ]
+  }
+]

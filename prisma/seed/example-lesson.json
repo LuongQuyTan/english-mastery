@@ -1,0 +1,37 @@
+{
+  "id": "w03-d01",
+  "week": 3,
+  "day": 1,
+  "order": 11,
+  "title": "Báo cáo kinh nghiệm và kết quả (have/has done)",
+  "technicalName": "Present Perfect",
+  "estimatedMinutes": 25,
+  "conceptMd": "Khi bạn muốn báo cáo việc gì đó **đã xảy ra trong quá khứ nhưng có liên quan đến hiện tại** — ví dụ kết quả vẫn còn, hoặc kinh nghiệm tích lũy — dùng cấu trúc `have/has + V3 (past participle)`.\n\n**3 use case chính trong công việc:**\n\n1. Báo cáo kết quả: *We have completed the API integration.* (kết quả: API hiện đã xong)\n2. Kinh nghiệm: *I have worked with 5 enterprise clients this year.* (tích lũy)\n3. Việc chưa xong (negative): *We haven't received the feedback yet.*\n\nKhác với Past Simple (*We completed it yesterday* — chỉ nói thời điểm), Present Perfect không gắn với mốc cụ thể, mà nhấn mạnh **relevance đến hiện tại**.\n\n(tên kỹ thuật: Present Perfect — không cần nhớ)",
+  "recognizeExercises": [
+    {
+      "id": "r1",
+      "type": "multiple-choice",
+      "question": "Câu nào dùng để báo cáo kết quả vẫn còn liên quan hiện tại?",
+      "options": [
+        "We finished the report yesterday.",
+        "We have finished the report.",
+        "We were finishing the report.",
+        "We will finish the report."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Have finished = đã xong và kết quả vẫn có giá trị bây giờ. Past Simple chỉ nói thời điểm xong."
+    }
+  ],
+  "produceExercises": [
+    {
+      "id": "p1",
+      "prompt": "Viết 1 câu báo cáo cho client về 3 deliverables team bạn vừa hoàn thành trong tuần này (dùng have/has done).",
+      "sampleAnswer": "This week, our team has completed the user onboarding flow, has fixed 12 reported bugs, and has deployed the new analytics dashboard to staging.",
+      "evaluationCriteria": [
+        "Có dùng 'have/has + V3' đúng cấu trúc",
+        "Câu có context business cụ thể (không phải câu chung chung)",
+        "Diễn đạt rõ ràng, không thừa từ"
+      ]
+    }
+  ]
+}
