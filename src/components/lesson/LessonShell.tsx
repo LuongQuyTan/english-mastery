@@ -2,7 +2,9 @@
 
 import { useState } from "react";
 import type { RecognizeExercise, ProduceExercise } from "@/lib/lesson-types";
+import { useLessonTimer } from "@/lib/use-lesson-timer";
 import { LessonTimer } from "./LessonTimer";
+import { TimeLimitReminder } from "./TimeLimitReminder";
 import { ConceptSection } from "./ConceptSection";
 import { RecognizeSection } from "./RecognizeSection";
 import { ProduceSection } from "./ProduceSection";
@@ -47,6 +49,12 @@ export function LessonShell({ lesson, initialProgress, savedSentences }: Props) 
     savedIds.size >= lesson.produceExercises.length &&
     lesson.produceExercises.every((p) => savedIds.has(p.id));
 
+  // Single timer source-of-truth — shared by display + reminder.
+  const seconds = useLessonTimer({
+    lessonId: lesson.id,
+    initialSeconds: initialProgress.timeSpentSeconds,
+  });
+
   return (
     <article className="space-y-8">
       {/* Header: title + technical name + estimate + timer */}
@@ -62,12 +70,11 @@ export function LessonShell({ lesson, initialProgress, savedSentences }: Props) 
         <div className="mt-4 flex flex-wrap items-center gap-3 text-sm text-muted">
           <span>~{lesson.estimatedMinutes} phút</span>
           <span aria-hidden>·</span>
-          <LessonTimer
-            lessonId={lesson.id}
-            initialSeconds={initialProgress.timeSpentSeconds}
-          />
+          <LessonTimer seconds={seconds} />
         </div>
       </header>
+
+      <TimeLimitReminder seconds={seconds} />
 
       <ConceptSection
         lessonId={lesson.id}

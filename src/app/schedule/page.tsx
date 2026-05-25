@@ -2,11 +2,13 @@ import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
 import { prisma } from "@/lib/prisma";
 import { getCurrentUser } from "@/lib/auth";
-import { TOTAL_LESSONS } from "@/lib/constants";
+import { TOTAL_LESSONS, TOTAL_WEEKS, LESSONS_PER_WEEK } from "@/lib/constants";
+import { hasQuizForWeek } from "@/lib/quiz";
 import {
   ScheduleGrid,
   type LessonStatus,
   type ScheduleLesson,
+  type WeekQuizState,
 } from "@/components/schedule/ScheduleGrid";
 
 export const dynamic = "force-dynamic";
@@ -14,7 +16,7 @@ export const dynamic = "force-dynamic";
 export default async function SchedulePage() {
   const user = await getCurrentUser();
 
-  const [allLessons, progressRows] = await Promise.all([
+  const [allLessons, progressRows, quizResults] = await Promise.all([
     prisma.lesson.findMany({
       orderBy: { order: "asc" },
       select: {
@@ -28,6 +30,11 @@ export default async function SchedulePage() {
     prisma.lessonProgress.findMany({
       where: { userId: user.id },
       select: { lessonId: true, completedAt: true, conceptViewedAt: true },
+    }),
+    prisma.weeklyQuizResult.findMany({
+      where: { userId: user.id },
+      select: { week: true },
+      distinct: ["week"],
     }),
   ]);
 
@@ -60,6 +67,38 @@ export default async function SchedulePage() {
   ).length;
   const seededCount = allLessons.length;
 
+  // Quiz state per week:
+  //  - 'unseeded' if no quiz content exists for that week
+  //  - 'taken'    if user has at least one WeeklyQuizResult for that week
+  //  - 'available' if all 5 lessons of the week are completed
+  //  - 'locked'   otherwise
+  const takenWeeks = new Set(quizResults.map((q) => q.week));
+  const lessonsByWeek = new Map<number, string[]>();
+  for (const l of allLessons) {
+    const arr = lessonsByWeek.get(l.week) ?? [];
+    arr.push(l.id);
+    lessonsByWeek.set(l.week, arr);
+  }
+  const doneLessonIds = new Set(
+    progressRows.filter((p) => p.completedAt).map((p) => p.lessonId)
+  );
+  const quizStateByWeek = new Map<number, WeekQuizState>();
+  for (let w = 1; w <= TOTAL_WEEKS; w++) {
+    if (!hasQuizForWeek(w)) {
+      quizStateByWeek.set(w, "unseeded");
+      continue;
+    }
+    if (takenWeeks.has(w)) {
+      quizStateByWeek.set(w, "taken");
+      continue;
+    }
+    const weekLessonIds = lessonsByWeek.get(w) ?? [];
+    const allDone =
+      weekLessonIds.length === LESSONS_PER_WEEK &&
+      weekLessonIds.every((id) => doneLessonIds.has(id));
+    quizStateByWeek.set(w, allDone ? "available" : "locked");
+  }
+
   return (
     <main className="mx-auto w-full max-w-5xl px-4 py-8 sm:py-12">
       <header className="mb-6 flex items-end justify-between gap-4">
@@ -87,6 +126,7 @@ export default async function SchedulePage() {
         <ScheduleGrid
           lessons={allLessons as ScheduleLesson[]}
           statusByOrder={statusByOrder}
+          quizStateByWeek={quizStateByWeek}
         />
       </div>
 

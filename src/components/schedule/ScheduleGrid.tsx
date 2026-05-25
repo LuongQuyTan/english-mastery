@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Lock, CheckCircle2, Circle, PlayCircle } from "lucide-react";
+import { Lock, CheckCircle2, Circle, PlayCircle, Trophy } from "lucide-react";
 import { TOTAL_WEEKS, LESSONS_PER_WEEK } from "@/lib/constants";
 
 export type ScheduleLesson = {
@@ -17,16 +17,19 @@ export type LessonStatus =
   | "locked"
   | "unseeded";
 
+export type WeekQuizState = "available" | "taken" | "locked" | "unseeded";
+
 type Props = {
   lessons: ScheduleLesson[]; // only those seeded in DB
   statusByOrder: Map<number, LessonStatus>; // for ALL orders 1..120
+  quizStateByWeek: Map<number, WeekQuizState>;
 };
 
 /**
  * 24 weeks (rows) x 5 days (cols) grid. Unseeded lessons render as muted
  * "Coming soon" placeholders.
  */
-export function ScheduleGrid({ lessons, statusByOrder }: Props) {
+export function ScheduleGrid({ lessons, statusByOrder, quizStateByWeek }: Props) {
   const byOrder = new Map(lessons.map((l) => [l.order, l]));
 
   const weeks = Array.from({ length: TOTAL_WEEKS }, (_, i) => i + 1);
@@ -48,6 +51,9 @@ export function ScheduleGrid({ lessons, statusByOrder }: Props) {
                 Day {d}
               </th>
             ))}
+            <th className="px-2 py-1 text-xs font-medium text-muted text-left">
+              Review
+            </th>
           </tr>
         </thead>
         <tbody>
@@ -72,11 +78,51 @@ export function ScheduleGrid({ lessons, statusByOrder }: Props) {
                   </td>
                 );
               })}
+              <td className="align-top">
+                <QuizCell
+                  week={w}
+                  state={quizStateByWeek.get(w) ?? "unseeded"}
+                />
+              </td>
             </tr>
           ))}
         </tbody>
       </table>
     </div>
+  );
+}
+
+function QuizCell({ week, state }: { week: number; state: WeekQuizState }) {
+  if (state === "unseeded") {
+    return (
+      <div className="h-full min-h-[64px] rounded-md border border-dashed border-border bg-transparent px-2.5 py-2">
+        <p className="text-[10px] text-muted/60">—</p>
+      </div>
+    );
+  }
+  if (state === "locked") {
+    return (
+      <div className="h-full min-h-[64px] rounded-md border border-border bg-muted-bg/40 px-2.5 py-2">
+        <Lock className="h-3.5 w-3.5 text-muted mb-1" />
+        <p className="text-[11px] text-muted leading-tight">Locked</p>
+      </div>
+    );
+  }
+  const Icon = state === "taken" ? CheckCircle2 : Trophy;
+  const tone =
+    state === "taken"
+      ? "border-accent/40 bg-success-bg text-accent"
+      : "border-warning/40 bg-amber-50 text-warning";
+  return (
+    <Link
+      href={`/review/${week}`}
+      className={`block h-full min-h-[64px] rounded-md border ${tone} px-2.5 py-2 hover:border-foreground/30 transition-colors`}
+    >
+      <Icon className="h-3.5 w-3.5 mb-1" />
+      <p className="text-[11px] leading-tight">
+        {state === "taken" ? "Đã làm" : "Quiz"}
+      </p>
+    </Link>
   );
 }
 
