@@ -1,0 +1,1343 @@
+[
+  {
+    "id": "w11-d01",
+    "week": 11,
+    "day": 1,
+    "order": 51,
+    "title": "Đưa lời khuyên nhẹ nhàng cho teammate hoặc client (should / ought to)",
+    "technicalName": "Should / Ought to for Advice",
+    "estimatedMinutes": 25,
+    "conceptMd": "Khi muốn **gợi ý** điều gì đó nên làm — không phải bắt buộc, không phải lệnh — dùng `should` hoặc `ought to`.\n\n**Cấu trúc:** `subject + should/ought to + V (nguyên mẫu)`\n\n**Should** — phổ biến, dùng được cả formal và informal:\n\n- *We **should add** retry logic to the webhook handler.* (đề xuất, nhẹ nhàng)\n- *You **should run** the migration on staging first.* (lời khuyên cho teammate)\n- *The team **should align** on naming conventions before merging.* (suggestion cho group)\n\n**Ought to** — formal hơn, ít dùng trong daily Slack nhưng OK trong written docs:\n\n- *We **ought to document** this edge case in the runbook.*\n\n**Sắc thái quan trọng:**\n\n- *You **must** add tests.* → bắt buộc, có thể nghe gay gắt\n- *You **should** add tests.* → đề xuất chuyên nghiệp, dễ chấp nhận\n- *You **could** add tests.* → optional hơn nữa, gần như chỉ là ý tưởng\n\n**Câu hỏi xin advice:** *Should we ship today or wait until Monday?*\n\n**Negative:** `should not / shouldn't` — *We **shouldn't merge** without QA sign-off.*\n\nTrong PR review và sprint planning, `should` là **default tone** — vừa rõ ràng vừa tôn trọng autonomy của người nghe.\n\n(tên kỹ thuật: Should / Ought to — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "Trong PR review, câu nào sound diplomatic nhất khi đề nghị thêm test?",
+        "options": [
+          "You must add unit tests for this function.",
+          "You should add unit tests for this function before we merge.",
+          "Add unit tests now.",
+          "You will add unit tests."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Should' = đề xuất chuyên nghiệp, tôn trọng. 'Must' nghe như ra lệnh trong PR review (trừ khi là policy bắt buộc). Câu C cộc lốc, câu D là tuyên bố tương lai (không phải advice)."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Câu nào phù hợp cho retro suggestion (cải tiến quy trình team)?",
+        "options": [
+          "We must do daily code reviews.",
+          "We should consider doing daily code reviews next sprint.",
+          "We are doing daily code reviews.",
+          "We did daily code reviews."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Retro = suggest improvement, không decide on the spot → 'should consider' + 'next sprint' tone phù hợp. 'Must' quá strong khi chưa team align."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "Before deploying to production, we ___ run the full regression suite on staging.",
+        "options": ["should", "are", "have", "did"],
+        "correctAnswer": 0,
+        "explanation": "Đề xuất quy trình chuẩn → 'should run'. Câu này là best practice recommendation, không phải fact hay completed action."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Email gửi client — propose thêm bước review. Câu nào sound nhất?",
+        "options": [
+          "You ought to add a stakeholder review step to your acceptance flow.",
+          "You should add a stakeholder review step to your acceptance flow.",
+          "You must add a stakeholder review step to your acceptance flow.",
+          "You will add a stakeholder review step to your acceptance flow."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Với client, 'should' = đề xuất professional. 'Ought to' đúng grammar nhưng formal hơi quá cho email daily, dễ sound preachy. 'Must' áp đặt."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Câu nào SAI?",
+        "options": [
+          "We should release on Wednesday.",
+          "We shouldn't merge before QA approves.",
+          "We should to release on Wednesday.",
+          "Should we delay the launch by a week?"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Sau 'should' luôn là V nguyên mẫu — KHÔNG có 'to' (khác 'ought to'). 'We should release' đúng, 'should to release' sai."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "___ we cut scope or push the deadline? Both options are on the table.",
+        "options": ["Should", "Must", "Have", "Did"],
+        "correctAnswer": 0,
+        "explanation": "Câu hỏi xin advice / yêu cầu đề xuất giữa 2 lựa chọn → 'Should we...?' là chuẩn. 'Must' không hợp ngữ cảnh hỏi ý kiến."
+      },
+      {
+        "id": "r7",
+        "type": "multiple-choice",
+        "question": "Sentence nào phù hợp khi note trong runbook (formal documentation)?",
+        "options": [
+          "On-call engineers should escalate latency spikes above 500ms within 5 minutes.",
+          "On-call engineers should to escalate latency spikes above 500ms within 5 minutes.",
+          "On-call engineers must escalating latency spikes above 500ms.",
+          "On-call engineers shouldn't to escalate latency spikes."
+        ],
+        "correctAnswer": 0,
+        "explanation": "Đúng cấu trúc 'should + V nguyên mẫu'. Câu B thêm sai 'to'. Câu C sai dạng V-ing sau must. Câu D có 'to' sai."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 câu suggestion lịch sự cho teammate trong PR review về việc thiếu error handling (dùng 'should').",
+        "sampleAnswer": "We should wrap the external API call in a try-catch block so a downstream failure doesn't crash the whole request handler.",
+        "evaluationCriteria": [
+          "Dùng 'should + V nguyên mẫu' đúng cấu trúc (không có 'to')",
+          "Đề xuất kỹ thuật cụ thể (không chỉ 'add error handling')",
+          "Có lý do giải thích vì sao nên làm (tone constructive, không chê)"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 câu hỏi xin advice từ tech lead / client về 2 phương án (dùng 'Should we...?').",
+        "sampleAnswer": "Should we ship the partial feature this sprint and iterate next sprint, or hold the release until we can deliver the full experience in one go?",
+        "evaluationCriteria": [
+          "Dùng cấu trúc 'Should we + V nguyên mẫu?' đúng",
+          "Đưa ra 2 lựa chọn rõ ràng (không phải open-ended)",
+          "Cả 2 lựa chọn đều plausible — không phải straw man"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 1 sprint retro action item — kết hợp 1 câu 'should' (việc nên bắt đầu làm) + 1 câu 'shouldn't' (việc nên dừng).",
+        "sampleAnswer": "Next sprint, we should require a brief design doc for any task estimated above 5 story points so engineering and product align early. We also shouldn't merge any feature PR without at least one approval from outside the immediate sub-team.",
+        "evaluationCriteria": [
+          "Cả 2 câu dùng đúng 'should' và 'shouldn't' (V nguyên mẫu)",
+          "Action item cụ thể, measurable (không chung chung kiểu 'communicate better')",
+          "Tone constructive — đề xuất cải tiến, không trách móc"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w11-d02",
+    "week": 11,
+    "day": 2,
+    "order": 52,
+    "title": "Nhận xét hồi tố — lẽ ra phải làm khác (should have done)",
+    "technicalName": "Should Have + Past Participle",
+    "estimatedMinutes": 25,
+    "conceptMd": "Khi nhìn lại 1 quyết định trong quá khứ và **lẽ ra nên làm khác** — dùng `should have + V3 (past participle)`. Đây là **ngôn ngữ chính của postmortem và sprint retro**.\n\n**Cấu trúc:** `subject + should have + V3`\n\n**3 use case business:**\n\n1. **Postmortem — nhận lỗi diplomatically:**\n   - *We **should have caught** this in code review.* (lẽ ra đã catch — không catch)\n   - *I **should have flagged** the dependency risk earlier.*\n\n2. **Sprint retro — học hỏi:**\n   - *We **should have estimated** more buffer for the integration work.*\n   - *The team **should have looped in** security before shipping.*\n\n3. **Hindsight với client (cẩn thận):**\n   - *We **should have communicated** the timeline change sooner.* (own the mistake)\n\n**Negative:** `should not have / shouldn't have + V3`\n\n- *We **shouldn't have promised** Friday without checking the dependency calendar.*\n\n**Khác biệt quan trọng:**\n\n- *We **should fix** this.* (hiện tại/tương lai — nên làm)\n- *We **should have fixed** this.* (quá khứ — lẽ ra đã làm, nhưng không)\n\n**Tone tip:** dùng 'we' thay vì 'you' khi nói về lỗi đã xảy ra — share ownership, tránh đổ lỗi. *We should have...* nghe constructive, *You should have...* nghe accusatory.\n\n(tên kỹ thuật: Should Have + Past Participle — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "Trong postmortem, câu nào diễn đạt 'lẽ ra đã làm test này' đúng nhất?",
+        "options": [
+          "We should run this test.",
+          "We should have run this test.",
+          "We should running this test.",
+          "We are run this test."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Lẽ ra đã làm trong quá khứ nhưng không' → 'should have + V3' (run = past participle). Câu A nói về tương lai (nên làm), không phù hợp postmortem context."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "So sánh: 'We should test the rollback path.' vs 'We should have tested the rollback path.'",
+        "options": [
+          "Nghĩa giống hệt nhau",
+          "Câu 1 = đề xuất tương lai; câu 2 = nhìn lại lẽ ra đã làm",
+          "Câu 1 = quá khứ; câu 2 = tương lai",
+          "Câu 2 sai grammar"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Câu 1 là advice cho tương lai. Câu 2 là hindsight về quá khứ — chúng ta đã không test, giờ nhìn lại thấy lẽ ra phải test."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "We ___ ___ ___ the client about the deployment delay earlier — they found out from the status page first.",
+        "options": [
+          "should / have / notified",
+          "should / has / notified",
+          "should / have / notify",
+          "must / have / notified"
+        ],
+        "correctAnswer": 0,
+        "explanation": "'Should have notified' = lẽ ra đã thông báo. 'Notified' là V3 (past participle) của 'notify'."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Retro item nào tone constructive nhất?",
+        "options": [
+          "You should have caught this bug in QA.",
+          "QA should have caught this bug.",
+          "We should have caught this bug — let's add a test for this class of edge case to our regression suite.",
+          "QA didn't catch this bug, which is bad."
+        ],
+        "correctAnswer": 2,
+        "explanation": "Câu C: 'we' share ownership + action item cụ thể → constructive. Câu A và B đổ lỗi cho cá nhân/team khác. Câu D chê mà không có forward plan."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Câu nào diễn đạt regret về 1 commitment đã hứa với client?",
+        "options": [
+          "We shouldn't have promised Friday without checking dependencies.",
+          "We don't promise Friday.",
+          "We shouldn't promise Friday.",
+          "We aren't promising Friday."
+        ],
+        "correctAnswer": 0,
+        "explanation": "'Shouldn't have promised' = đã hứa rồi, giờ nhìn lại thấy không nên hứa → hindsight regret. Các câu khác nói về hiện tại/tương lai."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "Looking back, I ___ ___ ___ in security review before merging the auth refactor.",
+        "options": [
+          "should / have / looped",
+          "should / had / looped",
+          "should / have / loop",
+          "should / be / looping"
+        ],
+        "correctAnswer": 0,
+        "explanation": "'Looking back' là tín hiệu hindsight → 'should have looped' (V3 = looped, đúng quá khứ phân từ)."
+      },
+      {
+        "id": "r7",
+        "type": "multiple-choice",
+        "question": "Câu nào SAI về mặt grammar?",
+        "options": [
+          "We should have escalated this sooner.",
+          "We shouldn't have shipped without load testing.",
+          "We should have escalate this sooner.",
+          "We should have caught the regression in CI."
+        ],
+        "correctAnswer": 2,
+        "explanation": "Sau 'should have' phải là V3 (past participle): 'escalated', không phải 'escalate' (V nguyên mẫu)."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 câu postmortem nhận trách nhiệm cho 1 quyết định kỹ thuật không tối ưu trong quá khứ (dùng 'should have + V3').",
+        "sampleAnswer": "We should have implemented a feature flag from the start so we could roll back the broken integration to a subset of users instead of doing a full deploy revert.",
+        "evaluationCriteria": [
+          "Dùng 'should have + V3' đúng cấu trúc (past participle, không phải V nguyên mẫu)",
+          "Tone share ownership (dùng 'we', không 'you')",
+          "Cụ thể về what + impact nếu đã làm khác (không vague kiểu 'should have done better')"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 retro item dùng 'shouldn't have' nói về việc lẽ ra đã không nên làm — kèm action item để tránh lặp lại.",
+        "sampleAnswer": "We shouldn't have committed to the Q3 launch date before the design system migration was scoped — going forward, we'll only commit to dates after engineering and design have signed off on the technical plan.",
+        "evaluationCriteria": [
+          "Dùng 'shouldn't have + V3' đúng cấu trúc",
+          "Nêu rõ thứ không nên làm và lý do",
+          "Có forward-looking commitment / action item cụ thể"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 2-3 câu cho client report về 1 incident — gồm 1 câu thừa nhận (should have + V3) + 1 câu nói cách team sẽ làm khác lần sau (will / should).",
+        "sampleAnswer": "Looking back, we should have notified your team within 30 minutes of detecting the elevated error rate rather than waiting for the full root cause analysis. Going forward, our on-call playbook now requires a stakeholder notification within 15 minutes of any P1 incident, regardless of whether the root cause is yet identified.",
+        "evaluationCriteria": [
+          "Câu hindsight dùng 'should have + V3' rõ ràng",
+          "Tone professional và own the mistake (không defensive, không over-apologetic)",
+          "Có cam kết cải tiến cụ thể (process change, không chỉ 'we'll do better')"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w11-d03",
+    "week": 11,
+    "day": 3,
+    "order": 53,
+    "title": "Khuyến cáo mạnh và mang tính khẩn cấp (had better)",
+    "technicalName": "Had Better for Strong Advice / Warning",
+    "estimatedMinutes": 25,
+    "conceptMd": "Khi cần đẩy 1 lời khuyên **mạnh hơn 'should'** — kèm ý cảnh báo về hậu quả nếu không làm — dùng `had better + V`. Đây là **escalation modal** — tone urgent, không phải casual suggestion.\n\n**Cấu trúc:** `subject + had better + V (nguyên mẫu)` — thường viết tắt `'d better`\n\n- *We **had better fix** the memory leak before peak traffic on Monday.*\n- *You **'d better double-check** the migration script — it touches the production users table.*\n\n**Phổ thái urgent ngầm:** had better đi kèm **hậu quả nếu không làm** (dù có thể không nói ra):\n\n- *We **'d better push** the patch tonight — otherwise the SLA will breach by morning.*\n\n**So sánh tone trong PR review:**\n\n- *You **could** add a comment here.* → optional, nhẹ\n- *You **should** add a comment here.* → đề xuất\n- *You **'d better** add a comment here.* → strong, gần như cảnh báo (chỉ dùng khi thực sự critical)\n\n**Negative:** `had better not + V` (lưu ý: 'not' ở giữa, không phải 'hadn't better')\n\n- *We **'d better not promise** Friday until we confirm the dependency.*\n\n**Khi nào KHÔNG nên dùng had better:**\n\n- Trong casual suggestion (dùng should)\n- Với client cấp cao trong email formal (sound như đe dọa)\n- Khi không thực sự có consequence — dùng quá nhiều sẽ mất tác dụng\n\n**Rule of thumb:** dành 'had better' cho khi escalation thực sự cần thiết (1-2 lần per tuần là nhiều).\n\n(tên kỹ thuật: Had Better — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "Câu nào dùng đúng tone cho situation: production database gần hết storage, cần action gấp?",
+        "options": [
+          "We could clean up old logs.",
+          "We should clean up old logs.",
+          "We had better clean up old logs tonight — disk usage hits 95% by tomorrow morning.",
+          "We are cleaning up old logs."
+        ],
+        "correctAnswer": 2,
+        "explanation": "Situation có urgency rõ + hậu quả cụ thể nếu không làm → 'had better' phù hợp. 'Should' không truyền đủ urgency, 'could' quá nhẹ."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Trong daily Slack channel, câu nào sound NATURAL hơn cho 1 suggestion casual?",
+        "options": [
+          "You'd better update your branch from main before merging.",
+          "You should update your branch from main before merging.",
+          "You must update your branch from main before merging.",
+          "You will update your branch from main before merging."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Should' là default cho daily advice. 'You'd better' đúng grammar nhưng tone hơi nặng cho việc thường ngày — dễ sound như cảnh báo."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "We ___ ___ run the schema validation in staging first — last time we skipped it, the migration corrupted 12 user records.",
+        "options": [
+          "had / better",
+          "have / better",
+          "had / well",
+          "must / better"
+        ],
+        "correctAnswer": 0,
+        "explanation": "'Had better' = strong advice với history of consequence. Cấu trúc: had + better + V (run)."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Câu negative nào ĐÚNG?",
+        "options": [
+          "We hadn't better promise Friday.",
+          "We didn't had better promise Friday.",
+          "We had better not promise Friday until the dependencies are confirmed.",
+          "We don't had better promise Friday."
+        ],
+        "correctAnswer": 2,
+        "explanation": "Negative của 'had better' = 'had better NOT + V'. 'Not' đứng SAU 'better', KHÔNG đứng trước 'had'."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Tone nào phù hợp nhất khi escalate cho on-call engineer (1 giờ trước SLA breach)?",
+        "options": [
+          "You could look into this when you have time.",
+          "You should investigate this in your next standup.",
+          "You'd better jump on this now — we have less than an hour before the SLA breach.",
+          "You investigate this please."
+        ],
+        "correctAnswer": 2,
+        "explanation": "Situation: < 1 giờ tới SLA breach = real urgency + consequence rõ → 'had better' chính xác. 'Should' và 'could' đều mất tính cấp bách."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "You ___ ___ test the rollback procedure before the release — if it fails in production, we have no fallback.",
+        "options": [
+          "had / better",
+          "did / better",
+          "have / better",
+          "be / better"
+        ],
+        "correctAnswer": 0,
+        "explanation": "'Had better' + V nguyên mẫu (test). Câu có consequence rõ ('we have no fallback') = đúng case dùng had better."
+      },
+      {
+        "id": "r7",
+        "type": "multiple-choice",
+        "question": "Câu nào dùng SAI tone (over-escalation)?",
+        "options": [
+          "You'd better fix the typo in the email subject.",
+          "We'd better stop the deploy — error rates are climbing.",
+          "We'd better notify legal before publishing this clause.",
+          "You'd better double-check the production credentials before running this script."
+        ],
+        "correctAnswer": 0,
+        "explanation": "Sửa typo email = không có real consequence → dùng 'had better' quá nặng, sound như cảnh báo cho việc nhỏ. 'You should fix the typo' phù hợp hơn. Các câu khác đều có consequence thật."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 câu cảnh báo cho team về 1 task technical có rủi ro thật (dùng 'had better' + nêu hậu quả nếu không làm).",
+        "sampleAnswer": "We had better add a feature flag to the new checkout flow before tomorrow's release — if we hit any conversion regression, a full deploy revert would take at least 30 minutes during peak shopping hours.",
+        "evaluationCriteria": [
+          "Dùng 'had better + V nguyên mẫu' đúng cấu trúc",
+          "Có hậu quả cụ thể nếu không làm (đây là điều kiện để 'had better' không sound thừa)",
+          "Situation thực sự cần escalation — không over-use cho việc nhỏ"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 câu dạng negative ('had better not') để khuyên team KHÔNG làm 1 việc có rủi ro.",
+        "sampleAnswer": "We had better not run the data migration during business hours — the table lock can cause read timeouts for active sessions across all merchant accounts.",
+        "evaluationCriteria": [
+          "Cấu trúc: 'had better NOT + V' (không phải 'hadn't better')",
+          "Có lý do rõ ràng vì sao không nên làm",
+          "Tone urgent nhưng professional, không panicky"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 2 câu so sánh tone: câu 1 dùng 'should' cho casual advice, câu 2 dùng 'had better' cho cùng chủ đề nhưng escalation hơn (cho thấy bạn hiểu khi nào dùng cái nào).",
+        "sampleAnswer": "In a normal sprint, we should run smoke tests after each merge to catch regressions early. But with the Black Friday traffic peak this week, we had better also run full load tests every night until Sunday — a single performance regression could cost the client tens of thousands in lost orders.",
+        "evaluationCriteria": [
+          "Câu 1: 'should + V' cho casual best practice",
+          "Câu 2: 'had better + V' với consequence rõ ràng (real escalation)",
+          "2 câu thể hiện rõ sự khác biệt về urgency / stakes"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w11-d04",
+    "week": 11,
+    "day": 4,
+    "order": 54,
+    "title": "Nói điều không nên làm và phê bình hồi tố (shouldn't / shouldn't have)",
+    "technicalName": "Negative Advice — Shouldn't / Shouldn't Have",
+    "estimatedMinutes": 25,
+    "conceptMd": "Để khuyên KHÔNG làm điều gì đó — dùng `shouldn't` (hiện tại/tương lai) hoặc `shouldn't have + V3` (quá khứ hindsight). Cả 2 đều là **diplomatic alternatives** cho 'don't' / 'you can't'.\n\n**1. Shouldn't + V (advice không nên làm — present/future):**\n\n- *We **shouldn't merge** without at least one review.* (policy reminder)\n- *You **shouldn't push** directly to main.* (lời nhắc nhẹ nhàng)\n- *We **shouldn't promise** anything until the architecture review is done.*\n\n**2. Shouldn't have + V3 (hindsight regret về điều đã làm):**\n\n- *We **shouldn't have shipped** without QA sign-off.* (đã ship rồi, giờ nhìn lại không nên)\n- *I **shouldn't have committed** to that timeline without checking with the team.*\n\n**3. Had better not (đã học ở Day 3) — escalation, urgent:**\n\n- *We **had better not deploy** today — traffic is too high.*\n\n**So sánh tone:**\n\n- *Don't push to main.* → cộc lốc, command\n- *You shouldn't push to main.* → diplomatic advice ✓\n- *You'd better not push to main.* → strong warning, có consequence\n- *You can't push to main.* → policy / technical rule\n\n**Pattern PR review constructive:** thay vì *'Don't do X'*, viết *'We probably shouldn't do X because Y'* — sound như peer advice thay vì gatekeeping.\n\n**Common mistake:**\n\n- ❌ *We shouldn't to merge.*\n- ✅ *We shouldn't merge.* (sau shouldn't là V nguyên mẫu, KHÔNG có 'to')\n\n(tên kỹ thuật: Shouldn't / Shouldn't Have — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "PR review feedback nào diplomatic nhất khi reviewer thấy 1 anti-pattern?",
+        "options": [
+          "Don't use console.log in production code.",
+          "We shouldn't leave console.log statements in production code — let's swap this for the logger before merge.",
+          "Why did you put console.log here?",
+          "You can't use console.log."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Câu B: 'shouldn't' = diplomatic advice + 'we' share ownership + đề xuất thay thế. Câu A cộc lốc, câu C accusatory, câu D incorrect (technically có dùng được)."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Postmortem entry nào diễn đạt đúng hindsight regret?",
+        "options": [
+          "We shouldn't ship the auth change at 5 PM.",
+          "We shouldn't have shipped the auth change at 5 PM — we lost the ability to roll back during business hours.",
+          "We don't ship the auth change at 5 PM.",
+          "We won't have shipped the auth change at 5 PM."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Đã ship rồi, giờ nhìn lại hối hận → 'shouldn't have + V3'. Câu A nói về hiện tại/tương lai (chưa ship). Câu C là negative habit, không phải regret."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "We ___ ___ ___ to the new framework version this sprint — the team hasn't had time to read the migration guide.",
+        "options": [
+          "shouldn't / / upgrade",
+          "shouldn't / have / upgrade",
+          "shouldn't / have / upgraded",
+          "should / have / upgrade"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Nói về hiện tại/tương lai (chưa upgrade, đề xuất không nên) → 'shouldn't upgrade' (V nguyên mẫu, không có 'to'). Câu C ('shouldn't have upgraded') sai vì chưa upgrade mà nói hindsight."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Câu nào SAI grammar?",
+        "options": [
+          "We shouldn't merge without tests.",
+          "We shouldn't have merged without tests.",
+          "We shouldn't to merge without tests.",
+          "We shouldn't merge without running QA first."
+        ],
+        "correctAnswer": 2,
+        "explanation": "Sau 'shouldn't' (hoặc 'should') KHÔNG có 'to' — phải là V nguyên mẫu (merge), không phải 'to merge'."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Pair: câu nào diễn đạt 'we did it and now regret it'?",
+        "options": [
+          "We shouldn't deploy on Friday.",
+          "We shouldn't have deployed on Friday.",
+          "We shouldn't be deploying on Friday.",
+          "We don't deploy on Friday."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Shouldn't have deployed' = đã deploy rồi, giờ nhìn lại thấy sai → hindsight regret. Các câu khác đều nói về present/general."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "Looking back at the Q3 plan, we ___ ___ ___ to deliver all 8 features without descoping at least 2.",
+        "options": [
+          "shouldn't / have / committed",
+          "shouldn't / / commit",
+          "should / have / committed",
+          "shouldn't / had / commit"
+        ],
+        "correctAnswer": 0,
+        "explanation": "'Looking back' = hindsight signal → 'shouldn't have committed' (V3 = committed). Đã commit rồi và giờ nhìn lại."
+      },
+      {
+        "id": "r7",
+        "type": "multiple-choice",
+        "question": "Diplomatic team message nào tốt nhất sau khi 1 teammate push thẳng vào main?",
+        "options": [
+          "You shouldn't push to main without a PR — let's add a branch protection rule so this can't happen accidentally.",
+          "Don't push to main!",
+          "You broke the rules.",
+          "You shouldn't have pushed to main."
+        ],
+        "correctAnswer": 0,
+        "explanation": "Câu A: 'shouldn't' (forward-looking) + đề xuất systemic fix (branch protection) = constructive. Câu D đúng grammar nhưng chỉ nhìn lại không có solution. Câu B và C accusatory."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 câu PR review feedback diplomatic về 1 code pattern không nên dùng (dùng 'we shouldn't' + suggest alternative).",
+        "sampleAnswer": "We shouldn't catch and swallow exceptions silently here — let's at least log the error with context so on-call has something to investigate when this fires in production.",
+        "evaluationCriteria": [
+          "Dùng 'shouldn't + V nguyên mẫu' đúng (không có 'to')",
+          "Có đề xuất alternative — không chỉ chê",
+          "Tone peer advice (dùng 'we' / 'let's'), không accusatory"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 câu postmortem nhận lỗi về 1 quyết định đã làm (dùng 'shouldn't have + V3' + impact của lỗi).",
+        "sampleAnswer": "We shouldn't have rolled out the cache change to 100% of traffic in a single step — the resulting cold-cache thundering herd took down 3 downstream services for 12 minutes before we could revert.",
+        "evaluationCriteria": [
+          "Dùng 'shouldn't have + V3' đúng cấu trúc (V3 = past participle)",
+          "Tone own the mistake (dùng 'we', không 'you')",
+          "Có thông tin về impact cụ thể (duration, scope) — không vague"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 2 câu — câu 1 dùng 'shouldn't' cho 1 rule hiện tại của team; câu 2 dùng 'shouldn't have' nhìn lại 1 lần đã không tuân thủ rule đó.",
+        "sampleAnswer": "As a rule, we shouldn't merge any database migration without a documented rollback plan attached to the PR. Last week, we shouldn't have merged the index rebuild migration without that plan — when the index build slowed reads by 40%, we had to write the rollback procedure under pressure during a live incident.",
+        "evaluationCriteria": [
+          "Câu 1: 'shouldn't + V' nói về rule chung (present)",
+          "Câu 2: 'shouldn't have + V3' về 1 lần cụ thể đã vi phạm (past)",
+          "2 câu liên kết logic — rule và 1 case vi phạm minh họa why rule tồn tại"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w11-d05",
+    "week": 11,
+    "day": 5,
+    "order": 55,
+    "title": "Tổng hợp — viết feedback PR review và sprint retro chuyên nghiệp",
+    "technicalName": "Should / Ought to / Had Better Review",
+    "estimatedMinutes": 30,
+    "conceptMd": "Tuần này bạn đã học 4 cách diễn đạt advice với độ urgency và thời gian khác nhau. Tổng kết để **chọn đúng tone** trong feedback context.\n\n**Decision flow — chọn modal nào?**\n\n1. **Casual advice / suggestion** → `should` (default)\n   - *We should consider adding a feature flag.*\n\n2. **Hindsight về quyết định đã làm trong quá khứ** → `should have + V3`\n   - *We should have caught this in QA.*\n\n3. **Strong advice có consequence rõ** → `had better + V`\n   - *We'd better fix the leak before Monday's traffic peak.*\n\n4. **Advice không nên làm (present/future)** → `shouldn't + V`\n   - *We shouldn't merge without review.*\n\n5. **Hindsight regret việc đã làm** → `shouldn't have + V3`\n   - *We shouldn't have promised Friday.*\n\n**Tone ladder (nhẹ → nặng):**\n\n- *could* → *might want to* → *should* → *ought to* → *had better* → *must*\n\n**Pattern PR review chuyên nghiệp:**\n\n> *We **should** extract this into a helper — it's repeated in 3 places. We probably **shouldn't** rely on the global state here; passing it as a parameter would make this testable. For the cache invalidation, we **had better** add a TTL — without one, we'll see stale data after the next deploy.*\n\n**Pattern retro action items:**\n\n> *Looking back, we **should have** loop in security earlier. Next sprint, we **should** require a security checklist on all auth-related PRs. We **shouldn't** commit to dates before the team has scoped the work.*\n\n**Common mistakes:**\n\n- ❌ *We should to add tests.* → ✅ *We should add tests.*\n- ❌ *We should had added tests.* → ✅ *We should have added tests.*\n- ❌ *We hadn't better deploy.* → ✅ *We had better not deploy.*\n\n(tên kỹ thuật: Should / Ought to / Had Better Review — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "Trong PR review, câu nào sound nhất khi đề xuất 1 refactor nhẹ (không bắt buộc)?",
+        "options": [
+          "You must extract this into a helper.",
+          "You should extract this into a helper.",
+          "You had better extract this into a helper.",
+          "You will extract this into a helper."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Refactor nhẹ, không urgent → 'should' là default tone. 'Must' quá strong, 'had better' gợi consequence không có ở đây, 'will' là tuyên bố không phải advice."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Postmortem: bug đã ship vì skip code review. Câu nào diễn đạt hindsight đúng?",
+        "options": [
+          "We shouldn't merge without code review.",
+          "We shouldn't have merged without code review.",
+          "We had better not merge without code review.",
+          "We should have not merged without code review."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Việc đã làm trong quá khứ + giờ nhìn lại hối hận → 'shouldn't have + V3'. Câu A nói về general rule (present). Câu D sai word order ('should not have' OK nhưng 'should have not' awkward)."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "We ___ ___ patch the security vulnerability tonight — the CVE will be public tomorrow morning.",
+        "options": [
+          "had / better",
+          "should / have",
+          "shouldn't / have",
+          "are / better"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Real urgency + consequence cụ thể (CVE goes public tomorrow) → 'had better + V'. 'Should' không đủ urgency."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Sprint retro entry nào tự nhiên và constructive nhất?",
+        "options": [
+          "We should have planned better last sprint.",
+          "Looking back, we should have descoped the search refactor when the auth dependency slipped — next sprint, we should add a mid-sprint checkpoint to surface dependency risks earlier.",
+          "We must planned better.",
+          "Sprint was bad. We did wrong things."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Câu B: hindsight cụ thể ('should have descoped' + lý do) + forward action ('should add checkpoint'). Câu A vague. Câu C grammar wrong. Câu D không actionable."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Câu nào SAI?",
+        "options": [
+          "We had better deploy now.",
+          "We had better not deploy now.",
+          "We hadn't better deploy now.",
+          "We shouldn't deploy now."
+        ],
+        "correctAnswer": 2,
+        "explanation": "'Hadn't better' không phải dạng negative của 'had better'. Negative đúng là 'had better NOT + V'."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "Going forward, we ___ commit to release dates until engineering ___ ___ off on the technical plan.",
+        "options": [
+          "shouldn't / has / signed",
+          "should / has / sign",
+          "shouldn't / have / signed",
+          "shouldn't / had / signed"
+        ],
+        "correctAnswer": 0,
+        "explanation": "'Shouldn't commit' = forward-looking rule. 'Engineering' (singular collective) → 'has signed' (Present Perfect — đã sign off và còn relevant)."
+      },
+      {
+        "id": "r7",
+        "type": "multiple-choice",
+        "question": "Sequence nào dùng modal đúng theo decision flow?",
+        "options": [
+          "We had better add tests (casual suggestion). We should have shipped without QA (regret).",
+          "We should add tests (casual suggestion). We shouldn't have shipped without QA (regret).",
+          "We must add tests. We are shipping without QA.",
+          "We add tests. We shipped without QA."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Casual suggestion = 'should'. Hindsight regret = 'shouldn't have + V3'. Câu A đảo ngược: 'had better' cho suggestion casual là over-escalation; 'should have shipped' nghĩa lẽ ra đã ship (positive), không phải regret."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 3 câu feedback PR review — kết hợp 1 câu 'should' (nice-to-have), 1 câu 'shouldn't' (anti-pattern), 1 câu 'had better' (critical issue).",
+        "sampleAnswer": "We should rename this variable from `data` to `userProfile` so the intent is obvious at the call site. We shouldn't swallow this exception with an empty catch block — at minimum, let's log the error with the request ID. We had better add input validation here before merging — without it, a malformed payload can crash the worker and block the entire queue.",
+        "evaluationCriteria": [
+          "3 câu dùng đúng 3 modals: should / shouldn't / had better",
+          "Mỗi câu khớp đúng tone với severity (nice-to-have / anti-pattern / critical)",
+          "Tone peer review constructive — không gatekeeping"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 đoạn retro action item (3 câu) — gồm: 1 hindsight ('should have'), 1 forward rule ('should'), 1 boundary ('shouldn't').",
+        "sampleAnswer": "Looking back, we should have flagged the third-party API rate limit during sprint planning instead of discovering it mid-implementation. Next sprint, we should add a 'known external dependencies' section to every story over 5 points. We also shouldn't accept new scope additions mid-sprint without an explicit re-prioritization discussion with the product owner.",
+        "evaluationCriteria": [
+          "Câu 1: 'should have + V3' cho hindsight về sprint vừa rồi",
+          "Câu 2: 'should + V' cho forward-looking rule cụ thể",
+          "Câu 3: 'shouldn't + V' cho boundary rõ ràng — measurable, không vague"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 1 đoạn rewrite — chuyển câu cộc lốc 'Don't merge without tests. You broke the build yesterday. Add tests next time.' thành feedback diplomatic dùng modals đã học.",
+        "sampleAnswer": "We probably shouldn't merge feature PRs without at least one test covering the happy path — looking back, we shouldn't have merged yesterday's change without the regression test, since it broke the build for the rest of the team. Going forward, we should require a passing test suite as part of the merge checklist so this doesn't slip through again.",
+        "evaluationCriteria": [
+          "Có ít nhất 2 modals khác nhau (shouldn't + shouldn't have, hoặc tương tự)",
+          "Tone diplomatic — share ownership ('we'), không accusatory ('you')",
+          "Có forward action (cải tiến quy trình), không chỉ trách quá khứ"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w12-d01",
+    "week": 12,
+    "day": 1,
+    "order": 56,
+    "title": "Diễn đạt nghĩa vụ — áp lực bên trong và bên ngoài (must vs have to)",
+    "technicalName": "Must vs Have to",
+    "estimatedMinutes": 25,
+    "conceptMd": "`Must` và `have to` cùng diễn đạt **nghĩa vụ/bắt buộc**, nhưng nguồn áp lực khác nhau — chọn sai sẽ thay đổi tone của message.\n\n**1. Must — áp lực TỪ BÊN TRONG (personal conviction, internal rule, urgency tự cảm nhận):**\n\n- *We **must** ship this before the conference.* (mình quyết, mình tin nó quan trọng)\n- *I **must** finish the review tonight.* (tự ép mình)\n- *We **must** address the security finding.* (nội bộ thấy critical)\n\n**2. Have to — áp lực TỪ BÊN NGOÀI (rule, contract, regulation, người khác):**\n\n- *We **have to** complete SOC2 audit by Q4.* (compliance yêu cầu)\n- *I **have to** be on the client call at 10 AM.* (lịch của client)\n- *Engineers **have to** use 2FA.* (company policy)\n\n**Khi viết cho client — tone difference quan trọng:**\n\n- *We **must** deliver on time.* → sound như mình tự cam kết (strong, đáng tin)\n- *We **have to** deliver on time.* → sound như bị ép (passive, less ownership)\n\n**Conjugation lưu ý:**\n\n- *must* không thay đổi theo subject: I/you/we/they/he/she **must**\n- *have to* thay đổi: I/you/we/they **have to**; he/she/it **has to**\n\n**Past tense:** must KHÔNG có past (dùng 'had to'):\n\n- ❌ *We musted run tests.* → ✅ *We had to run tests.*\n\nTrong daily PM language: **must** cho self-imposed commitment; **have to** cho external constraint mà mình đang truyền đạt.\n\n(tên kỹ thuật: Must vs Have to — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "Compliance yêu cầu hoàn thành audit Q4 — câu nào tone đúng nhất khi báo cáo lên management?",
+        "options": [
+          "We must complete the SOC2 audit by Q4.",
+          "We have to complete the SOC2 audit by Q4 to keep our enterprise customer contracts.",
+          "We should complete the SOC2 audit by Q4.",
+          "We could complete the SOC2 audit by Q4."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Compliance = áp lực bên ngoài (contract requirement) → 'have to'. Câu B đúng tone và có lý do external rõ ràng. 'Must' OK nhưng ngụ ý self-imposed."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Self-imposed commitment trong all-hands: 'Quý này team sẽ ship được major feature' — câu nào natural nhất?",
+        "options": [
+          "We have to ship the new dashboard this quarter.",
+          "We must ship the new dashboard this quarter — it's the cornerstone of our enterprise pricing tier.",
+          "We could ship the new dashboard this quarter.",
+          "We are shipping the new dashboard this quarter."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Tự cam kết + có lý do internal strong (pricing tier) → 'must' truyền tải conviction. 'Have to' nghe như bị ép."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "All engineers ___ ___ use 2FA when accessing the production cluster — it's a company-wide security policy.",
+        "options": [
+          "have / to",
+          "must / to",
+          "has / to",
+          "are / to"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Áp lực bên ngoài (company policy) → 'have to'. 'Engineers' (plural) → 'have', không 'has'."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Báo client về lịch của mình: 'Sáng mai tôi không tham gia call được vì có khám sức khỏe.' Câu nào tự nhiên?",
+        "options": [
+          "I must go to a medical check-up tomorrow morning.",
+          "I have to go to a medical check-up tomorrow morning, so I'll send Mai to cover for me.",
+          "I should go to a medical check-up.",
+          "I could go to a medical check-up."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Appointment scheduled = external constraint → 'have to'. 'Must' nghe lạ vì khám sức khỏe không phải self-imposed mission."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Quá khứ: 'tuần trước team đã phải làm hotfix vào weekend'. Câu nào ĐÚNG?",
+        "options": [
+          "Last weekend, we musted ship a hotfix.",
+          "Last weekend, we must shipped a hotfix.",
+          "Last weekend, we had to ship a hotfix because of the critical security finding.",
+          "Last weekend, we must ship a hotfix."
+        ],
+        "correctAnswer": 2,
+        "explanation": "Must KHÔNG có dạng past — bắt buộc dùng 'had to'. 'Musted' không tồn tại; 'must shipped' sai grammar."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "The client ___ ___ approve the contract by Friday — their procurement team needs 2 weeks lead time before the project start.",
+        "options": [
+          "has / to",
+          "have / to",
+          "must / to",
+          "is / to"
+        ],
+        "correctAnswer": 0,
+        "explanation": "External constraint (procurement timeline) → 'have to'. 'Client' = singular → 'has to'."
+      },
+      {
+        "id": "r7",
+        "type": "multiple-choice",
+        "question": "Câu nào diễn đạt INTERNAL conviction strong nhất (mình tự thấy critical)?",
+        "options": [
+          "We must address the memory leak before scaling to 10x traffic.",
+          "We have to address the memory leak.",
+          "We could address the memory leak.",
+          "We are addressing the memory leak."
+        ],
+        "correctAnswer": 0,
+        "explanation": "'Must' + reason internal (scaling decision của team) → conviction strong. 'Have to' nghe như có người khác ép, không phù hợp khi team tự nhận ra critical."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 câu báo cáo lên management dùng 'have to' về 1 ràng buộc external (compliance, contract, regulation) team đang phải đáp ứng.",
+        "sampleAnswer": "We have to migrate all customer PII to the EU data region before March, since the new GDPR enforcement guidance requires regional storage for any EU-based merchant accounts.",
+        "evaluationCriteria": [
+          "Dùng 'have to' (hoặc 'has to') đúng SV agreement",
+          "Có external constraint rõ ràng (regulation, contract, third party)",
+          "Tone professional, đưa context rõ vì sao phải làm"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 câu cho all-hands meeting dùng 'must' để truyền tải 1 commitment internal team tự đặt ra cho quý này.",
+        "sampleAnswer": "This quarter, we must reduce our P0 incident frequency by at least 50% — without that, we can't credibly pitch enterprise contracts with stricter SLA terms.",
+        "evaluationCriteria": [
+          "Dùng 'must + V nguyên mẫu' đúng cấu trúc",
+          "Cam kết do team tự đặt (internal conviction), không phải bị ép từ ngoài",
+          "Có lý do giải thích vì sao critical (link tới business outcome)"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 2 câu so sánh — câu 1 dùng 'must' (internal), câu 2 dùng 'have to' (external) — cùng chủ đề (vd: shipping deadline), để showcase bạn hiểu khác biệt nguồn áp lực.",
+        "sampleAnswer": "We must finalize the API contract this week — the longer we wait, the more rework the frontend team will have to do once they start integration. On top of that, we have to publish the contract to the partner portal by Friday so our integration partners can begin their own implementation work on schedule.",
+        "evaluationCriteria": [
+          "Câu 1: 'must' cho self-imposed reason (team's own quality/efficiency)",
+          "Câu 2: 'have to' cho external constraint (partners, contract, schedule of others)",
+          "2 câu thể hiện rõ sự khác biệt giữa internal vs external pressure"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w12-d02",
+    "week": 12,
+    "day": 2,
+    "order": 57,
+    "title": "Phân biệt nghĩa vụ và lệnh cấm (don't have to vs mustn't)",
+    "technicalName": "Don't Have to vs Mustn't",
+    "estimatedMinutes": 25,
+    "conceptMd": "Đây là **cặp dễ nhầm lẫn nguy hiểm nhất** trong English modals. Cùng có 'not', nhưng nghĩa **hoàn toàn ngược nhau** — sai có thể gây hiểu lầm nghiêm trọng với client.\n\n**1. Don't have to / doesn't have to — KHÔNG bắt buộc, là OPTIONAL:**\n\n- *You **don't have to** join the kickoff call.* (không cần đi — tự chọn)\n- *We **don't have to** finish by Friday — the client said Monday is fine.* (deadline đã được nới)\n- *Engineers **don't have to** be on Slack after 6 PM.* (allowed to be off)\n\n**2. Mustn't / must not — CẤM, KHÔNG ĐƯỢC PHÉP làm:**\n\n- *You **mustn't** push directly to main.* (cấm — branch protection rule)\n- *We **mustn't** share customer data with third parties.* (forbidden by policy)\n- *Engineers **mustn't** disable 2FA.* (security violation)\n\n**Test bằng paraphrase:**\n\n- *don't have to* = 'it's OK if you do, it's OK if you don't'\n- *mustn't* = 'you are not allowed — there are consequences if you do'\n\n**Common mistake — sai nguy hiểm trong client email:**\n\n- ❌ *You mustn't worry about the timeline.* (= cấm bạn lo lắng — kỳ quặc)\n- ✅ *You don't have to worry about the timeline.* (= không cần lo, mọi chuyện ổn)\n\n- ❌ *Engineers don't have to share credentials in Slack.* (= optional — sai nghiêm trọng)\n- ✅ *Engineers mustn't share credentials in Slack.* (= forbidden)\n\n**Trong policy docs / runbooks:** dùng **mustn't** cho prohibitions, **don't have to** cho non-mandatory steps. Nhầm 2 cái này = security incident hoặc miscommunication với client.\n\n(tên kỹ thuật: Don't Have to vs Mustn't — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "Security policy: 'Engineers không được phép disable 2FA' — câu nào đúng?",
+        "options": [
+          "Engineers don't have to disable 2FA.",
+          "Engineers mustn't disable 2FA.",
+          "Engineers shouldn't have disabled 2FA.",
+          "Engineers don't need disable 2FA."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Không được phép = bị cấm' → 'mustn't'. Câu A nghĩa NGƯỢC LẠI (= optional, không bắt buộc disable) — sai nghiêm trọng cho security context."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Email cho client: 'Anh không cần lo về performance, chúng tôi đã optimize.' — câu nào ĐÚNG?",
+        "options": [
+          "You mustn't worry about performance — we've already optimized the queries.",
+          "You don't have to worry about performance — we've already optimized the queries.",
+          "You shouldn't have worried about performance.",
+          "You aren't worrying about performance."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Không cần lo' = optional, không bắt buộc → 'don't have to'. Câu A ('mustn't worry') = CẤM bạn lo — nghe kỳ quặc và preachy với client."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "You ___ ___ ___ commit secrets like API keys to the git repo — it's an immediate security incident if you do.",
+        "options": [
+          "mustn't / / commit",
+          "don't / have to / commit",
+          "shouldn't / have / committed",
+          "don't / need / commit"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Có consequence ('immediate security incident') = prohibition → 'mustn't commit'. Câu B nghĩa NGƯỢC ('không bắt buộc commit') — sai nghiêm trọng."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Onboarding doc: 'New engineers don't need attend the security training in the first week (it's available anytime later).' — câu nào đúng tone?",
+        "options": [
+          "New engineers mustn't attend the security training in the first week.",
+          "New engineers don't have to attend the security training in the first week — it's available on-demand later.",
+          "New engineers shouldn't attend the security training.",
+          "New engineers must attend the security training."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Optional (có thể đi sau cũng được) → 'don't have to'. Câu A ('mustn't attend') = CẤM tham dự — sai hoàn toàn ý nghĩa."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Câu nào diễn đạt 'optional' đúng?",
+        "options": [
+          "You mustn't fill out the optional feedback form.",
+          "You don't have to fill out the optional feedback form.",
+          "You shouldn't fill out the feedback form.",
+          "You can't fill out the feedback form."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Optional → 'don't have to'. Câu A cấm điền (mustn't = cấm); câu D nghĩa technically không làm được; cả 2 sai."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "Customer data ___ ___ be shared with marketing teams or external partners without explicit GDPR consent.",
+        "options": [
+          "mustn't",
+          "doesn't have to",
+          "shouldn't have",
+          "don't have to"
+        ],
+        "correctAnswer": 0,
+        "explanation": "GDPR context + prohibition rõ ràng → 'mustn't'. 'Doesn't have to' nghĩa NGƯỢC (= optional to share) — security/compliance nightmare."
+      },
+      {
+        "id": "r7",
+        "type": "multiple-choice",
+        "question": "Pair: câu nào diễn đạt 'không bị bắt buộc' (optional)?",
+        "options": [
+          "You mustn't review the doc before Friday.",
+          "You don't have to review the doc before Friday — Monday is the actual deadline.",
+          "You can't review the doc before Friday.",
+          "You shouldn't review the doc before Friday."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Optional, có flexibility → 'don't have to'. Câu A cấm review trước Friday — không phải nghĩa người nói muốn truyền tải."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 câu policy/rule dùng 'mustn't' để cấm 1 hành vi cụ thể trong team (security, compliance, hoặc engineering policy).",
+        "sampleAnswer": "Engineers mustn't merge any PR that touches the billing service without an explicit approval from the finance compliance lead — this is a non-negotiable control for our SOX audit.",
+        "evaluationCriteria": [
+          "Dùng 'mustn't + V nguyên mẫu' đúng cấu trúc",
+          "Hành vi bị cấm cụ thể (không vague)",
+          "Có lý do/consequence rõ ràng — chứng minh đây thực sự là prohibition, không phải nice-to-have"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 câu reassuring cho client dùng 'you don't have to' để cho biết họ không cần lo / không bắt buộc làm gì đó.",
+        "sampleAnswer": "You don't have to attend every sprint demo — we'll send a 5-minute recap video each Friday so your team can stay aligned without committing the full 30 minutes.",
+        "evaluationCriteria": [
+          "Dùng 'don't have to + V nguyên mẫu' đúng cấu trúc",
+          "Tone reassuring (giải tỏa áp lực cho client)",
+          "Có alternative / replacement đề xuất — không chỉ nói 'không cần làm'"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 2 câu cùng chủ đề (vd: code review process) — câu 1 dùng 'mustn't' (prohibition), câu 2 dùng 'don't have to' (optional). Showcase rõ khác biệt.",
+        "sampleAnswer": "You mustn't approve your own pull request — this is enforced by branch protection and bypassing it would constitute a policy violation. However, you don't have to request a review from every member of the team — one approval from a relevant code owner is sufficient under our current guidelines.",
+        "evaluationCriteria": [
+          "Câu 1: 'mustn't' cho hành vi thực sự bị cấm (có rule/consequence)",
+          "Câu 2: 'don't have to' cho hành vi optional (không bắt buộc nhưng allowed)",
+          "2 câu liên kết logic và minh họa rõ khác biệt giữa prohibition vs optional"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w12-d03",
+    "week": 12,
+    "day": 3,
+    "order": 58,
+    "title": "Giải thích quyết định trong quá khứ (had to / didn't have to)",
+    "technicalName": "Past Obligation — Had to / Didn't Have to",
+    "estimatedMinutes": 25,
+    "conceptMd": "Khi báo cáo về 1 nghĩa vụ trong quá khứ — vì must KHÔNG có dạng past — phải dùng `had to + V` cho mọi nghĩa obligation (cả internal lẫn external).\n\n**1. Had to + V — nghĩa vụ/bắt buộc trong quá khứ:**\n\n- *We **had to roll back** the deploy after the spike in 500 errors.* (bắt buộc do situation)\n- *I **had to skip** the demo because the production incident took priority.* (do circumstance)\n- *The team **had to work** the weekend to meet the audit deadline.*\n\n**Quan trọng:** 'had to' bao trùm CẢ 'must' (internal) lẫn 'have to' (external) khi nói về quá khứ:\n\n- *We must finish today.* (hiện tại, internal)\n- *We had to finish that day.* (quá khứ — không phân biệt nguồn áp lực)\n\n**2. Didn't have to + V — KHÔNG cần phải làm (nhưng có thể đã làm hoặc không):**\n\n- *We **didn't have to** stay late — the build passed on the first try.* (không bị bắt buộc, không phải làm)\n- *I **didn't have to** rewrite the test — Mai had already done it.* (không cần do được giải thoát)\n\n**Lưu ý subtle:** 'didn't have to' KHÔNG nói rõ có làm hay không — chỉ nói 'không bị bắt buộc':\n\n- *We didn't have to attend, but we joined anyway to support the team.* (không bắt buộc nhưng có làm)\n- *We didn't have to attend, so we used the time to clear our backlog.* (không bắt buộc, không làm)\n\n**Câu hỏi:** *Did you have to + V?*\n\n- *Did you have to escalate to the CTO?*\n\n**Use case business:** giải thích quyết định team trong retro / postmortem / weekly update — *We had to descope X because of Y.*\n\n(tên kỹ thuật: Had to / Didn't Have to — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "Postmortem: 'Hôm thứ 6 team đã phải rollback deploy gấp.' — câu nào ĐÚNG?",
+        "options": [
+          "On Friday, we must rollback the deploy.",
+          "On Friday, we musted rollback the deploy.",
+          "On Friday, we had to roll back the deploy after error rates climbed above 5%.",
+          "On Friday, we have to roll back the deploy."
+        ],
+        "correctAnswer": 2,
+        "explanation": "Must KHÔNG có dạng past → bắt buộc dùng 'had to'. 'Musted' không tồn tại. 'Have to' = present tense (không khớp 'on Friday')."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Sprint retro: explain why team descoped 1 feature.",
+        "options": [
+          "We had to descope the analytics dashboard because the data warehouse migration slipped 2 weeks.",
+          "We must descope the analytics dashboard last sprint.",
+          "We didn't have to descope but we descope anyway.",
+          "We descope the analytics dashboard."
+        ],
+        "correctAnswer": 0,
+        "explanation": "Past obligation do external situation → 'had to descope'. Câu B sai (must không past). Câu C nghĩa contradictory và grammar wrong."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "Last weekend, the team ___ ___ ___ overtime to clear the security findings before Monday's audit review.",
+        "options": [
+          "had / to / work",
+          "must / / work",
+          "musted / to / work",
+          "have / to / worked"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Past obligation → 'had to work' (V nguyên mẫu sau 'to')."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Update: 'Mai không cần làm lại test, Alex đã làm rồi.' — câu nào đúng?",
+        "options": [
+          "Mai mustn't redo the test — Alex had already done it.",
+          "Mai didn't have to redo the test — Alex had already done it.",
+          "Mai shouldn't have redo the test.",
+          "Mai don't have to redo the test."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Quá khứ + không bắt buộc làm (vì đã có người khác làm) → 'didn't have to'. Câu A ('mustn't') = bị CẤM redo — nghĩa hoàn toàn khác."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Câu nào diễn đạt SUBTLE đúng — 'không bắt buộc nhưng vẫn làm'?",
+        "options": [
+          "I didn't have to join the on-call rotation last quarter, but I volunteered to learn the runbooks.",
+          "I mustn't join the on-call rotation, but I volunteered.",
+          "I shouldn't have joined the on-call rotation.",
+          "I don't have to join the on-call rotation."
+        ],
+        "correctAnswer": 0,
+        "explanation": "'Didn't have to' = không bắt buộc, có thể đã làm hoặc không. Kết hợp với 'but I volunteered' → đã làm dù không bắt buộc."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "___ you ___ ___ escalate the issue to the CTO, or did the on-call engineer handle it?",
+        "options": [
+          "Did / have / to",
+          "Must / / /",
+          "Had / / to",
+          "Do / have / to"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Câu hỏi quá khứ → 'Did + subject + have to + V?'. Đây là cấu trúc câu hỏi của 'had to'."
+      },
+      {
+        "id": "r7",
+        "type": "multiple-choice",
+        "question": "Email cho client: 'Last week, due to the third-party API outage, we...' — kết thúc nào đúng nhất?",
+        "options": [
+          "...we must extend the integration timeline by 3 days.",
+          "...we had to extend the integration timeline by 3 days.",
+          "...we extending the integration timeline by 3 days.",
+          "...we don't have to extend the integration timeline."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Last week' = quá khứ + external constraint (outage) buộc team adjust → 'had to extend'. Câu A sai (must không past). Câu D mâu thuẫn với 'due to outage'."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 câu weekly update giải thích 1 việc team phải làm tuần trước do circumstance external (dùng 'had to + V').",
+        "sampleAnswer": "Due to the unexpected schema change from the payments vendor on Tuesday, our team had to pause the migration work for 2 days and refactor the integration layer to handle the new field structure.",
+        "evaluationCriteria": [
+          "Dùng 'had to + V nguyên mẫu' đúng cấu trúc",
+          "Có external circumstance giải thích vì sao 'had to'",
+          "Tone professional, trình bày như fact đã handle xong"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 câu dùng 'didn't have to' để nói về 1 task team không bị bắt buộc làm trong sprint vừa rồi (kèm context vì sao thoát được).",
+        "sampleAnswer": "Thanks to the new database connection pooler we shipped 2 weeks ago, the team didn't have to do any manual capacity provisioning during the Black Friday traffic peak — the system auto-scaled smoothly within the expected envelope.",
+        "evaluationCriteria": [
+          "Dùng 'didn't have to + V nguyên mẫu' đúng",
+          "Giải thích lý do/circumstance team được giải thoát (positive framing)",
+          "Tone showcase team capability — không apologetic"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 1 đoạn postmortem ngắn (3 câu) — gồm 1 câu 'had to' (việc bắt buộc đã làm) + 1 câu 'didn't have to' (việc thoát được làm) + 1 câu nói thay đổi cho tương lai (forward 'should' hoặc 'will').",
+        "sampleAnswer": "When the cache layer started returning stale data on Saturday morning, we had to manually flush the regional caches across 4 data centers, which took roughly 45 minutes. Fortunately, we didn't have to take the entire write path offline because our incident playbook now supports partial cache invalidation. Going forward, we should automate this flush procedure so the next occurrence can be resolved in under 10 minutes.",
+        "evaluationCriteria": [
+          "Câu 1: 'had to' cho action bắt buộc do incident",
+          "Câu 2: 'didn't have to' cho 1 worse-case mà team tránh được",
+          "Câu 3: forward-looking cải tiến dùng 'should' hoặc 'will'"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w12-d04",
+    "week": 12,
+    "day": 4,
+    "order": 59,
+    "title": "Diễn đạt yêu cầu mềm mại và ngoại giao (need to / need for)",
+    "technicalName": "Need to / Need for — Diplomatic Requirement",
+    "estimatedMinutes": 25,
+    "conceptMd": "`Need to` và `need for` diễn đạt **yêu cầu** với tone **mềm hơn** must / have to — phù hợp khi muốn truyền tải requirement mà không sound áp đặt.\n\n**1. Need to + V — softer alternative cho 'have to' / 'must':**\n\n- *We **need to discuss** the scope creep before Friday.* (mềm hơn 'we must discuss')\n- *The client **needs to confirm** the SLA terms.* (diplomatic hơn 'has to confirm')\n- *I **need to flag** a potential risk in this estimate.* (proactive, không alarming)\n\n**2. Need for + noun — diễn đạt requirement abstract:**\n\n- *There's a clear **need for** better monitoring on the auth service.*\n- *We see a **need for** more buffer in next sprint's plan.*\n\n**Tone ladder so sánh (cùng requirement, khác sắc thái):**\n\n- *You **must** confirm the SLA.* → strong, đôi khi áp đặt\n- *You **have to** confirm the SLA.* → external pressure, formal\n- *You **need to** confirm the SLA.* → diplomatic, professional ✓\n- *You **should** confirm the SLA.* → suggestion, weaker\n\n**Negative:** `don't need to / doesn't need to` — đồng nghĩa với 'don't have to' (= optional, không bắt buộc):\n\n- *You **don't need to** attend the demo if you've reviewed the recording.*\n\n**State verb caveat:** 'need' là state verb → KHÔNG dùng 'be needing':\n\n- ❌ *We are needing your approval.* → ✅ *We need your approval.*\n- ❌ *We are needing to discuss.* → ✅ *We need to discuss.*\n\n**Khi nào dùng need to vs must vs have to:**\n\n- Internal critical commitment → **must**\n- External rule / contract → **have to**\n- Diplomatic requirement với client / cross-team → **need to** ✓ (default cho PM communication)\n\n(tên kỹ thuật: Need to / Need for — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "Email cho client request approval — tone diplomatic nhất?",
+        "options": [
+          "You must approve the design before we can start implementation.",
+          "You need to approve the design before we can start implementation — let me know if you'd like to schedule a review call first.",
+          "You have to approve the design.",
+          "You should approve the design."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Câu B: 'need to' = diplomatic requirement + offer help (review call) = professional. 'Must' sound áp đặt, 'have to' sound impersonal, 'should' không đủ rõ về requirement."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Câu nào SAI?",
+        "options": [
+          "We need to discuss the timeline.",
+          "We are needing to discuss the timeline.",
+          "We need your input on the architecture.",
+          "There's a need for better documentation."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Need' là state verb → KHÔNG dùng dạng -ing. Đúng: 'We need to discuss', không 'are needing to'."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "There's a clear ___ ___ more end-to-end tests on the checkout flow — we've had 3 regressions in 2 sprints.",
+        "options": [
+          "need / for",
+          "needs / to",
+          "need / to",
+          "needing / for"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Cấu trúc 'need for + noun' (more tests = noun phrase). 'Need to' đi với verb, 'need for' đi với noun."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Cross-team request: PM cần engineering scope 1 task. Câu nào tone đúng?",
+        "options": [
+          "Engineering must scope this by Wednesday.",
+          "Engineering needs to scope this by Wednesday so we can finalize the sprint plan.",
+          "Engineering is needing to scope this.",
+          "Engineering have to scope this."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Câu B: 'needs to' (singular 'engineering' = team) = diplomatic + có lý do (sprint plan) = tốt nhất. Câu C sai state verb. Câu D sai SV agreement."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Câu nào diễn đạt 'optional, không cần làm' đúng?",
+        "options": [
+          "You mustn't review the spec before the meeting.",
+          "You don't need to review the spec before the meeting — I'll walk through it live.",
+          "You shouldn't have reviewed the spec.",
+          "You aren't needing to review the spec."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Don't need to' = optional (đồng nghĩa 'don't have to'). Câu A cấm review (mustn't = forbidden). Câu D sai state verb."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "I ___ ___ flag a potential dependency risk on the OAuth migration — it might affect 2 other workstreams.",
+        "options": [
+          "need / to",
+          "am / needing",
+          "needs / to",
+          "have / to"
+        ],
+        "correctAnswer": 0,
+        "explanation": "'I need to + V' đúng cấu trúc + tone proactive professional cho việc raise risk. 'Am needing' sai state verb. 'Needs' sai SV (I = need, không needs)."
+      },
+      {
+        "id": "r7",
+        "type": "multiple-choice",
+        "question": "Pair với cùng nghĩa: 'we don't have to merge today' = ?",
+        "options": [
+          "We mustn't merge today.",
+          "We don't need to merge today.",
+          "We shouldn't merge today.",
+          "We aren't merging today."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Don't have to' = 'don't need to' (đều = optional, không bắt buộc). Câu A cấm merge (nghĩa khác). Câu C khuyên không merge. Câu D nói về plan thực tế."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 câu cross-team request dùng 'need to' để soften requirement so với 'must' / 'have to'.",
+        "sampleAnswer": "The design team needs to lock the visual specifications by end of week so engineering can finalize the component API before sprint planning on Monday.",
+        "evaluationCriteria": [
+          "Dùng 'need to / needs to + V nguyên mẫu' đúng SV agreement",
+          "Tone diplomatic — yêu cầu rõ nhưng không áp đặt",
+          "Có lý do/context giải thích why (giúp người nhận thấy reasonable)"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 câu dùng cấu trúc 'there's a need for + noun' để propose 1 systemic improvement (process, tooling, hoặc capacity).",
+        "sampleAnswer": "There's a clear need for a dedicated release coordination role on our team — the past 2 quarters have shown that distributed ownership of release management leads to consistent slippage and communication gaps with our enterprise customers.",
+        "evaluationCriteria": [
+          "Cấu trúc 'there's a need for + noun phrase' đúng",
+          "Propose 1 cải tiến cụ thể (không vague)",
+          "Có evidence/context để justify (data, observation, pattern)"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 2 câu — câu 1 dùng 'need to' (yêu cầu diplomatic), câu 2 dùng 'don't need to' (giải tỏa cho client) — trong cùng 1 email context.",
+        "sampleAnswer": "We need to confirm the data residency requirement before we finalize the architecture diagram, since the storage region selection has downstream implications on our latency SLA. You don't need to provide the answer immediately — even a written response by end of week would let us continue on schedule.",
+        "evaluationCriteria": [
+          "Câu 1: 'need to' cho 1 requirement client phải respond",
+          "Câu 2: 'don't need to' cho 1 giảm áp lực (flexibility cho client)",
+          "2 câu kết hợp logic — yêu cầu nhưng cũng tôn trọng thời gian client"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w12-d05",
+    "week": 12,
+    "day": 5,
+    "order": 60,
+    "title": "Tổng hợp — viết requirements và scope estimate với đúng tone",
+    "technicalName": "Must / Have to / Need to Review",
+    "estimatedMinutes": 30,
+    "conceptMd": "Tuần này bạn đã học 4 cách diễn đạt obligation với mức độ ép buộc khác nhau. Tổng kết để **chọn đúng modal** khi viết requirements và scope estimate.\n\n**Decision flow — obligation strength:**\n\n1. **Internal critical commitment** → `must`\n   - *We must hit the Q4 revenue target.*\n\n2. **External rule / contract / regulation** → `have to / has to`\n   - *We have to be SOC2 compliant by March.*\n\n3. **Diplomatic requirement (PM default)** → `need to / needs to`\n   - *We need to align on the API contract this week.*\n\n4. **Past obligation (any source)** → `had to`\n   - *We had to descope the dashboard due to the auth slippage.*\n\n5. **Prohibition (CẤM)** → `mustn't`\n   - *Engineers mustn't commit secrets to the repo.*\n\n6. **Optional (KHÔNG bắt buộc)** → `don't have to / don't need to`\n   - *You don't need to attend if you've reviewed the recording.*\n\n**[NGUY HIỂM] Cặp dễ nhầm:**\n\n- *mustn't* = forbidden ≠ *don't have to* = optional\n- Trong policy doc / client email — sai có thể gây security incident hoặc miscommunication.\n\n**Pattern requirements doc:**\n\n> *The system **must** authenticate every API request with a valid JWT (internal security requirement). All PII fields **have to** be encrypted at rest per GDPR Article 32. Engineers **need to** document any new external dependency in the architecture log. Customers **don't need to** re-authenticate within a 24-hour session window. Logs **mustn't** contain raw credentials or PII.*\n\n**Pattern scope estimate:**\n\n> *We **need to** clarify 3 open questions before committing to a date. The integration **has to** support both v1 and v2 of the partner API per the contract. We **don't have to** support legacy webhooks — those will sunset before launch. Internally, we **must** finish the security review before any code touches production.*\n\n**Common mistakes recap:**\n\n- ❌ *We are needing your approval.* → ✅ *We need your approval.*\n- ❌ *We musted ship.* → ✅ *We had to ship.*\n- ❌ *You mustn't worry.* → ✅ *You don't have to worry.*\n- ❌ *You don't have to disable 2FA.* (nếu ý là cấm) → ✅ *You mustn't disable 2FA.*\n\n(tên kỹ thuật: Must / Have to / Need to Review — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "Trong requirements doc, câu nào diễn đạt prohibition rõ nhất?",
+        "options": [
+          "Logs don't have to contain raw credentials.",
+          "Logs mustn't contain raw credentials or PII under any circumstances.",
+          "Logs shouldn't contain raw credentials.",
+          "Logs need to not contain raw credentials."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Prohibition (security policy) → 'mustn't'. Câu A nghĩa NGƯỢC ('optional contain') — nguy hiểm. Câu C 'shouldn't' là advice (yếu). Câu D awkward syntax."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Email gửi client về 1 task team đã phải làm tuần trước — câu nào ĐÚNG?",
+        "options": [
+          "We must rebuild the search index after the migration last Tuesday.",
+          "We had to rebuild the search index after the migration last Tuesday, which delayed the rollout by 6 hours.",
+          "We have to rebuild the search index after the migration last Tuesday.",
+          "We need to rebuild the search index after the migration last Tuesday."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Past obligation ('last Tuesday') → bắt buộc dùng 'had to'. Must không có past form. Have to / need to là present, không khớp."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "We ___ ___ confirm the deployment window with your IT team — they ___ ___ approve any production change at least 48 hours in advance per your change management policy.",
+        "options": [
+          "need / to / have / to",
+          "must / / has / to",
+          "are / needing / have / to",
+          "need / to / has / to"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Vế 1: 'need to' (diplomatic). Vế 2: 'IT team' (singular collective) thường = 'has to' BUT 'team' theo plural construction OK với 'have to'. Đúng nhất câu A nếu xét 'IT team' = plural members; câu D cũng acceptable. Theo US default consistent, 'team has' singular thì câu D đúng — nhưng phổ biến nhiều style guides cho 'IT team have to approve' là collective action."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Reassurance cho client lo lắng về timeline — câu nào ĐÚNG TONE?",
+        "options": [
+          "You mustn't worry about the timeline.",
+          "You don't have to worry about the timeline — we've built in 2 weeks of buffer for unforeseen dependencies.",
+          "You shouldn't have worried about the timeline.",
+          "You aren't needing to worry."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Reassurance = không cần lo (optional, có lý do) → 'don't have to'. Câu A ('mustn't worry') = CẤM lo, preachy. Câu C hindsight không phù hợp. Câu D sai state verb."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Scope estimate paragraph nào dùng modals chính xác nhất?",
+        "options": [
+          "The integration must support v2 of the API per contract. We must finish security review internally. Engineers don't have to commit secrets to the repo.",
+          "The integration has to support v2 of the API per contract. We must finish security review internally before any production code. Engineers mustn't commit secrets to the repo.",
+          "The integration need to support v2. We are needing to finish security review. Engineers shouldn't commit secrets.",
+          "The integration musted support v2. We had to finish security review. Engineers don't have to commit secrets."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Câu B: 'has to' (external contract) + 'must' (internal critical) + 'mustn't' (prohibition) — tất cả đúng nguồn. Câu A nhầm prohibition (don't have to commit secrets = optional commit, sai). Câu C state verb error. Câu D 'musted' không tồn tại."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "Last quarter, we ___ ___ pause feature work for 2 weeks to address technical debt. Going forward, we ___ ___ schedule dedicated tech debt sprints every 6 weeks.",
+        "options": [
+          "had / to / need / to",
+          "must / / need / to",
+          "have / to / need / to",
+          "had / to / are / needing"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Vế 1: past obligation → 'had to'. Vế 2: forward diplomatic requirement → 'need to'. Câu D sai state verb."
+      },
+      {
+        "id": "r7",
+        "type": "multiple-choice",
+        "question": "Câu nào SAI?",
+        "options": [
+          "We must hit the Q4 deadline — it's tied to our renewal commitment.",
+          "We have to file the SOX report by Q1.",
+          "We are needing to discuss the architecture.",
+          "We don't have to support IE11 anymore."
+        ],
+        "correctAnswer": 2,
+        "explanation": "'Need' là state verb → không dùng 'are needing'. Đúng: 'We need to discuss'. Đây là common mistake trong PM communication."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 đoạn requirements (3 câu) — gồm 1 câu 'must' (internal critical), 1 câu 'have to' (external compliance), 1 câu 'mustn't' (prohibition rõ ràng).",
+        "sampleAnswer": "Internally, we must ensure the new payment flow degrades gracefully when the third-party gateway is unavailable — losing any transaction during downtime is unacceptable for our enterprise SLA. We also have to log every payment event in the audit trail per PCI-DSS requirements, with a minimum 12-month retention. Under no circumstances mustn't the audit trail contain raw card numbers or CVV values — only the last 4 digits of the masked PAN are permitted.",
+        "evaluationCriteria": [
+          "3 câu phân biệt rõ 3 nguồn obligation: internal (must) / external (have to) / prohibition (mustn't)",
+          "Mỗi câu có lý do giải thích vì sao thuộc loại đó",
+          "Tone professional cho requirements doc — không vague"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 đoạn scope clarification email cho client (3 câu) — kết hợp: 1 câu 'need to' (yêu cầu diplomatic), 1 câu 'don't have to' (giải tỏa scope), 1 câu 'had to' (giải thích past adjustment).",
+        "sampleAnswer": "We need to align on the data export format before we can lock the API contract — supporting both CSV and Parquet would add roughly 5 days of engineering effort. You don't have to commit to a final answer this week; even a directional preference would let us start the implementation. For reference, on the last similar project we had to switch formats mid-sprint, which cost us 8 days and we'd like to avoid that pattern here.",
+        "evaluationCriteria": [
+          "Câu 1: 'need to' = diplomatic requirement (mềm hơn must / have to)",
+          "Câu 2: 'don't have to' = giải tỏa áp lực, give flexibility",
+          "Câu 3: 'had to' = past obligation với context giải thích"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 1 đoạn rewrite — chuyển đoạn vụng: 'We are needing approval. You mustn't worry about delays. We must finished SOC2 last quarter. Engineers don't have to commit secrets.' thành đoạn professional dùng đúng modals.",
+        "sampleAnswer": "We need your approval to proceed with the architecture change. You don't have to worry about delays — we've built in a 1-week buffer specifically to absorb review turnaround. We had to complete the SOC2 audit last quarter, which is why our compliance posture is in a strong position now. Engineers mustn't commit secrets to the repo under any circumstances; this is enforced by our pre-commit hooks and any violation triggers an automatic security review.",
+        "evaluationCriteria": [
+          "Sửa 'are needing' → 'need' (state verb không Continuous)",
+          "Sửa 'mustn't worry' → 'don't have to worry' (reassurance, không phải prohibition)",
+          "Sửa 'must finished' → 'had to complete' (past obligation, must không có past)",
+          "Sửa 'don't have to commit secrets' → 'mustn't commit secrets' (prohibition, không phải optional)"
+        ]
+      }
+    ]
+  }
+]

@@ -30,51 +30,75 @@ async function seedUser() {
   console.log(`✓ User: ${user.name} (${user.id})`);
 }
 
+// All seeded lesson files. New batches drop into this list (one entry per
+// two-week file). Missing files are skipped with a warning so the seed never
+// hard-fails on a fresh checkout while content is still being generated.
+const LESSON_FILES = [
+  "phase1-week1-2.json",
+  "phase1-week3-4.json",
+  "phase1-week5-6.json",
+  "phase1-week7-8.json",
+  "phase2-week9-10.json",
+  "phase2-week11-12.json",
+  "phase2-week13-14.json",
+  "phase2-week15.json",
+  "phase2-week15-16.json",
+  "phase3-week17-18.json",
+  "phase3-week19-20.json",
+  "phase3-week21-22.json",
+  "phase3-week23-24.json",
+];
+
 async function seedLessons() {
   const __dirname = dirname(fileURLToPath(import.meta.url));
-  const lessonsPath = join(__dirname, "phase1-week1-2.json");
+  let totalSeeded = 0;
 
-  let lessons: LessonSeed[];
-  try {
-    const raw = await readFile(lessonsPath, "utf-8");
-    lessons = JSON.parse(raw);
-  } catch (err) {
-    if ((err as NodeJS.ErrnoException).code === "ENOENT") {
-      console.log("⚠ No phase1-week1-2.json yet — skipping lesson seed");
-      return;
+  for (const fileName of LESSON_FILES) {
+    const lessonsPath = join(__dirname, fileName);
+    let lessons: LessonSeed[];
+    try {
+      const raw = await readFile(lessonsPath, "utf-8");
+      lessons = JSON.parse(raw);
+    } catch (err) {
+      if ((err as NodeJS.ErrnoException).code === "ENOENT") {
+        console.log(`⚠ Skip ${fileName} — not generated yet`);
+        continue;
+      }
+      throw err;
     }
-    throw err;
-  }
 
-  for (const lesson of lessons) {
-    await prisma.lesson.upsert({
-      where: { id: lesson.id },
-      update: {
-        week: lesson.week,
-        day: lesson.day,
-        order: lesson.order,
-        title: lesson.title,
-        technicalName: lesson.technicalName,
-        conceptMd: lesson.conceptMd,
-        estimatedMinutes: lesson.estimatedMinutes,
-        recognizeExercises: lesson.recognizeExercises as never,
-        produceExercises: lesson.produceExercises as never,
-      },
-      create: {
-        id: lesson.id,
-        week: lesson.week,
-        day: lesson.day,
-        order: lesson.order,
-        title: lesson.title,
-        technicalName: lesson.technicalName,
-        conceptMd: lesson.conceptMd,
-        estimatedMinutes: lesson.estimatedMinutes,
-        recognizeExercises: lesson.recognizeExercises as never,
-        produceExercises: lesson.produceExercises as never,
-      },
-    });
+    for (const lesson of lessons) {
+      await prisma.lesson.upsert({
+        where: { id: lesson.id },
+        update: {
+          week: lesson.week,
+          day: lesson.day,
+          order: lesson.order,
+          title: lesson.title,
+          technicalName: lesson.technicalName,
+          conceptMd: lesson.conceptMd,
+          estimatedMinutes: lesson.estimatedMinutes,
+          recognizeExercises: lesson.recognizeExercises as never,
+          produceExercises: lesson.produceExercises as never,
+        },
+        create: {
+          id: lesson.id,
+          week: lesson.week,
+          day: lesson.day,
+          order: lesson.order,
+          title: lesson.title,
+          technicalName: lesson.technicalName,
+          conceptMd: lesson.conceptMd,
+          estimatedMinutes: lesson.estimatedMinutes,
+          recognizeExercises: lesson.recognizeExercises as never,
+          produceExercises: lesson.produceExercises as never,
+        },
+      });
+    }
+    totalSeeded += lessons.length;
+    console.log(`✓ ${fileName}: ${lessons.length} lessons`);
   }
-  console.log(`✓ Lessons seeded: ${lessons.length}`);
+  console.log(`✓ Total lessons seeded: ${totalSeeded}`);
 }
 
 async function main() {

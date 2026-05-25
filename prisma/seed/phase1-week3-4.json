@@ -1,0 +1,1381 @@
+[
+  {
+    "id": "w03-d01",
+    "week": 3,
+    "day": 1,
+    "order": 11,
+    "title": "Báo cáo kinh nghiệm và kết quả còn liên quan hiện tại (have/has done)",
+    "technicalName": "Present Perfect",
+    "estimatedMinutes": 25,
+    "conceptMd": "Khi muốn báo cáo việc gì đó **đã xảy ra trong quá khứ nhưng kết quả vẫn còn liên quan đến hiện tại** — dùng `have/has + V3 (past participle)`.\n\n**3 use case chính trong công việc:**\n\n1. **Báo cáo kết quả còn relevant:**\n   - *We **have completed** the API integration.* (xong rồi, hiện tại API hoạt động)\n   - *The client **has approved** the design.* (đã duyệt, giờ đi tiếp được)\n\n2. **Kinh nghiệm tích lũy đến thời điểm hiện tại:**\n   - *I **have worked** with 5 enterprise clients this year.*\n   - *Our team **has shipped** 12 features this quarter.*\n\n3. **Việc chưa xảy ra (negative):**\n   - *We **haven't received** the final requirements.* (vẫn chưa có)\n\n**Khác biệt với Past Simple:**\n\n- *We **completed** the report yesterday.* (Simple: chỉ nói khi nào xong)\n- *We **have completed** the report.* (Perfect: nhấn mạnh kết quả vẫn có giá trị)\n\n**Pattern subject + auxiliary:**\n\n- I / you / we / they → **have**\n- he / she / it / team / client → **has**\n\nKhi báo cáo client về deliverables và kết quả công việc — Present Perfect là default.\n\n(tên kỹ thuật: Present Perfect — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "Câu nào dùng để báo cáo kết quả vẫn còn liên quan hiện tại?",
+        "options": [
+          "We finished the report yesterday.",
+          "We have finished the report.",
+          "We were finishing the report.",
+          "We will finish the report."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Have finished' = đã xong và kết quả vẫn có giá trị bây giờ. Past Simple chỉ nói thời điểm xong."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Trong status update cho client, câu nào phù hợp nhất để nói team đã ship 3 features (kết quả còn relevant)?",
+        "options": [
+          "Our team have shipped 3 features this quarter.",
+          "Our team has shipped 3 features this quarter.",
+          "Our team is shipping 3 features this quarter.",
+          "Our team ship 3 features this quarter."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Team' (US English) = singular → 'has'. Present Perfect nhấn mạnh tích lũy kinh nghiệm trong quarter hiện tại."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "I ___ with 5 enterprise clients in the past 12 months, so I'm comfortable owning this account.",
+        "options": ["worked", "have worked", "am working", "was working"],
+        "correctAnswer": 1,
+        "explanation": "'In the past 12 months' = khoảng thời gian kéo dài đến hiện tại + nhấn kinh nghiệm tích lũy → Present Perfect."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Báo cáo cho client điều CHƯA xảy ra — câu nào tự nhiên nhất?",
+        "options": [
+          "We don't receive the spec yet.",
+          "We haven't received the spec yet.",
+          "We didn't receive the spec.",
+          "We aren't receiving the spec."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Haven't received...yet' = vẫn chưa nhận, vẫn đang chờ → Present Perfect negative. Past Simple ('didn't receive') ngụ ý sự việc đã chốt."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Câu nào báo cáo deliverable tốt nhất trong sprint demo?",
+        "options": [
+          "We have merged 8 PRs and have deployed the new search service to staging.",
+          "We merged 8 PRs and deploy the new search service.",
+          "We are merging 8 PRs and deploying the new search service.",
+          "We will merge 8 PRs and deploy the new search service."
+        ],
+        "correctAnswer": 0,
+        "explanation": "Báo cáo kết quả xong, vẫn còn relevant (PR đã merge, service đang chạy trên staging) → Present Perfect."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "The client ___ ___ the design mockups, so engineering can start implementation tomorrow.",
+        "options": [
+          "have / approved",
+          "has / approved",
+          "is / approving",
+          "has / approve"
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Client' = singular → 'has'. Kết quả (đã duyệt) còn relevant (engineering bắt đầu được) → Present Perfect."
+      },
+      {
+        "id": "r7",
+        "type": "multiple-choice",
+        "question": "Câu nào SAI khi báo cáo trong standup?",
+        "options": [
+          "I have finished the auth middleware refactor.",
+          "I has finished the auth middleware refactor.",
+          "I haven't started the integration tests yet.",
+          "I have already pushed the changes to the review branch."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'I' đi với 'have', không phải 'has'. Quy tắc: I/you/we/they → have; he/she/it/team/client → has."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 câu báo cáo cho client về 3 deliverables team bạn đã hoàn thành trong tuần này (dùng have/has + V3).",
+        "sampleAnswer": "This week, our team has completed the user onboarding flow, has fixed 12 reported bugs, and has deployed the new analytics dashboard to staging.",
+        "evaluationCriteria": [
+          "Dùng 'have/has + V3' đúng cấu trúc (subject-verb agreement)",
+          "Câu có context business cụ thể: deliverable cụ thể, số liệu, hoặc môi trường",
+          "Kết quả đều còn relevant đến hiện tại (không phải sự kiện đã đóng lại)"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 câu giới thiệu kinh nghiệm bản thân cho client mới (dùng Present Perfect để nhấn tích lũy đến hiện tại).",
+        "sampleAnswer": "I have led 4 SaaS product launches in the past 3 years and have managed cross-functional teams of up to 12 engineers, so I am confident I can support your Q4 rollout end to end.",
+        "evaluationCriteria": [
+          "Dùng Present Perfect (have + V3) cho kinh nghiệm tích lũy",
+          "Có số liệu cụ thể (số dự án, năm, quy mô team) — không nói chung chung",
+          "Kết nối kinh nghiệm với giá trị bạn mang lại cho client (so + tense hiện tại)"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 1 đoạn 2 câu cho client: câu 1 dùng Present Perfect khẳng định (đã xong), câu 2 dùng Present Perfect phủ định (chưa làm) để báo cáo phần đang block.",
+        "sampleAnswer": "We have completed the backend integration for the payment gateway and have validated the webhook signatures with your test environment. However, we haven't received the production API keys from your security team yet, which is currently blocking our staging-to-prod cutover.",
+        "evaluationCriteria": [
+          "Câu 1 dùng Present Perfect khẳng định cho phần đã xong",
+          "Câu 2 dùng Present Perfect phủ định (haven't/hasn't + V3) cho phần chưa làm",
+          "Có nêu rõ impact của phần chưa xong (để client biết phải hành động)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w03-d02",
+    "week": 3,
+    "day": 2,
+    "order": 12,
+    "title": "Báo cáo tiến độ với just / already / yet / still",
+    "technicalName": "Present Perfect with just / already / yet / still",
+    "estimatedMinutes": 25,
+    "conceptMd": "4 từ này đi cùng Present Perfect và giúp truyền tải **timing và expectation** trong status update.\n\n**1. Just** = vừa mới (giữa have/has và V3):\n- *We **have just** merged the hotfix.* (vừa xong, có thể là vài phút trước)\n\n**2. Already** = sớm hơn dự kiến / đã rồi (giữa have/has và V3):\n- *The client **has already** approved the proposal.* (đã duyệt — nhanh hơn mong đợi)\n- Thường dùng trong khẳng định.\n\n**3. Yet** = chưa (cuối câu phủ định) hoặc đã chưa (cuối câu hỏi):\n- *We **haven't shipped** the feature **yet**.* (chưa, nhưng dự kiến sẽ)\n- *Have you **reviewed** the PR **yet**?* (đã xem chưa?)\n\n**4. Still** = vẫn còn (đặt TRƯỚC have/has, dùng với negative để diễn đạt sự sốt ruột nhẹ):\n- *The QA team **still hasn't** signed off on the release.* (vẫn chưa — hơi lo lắng)\n- So với 'yet' trung tính, **still + negative** ngụ ý 'lâu rồi mà chưa'.\n\n**Use case trong standup / client email:**\n\n- *I've **just** pushed the fix; client has **already** confirmed receipt; we haven't **deployed to prod yet**; QA **still** hasn't approved the rollback plan.*\n\n(tên kỹ thuật: Present Perfect Time Markers — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "Báo cáo standup 'vừa mới merge xong PR' — câu nào tự nhiên nhất?",
+        "options": [
+          "I have just merged the PR.",
+          "I just have merged the PR.",
+          "I have merged just the PR.",
+          "I have merged the PR just."
+        ],
+        "correctAnswer": 0,
+        "explanation": "'Just' đứng giữa have/has và V3: have + just + V3."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Câu nào diễn đạt 'client đã duyệt rồi, nhanh hơn dự kiến'?",
+        "options": [
+          "The client has yet approved the design.",
+          "The client has already approved the design.",
+          "The client still hasn't approved the design.",
+          "The client approves already the design."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Already' = đã rồi / sớm hơn mong đợi, đặt giữa has và V3."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "We haven't received the production credentials ___ — could you nudge the security team?",
+        "options": ["already", "just", "yet", "still"],
+        "correctAnswer": 2,
+        "explanation": "'Yet' = chưa (đặt cuối câu phủ định). 'Still' phải đặt trước 'haven't' với word order khác."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Trong email cho stakeholder, câu nào diễn đạt sự sốt ruột nhẹ (đã lâu mà chưa được approve)?",
+        "options": [
+          "Legal hasn't reviewed the contract yet.",
+          "Legal still hasn't reviewed the contract.",
+          "Legal has just reviewed the contract.",
+          "Legal already hasn't reviewed the contract."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Still + haven't/hasn't' = vẫn chưa, có chút sốt ruột. 'Yet' trung tính hơn. Câu D sai word order."
+      },
+      {
+        "id": "r5",
+        "type": "fill-in-blank",
+        "question": "Standup update: 'I ___ ___ deployed the migration script to staging — it ran cleanly.'",
+        "options": [
+          "have / just",
+          "just / have",
+          "have / yet",
+          "still / have"
+        ],
+        "correctAnswer": 0,
+        "explanation": "'Just' đi giữa have và V3 (have + just + deployed). 'Yet' không dùng trong khẳng định kiểu này."
+      },
+      {
+        "id": "r6",
+        "type": "multiple-choice",
+        "question": "Câu hỏi nào tự nhiên nhất khi check-in với teammate?",
+        "options": [
+          "Have you reviewed my PR already?",
+          "Have you reviewed my PR yet?",
+          "Have you still reviewed my PR?",
+          "Have you just reviewed my PR?"
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Yet' = đã chưa (trung tính, dùng trong câu hỏi). 'Already' trong câu hỏi mang nghĩa ngạc nhiên ('đã xong rồi á?')."
+      },
+      {
+        "id": "r7",
+        "type": "multiple-choice",
+        "question": "Câu nào SAI?",
+        "options": [
+          "The client has already signed the contract.",
+          "We haven't finalized the SOW yet.",
+          "Marketing still hasn't approved the launch copy.",
+          "We have yet pushed the changes."
+        ],
+        "correctAnswer": 3,
+        "explanation": "'Yet' không dùng trong khẳng định kiểu này; dùng 'just' hoặc 'already' tùy ý. Hoặc 'We have yet to push' (cấu trúc khác)."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 câu standup update dùng 'just' để báo cáo việc vừa làm xong trong vài phút trước.",
+        "sampleAnswer": "I have just pushed the authentication hotfix to the release branch, and CI is currently running the regression suite.",
+        "evaluationCriteria": [
+          "Dùng cấu trúc 'have/has + just + V3' đúng",
+          "Mô tả 1 hành động cụ thể vừa xảy ra (không chung chung)",
+          "Có thông tin tiếp theo (CI đang chạy, đang chờ X) để teammate biết next step"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 câu báo cáo client kết hợp 'already' (đã xong sớm) và 'yet' (chưa làm) cho 2 task khác nhau.",
+        "sampleAnswer": "We have already completed the staging deployment for the new pricing module, but we haven't enabled the feature flag in production yet because we are waiting for your final sign-off.",
+        "evaluationCriteria": [
+          "Có dùng 'already' giữa have/has và V3 trong vế khẳng định",
+          "Có dùng 'yet' cuối vế phủ định",
+          "2 vế kể về 2 task liên quan, có flow logic"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 1 escalation email ngắn (2 câu) dùng 'still + haven't' để diplomatic nhấn rằng deliverable đã quá hạn — kèm next step đề xuất.",
+        "sampleAnswer": "Your security team still hasn't shared the production API keys, which is now blocking our planned cutover scheduled for tomorrow morning. Could we set up a 15-minute call today to unblock this and confirm the new go-live timeline?",
+        "evaluationCriteria": [
+          "Dùng 'still hasn't / haven't + V3' để truyền tải nhẹ nhàng sự sốt ruột",
+          "Có nêu impact cụ thể (blocking what, timeline tại risk)",
+          "Có đề xuất next step cụ thể (call, action item) — không chỉ phàn nàn"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w03-d03",
+    "week": 3,
+    "day": 3,
+    "order": 13,
+    "title": "Mô tả khoảng thời gian từ quá khứ đến hiện tại (for / since)",
+    "technicalName": "Present Perfect with for / since",
+    "estimatedMinutes": 25,
+    "conceptMd": "Khi muốn diễn đạt **việc gì đó bắt đầu trong quá khứ và vẫn còn đến hiện tại**, dùng Present Perfect + **for** hoặc **since**.\n\n**1. For** + **khoảng thời gian** (duration):\n- *We **have worked** with this client **for 3 years**.*\n- *I **have been** in this PM role **for 6 months**.*\n- Pattern: `for + [number] + [time unit]` (for 2 weeks, for 5 sprints, for a year)\n\n**2. Since** + **mốc thời gian cụ thể** (starting point):\n- *We **have used** Jira **since 2021**.*\n- *I **have managed** this account **since March**.*\n- Pattern: `since + [specific time]` (since Monday, since Q2, since the kickoff)\n\n**Phân biệt nhanh:**\n\n- 'for **3 weeks**' (kéo dài 3 tuần) vs 'since **3 weeks ago**' (cũng OK nhưng ít phổ biến)\n- 'since **last Friday**' = từ thứ Sáu tuần trước đến giờ\n- 'for **the past quarter**' = trong suốt quý vừa rồi\n\n**Use case trong client meeting / proposal:**\n\n- *Our team **has supported** your platform **for 18 months** and **has resolved** every P0 incident **since the partnership started**.*\n\n**Lưu ý:** Past Simple + 'for' / 'since' = ngụ ý đã KẾT THÚC:\n- *I **worked** there **for 2 years**.* (giờ không còn ở đó)\n- *I **have worked** there **for 2 years**.* (vẫn đang ở đó)\n\n(tên kỹ thuật: For / Since with Present Perfect — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "Câu nào đúng để nói team bạn vẫn đang làm việc với client từ 2 năm trước đến giờ?",
+        "options": [
+          "We work with this client for 2 years.",
+          "We have worked with this client for 2 years.",
+          "We worked with this client for 2 years.",
+          "We are working with this client since 2 years."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Present Perfect + 'for + khoảng thời gian' = bắt đầu trong quá khứ, vẫn tiếp tục đến giờ. Past Simple ngụ ý đã kết thúc."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Câu nào dùng 'since' đúng?",
+        "options": [
+          "We have used Jira since 3 years.",
+          "We have used Jira since 2021.",
+          "We have used Jira for 2021.",
+          "We use Jira since 2021."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Since' đi với mốc thời gian cụ thể (2021, March, Monday). 'For' đi với khoảng thời gian (3 years)."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "I ___ ___ this account ___ the kickoff meeting in January.",
+        "options": [
+          "have / managed / for",
+          "have / managed / since",
+          "managed / / since",
+          "have / been managing / for"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Kickoff in January = mốc cụ thể → 'since'. Present Perfect (have managed) cho việc vẫn tiếp tục."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Trong intro proposal: câu nào sell experience tốt nhất?",
+        "options": [
+          "Our team supports SaaS platforms for 10 years.",
+          "Our team has supported SaaS platforms for the past 10 years.",
+          "Our team supported SaaS platforms since 10 years.",
+          "Our team is supporting SaaS platforms for 10 years."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Present Perfect + 'for the past 10 years' = kinh nghiệm tích lũy đến hiện tại. Pattern chuẩn cho 'experience pitch'."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Phân biệt: 'I worked at Acme for 5 years' vs 'I have worked at Acme for 5 years.'",
+        "options": [
+          "Nghĩa giống hệt nhau",
+          "Câu 1 = đã nghỉ rồi; Câu 2 = vẫn đang làm",
+          "Câu 1 = vẫn đang làm; Câu 2 = đã nghỉ",
+          "Cả 2 đều sai"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Past Simple + duration = đã hoàn tất (giờ không còn). Present Perfect + duration = vẫn tiếp tục."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "Our incident response time ___ improved ___ we adopted the new on-call rotation ___ March.",
+        "options": [
+          "has / since / since",
+          "have / for / since",
+          "has / since / in",
+          "is / for / in"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Present Perfect (has improved). 'Since we adopted' = từ khi (mệnh đề thời gian). 'Since March' = mốc cụ thể."
+      },
+      {
+        "id": "r7",
+        "type": "multiple-choice",
+        "question": "Câu nào SAI trong status update?",
+        "options": [
+          "We have monitored the new service for 2 weeks.",
+          "We have monitored the new service since the launch.",
+          "We have monitored the new service since 2 weeks.",
+          "We have monitored the new service since last Tuesday."
+        ],
+        "correctAnswer": 2,
+        "explanation": "'Since' không đi với khoảng thời gian thuần ('2 weeks'). Phải dùng 'for 2 weeks' hoặc 'since 2 weeks ago'."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 câu giới thiệu thời gian team bạn đã hỗ trợ 1 client (dùng Present Perfect + for).",
+        "sampleAnswer": "Our team has supported your e-commerce platform for the past 18 months, during which we have processed over 200 production deployments without a P0 incident.",
+        "evaluationCriteria": [
+          "Dùng Present Perfect + 'for + khoảng thời gian'",
+          "Có thông tin định lượng kèm theo (số deployment, số bug fixed, uptime...)",
+          "Câu truyền tải giá trị bạn mang lại (không chỉ kể số năm)"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 câu báo cáo cải tiến quy trình từ 1 mốc cụ thể đến nay (dùng Present Perfect + since).",
+        "sampleAnswer": "Since we introduced the new code review checklist in Q2, our production defect rate has dropped by 40% and our average PR review time has decreased from 2 days to under 8 hours.",
+        "evaluationCriteria": [
+          "Dùng 'since + mốc cụ thể' (Q2, March, the kickoff...)",
+          "Present Perfect cho ít nhất 1 verb chính (has dropped / has decreased / has improved)",
+          "Có thông tin định lượng để cải tiến có sức nặng"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 1 câu kết hợp CẢ 'for' và 'since' để mô tả 2 facts khác nhau về team / client relationship.",
+        "sampleAnswer": "We have partnered with your team for over 3 years, and since our last contract renewal in January, we have expanded our support coverage to include 24/7 on-call for your tier-1 services.",
+        "evaluationCriteria": [
+          "Có cả 'for + khoảng thời gian' và 'since + mốc cụ thể' trong cùng câu/đoạn",
+          "Cả 2 vế dùng Present Perfect đúng cấu trúc",
+          "2 vế bổ sung cho nhau, kể được câu chuyện relationship đang phát triển"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w03-d04",
+    "week": 3,
+    "day": 4,
+    "order": 14,
+    "title": "Phân biệt been và gone — đang ở đâu, đã quay lại chưa",
+    "technicalName": "Been vs Gone (Present Perfect)",
+    "estimatedMinutes": 25,
+    "conceptMd": "Hai dạng V3 của 'go' và 'be' tạo ra ngầm ý khác nhau khi nói về **địa điểm / sự vắng mặt**.\n\n**1. Have/has been to X** = đã đi đến X và **đã quay về**:\n- *I **have been to** the client's office twice this quarter.* (đã đi, giờ về rồi)\n- *Our PM **has been to** the kickoff workshop in Singapore.* (đã tham dự, giờ đã về)\n- Cũng dùng để nói **kinh nghiệm**: *I have been to 5 user research sessions.*\n\n**2. Have/has gone to X** = đã đi đến X và **hiện vẫn đang ở đó** (chưa về):\n- *Sarah **has gone to** the client's office — she'll be back tomorrow.* (đang ở đó)\n- *The CTO **has gone to** the New York summit.* (đang ở NY)\n\n**3. Have/has been in/at X** = đã/đang ở X một khoảng thời gian:\n- *I **have been in** this role for 6 months.*\n- *The team **has been at** the offsite since Monday.* (vẫn đang ở đó)\n\n**Trong context PM:**\n\n- *I **have been to** 3 client demos this week.* (đã đi, đã về — báo cáo kinh nghiệm)\n- *Mai **has gone to** the customer site for the launch — she'll report back Friday.* (vắng mặt, đang ở đó)\n\n**Lưu ý quan trọng:** Khi nói về kinh nghiệm chung (đã làm gì đó bao giờ chưa), CHỈ dùng **been**, KHÔNG dùng **gone**:\n- ✅ *Have you **been to** New York?* (đã từng tới chưa)\n- ❌ *Have you gone to New York?* (sai trong nghĩa kinh nghiệm)\n\n(tên kỹ thuật: Been vs Gone — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "Sarah hiện đang ở văn phòng client (chưa quay về). Câu nào đúng?",
+        "options": [
+          "Sarah has been to the client office.",
+          "Sarah has gone to the client office.",
+          "Sarah is went to the client office.",
+          "Sarah has go to the client office."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Has gone to' = đã đi và vẫn đang ở đó (chưa về). 'Has been to' ngụ ý đã quay về."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Báo cáo kinh nghiệm cá nhân: 'Em đã tham dự 3 client demos tuần này' — câu nào tự nhiên?",
+        "options": [
+          "I have gone to 3 client demos this week.",
+          "I have been to 3 client demos this week.",
+          "I am going to 3 client demos this week.",
+          "I went to 3 client demos this week."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Đã tham dự xong (giờ về rồi) + nhấn kinh nghiệm tích lũy trong tuần → 'have been to'. 'Have gone to' ngụ ý còn đang ở đó."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "Our CTO ___ ___ the New York investor summit and will be back next Monday.",
+        "options": [
+          "has / been to",
+          "has / gone to",
+          "is / going",
+          "has / went to"
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Will be back Monday' = vẫn đang ở NY → 'has gone to' (đã đi, chưa về)."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Reply email cho client hỏi 'Have you visited our office?' — câu nào tự nhiên?",
+        "options": [
+          "Yes, I have gone there twice last quarter.",
+          "Yes, I have been there twice last quarter.",
+          "Yes, I went there twice last quarter.",
+          "Yes, I am going there twice."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Báo cáo kinh nghiệm đã có (đã đi, đã về) → 'have been there'. 'Have gone' sẽ ngụ ý 'vẫn đang ở đó'."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Trong daily standup: 'Mai vắng mặt hôm nay vì đang ở khách hàng.' Câu nào tự nhiên?",
+        "options": [
+          "Mai has been to the customer site today.",
+          "Mai has gone to the customer site today and will rejoin tomorrow.",
+          "Mai is going to the customer site today.",
+          "Mai went to the customer site today."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Hiện đang ở khách hàng + sẽ rejoin → 'has gone to' diễn đạt sự vắng mặt hiện tại."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "I ___ ___ this client's office 4 times since onboarding, so I know the team well.",
+        "options": [
+          "have / gone to",
+          "have / been to",
+          "am / going to",
+          "had / been to"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Nhấn kinh nghiệm tích lũy (4 lần, đã đi đã về) → 'have been to'. 'Have gone to' chỉ dùng khi vẫn đang ở đó."
+      },
+      {
+        "id": "r7",
+        "type": "multiple-choice",
+        "question": "Câu nào SAI khi hỏi kinh nghiệm?",
+        "options": [
+          "Have you been to a SOC 2 audit before?",
+          "Have you ever been to a customer retrospective like this?",
+          "Have you gone to a kickoff workshop with this client before?",
+          "Have you been in a similar escalation situation before?"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Hỏi kinh nghiệm (đã từng / bao giờ chưa) → dùng 'been to', KHÔNG dùng 'gone to'. 'Gone to' ngụ ý đang ở đó."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 câu báo cáo standup về 1 teammate đang vắng mặt vì đi công tác client (dùng 'has gone to').",
+        "sampleAnswer": "Linh has gone to the client's Tokyo office for the integration kickoff and will rejoin our standup remotely on Thursday.",
+        "evaluationCriteria": [
+          "Dùng 'has/have gone to + nơi cụ thể' đúng",
+          "Có thông tin lý do đi và khi nào quay lại / rejoin",
+          "Context hợp lý cho standup (teammate có vai trò cụ thể trong việc)"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 câu reply email cho client khi họ hỏi về số lần bạn đã tham dự buổi workshop của họ (dùng 'have been to' để báo kinh nghiệm).",
+        "sampleAnswer": "I have been to all 4 of your quarterly product workshops this year, so I'm already familiar with your roadmap themes and can hit the ground running on the next planning cycle.",
+        "evaluationCriteria": [
+          "Dùng 'have/has been to + nơi' đúng (đã đi, đã về)",
+          "Có con số cụ thể (số lần, hoặc 'all of them')",
+          "Kết nối kinh nghiệm với giá trị bạn mang lại (so / which means)"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 1 đoạn 2 câu phân biệt rõ 'been to' (kinh nghiệm) và 'gone to' (đang vắng mặt) cho 2 người khác nhau trong team.",
+        "sampleAnswer": "I have been to the client's headquarters twice this year for stakeholder workshops, so I can prep the discussion document for our next visit. Meanwhile, Nam has gone to their regional office in Singapore this week to support the live migration cutover and will share his findings in Friday's retro.",
+        "evaluationCriteria": [
+          "Câu 1 dùng 'have been to' nghĩa đã đi và đã về (kinh nghiệm)",
+          "Câu 2 dùng 'has gone to' nghĩa đang vắng mặt, chưa về",
+          "2 câu kết nối logic — cùng context business, 2 vai trò khác nhau trong team"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w03-d05",
+    "week": 3,
+    "day": 5,
+    "order": 15,
+    "title": "Khi nào dùng Past Simple, khi nào dùng Present Perfect",
+    "technicalName": "Present Perfect vs Past Simple",
+    "estimatedMinutes": 30,
+    "conceptMd": "Đây là decision khó nhất khi viết status update — chọn sai tense sẽ khiến client hiểu sai về **thời điểm** và **mức độ relevant**.\n\n**Quy tắc cốt lõi:**\n\n**Past Simple (V2)** → có **thời điểm cụ thể trong quá khứ** + sự kiện đã đóng lại:\n- *We **shipped** v2.0 **last Friday**.*\n- *I **joined** the team **in March**.*\n- *The incident **happened** **at 2 PM yesterday**.*\n\n**Present Perfect (have/has + V3)** → KHÔNG có mốc cụ thể, hoặc khoảng thời gian kéo dài đến hiện tại:\n- *We **have shipped** v2.0.* (xong, kết quả còn relevant)\n- *I **have been** with the team **for 8 months**.* (kéo dài đến giờ)\n- *We **have completed** 12 deployments **this quarter**.* (quarter chưa kết thúc)\n\n**Tín hiệu phân biệt nhanh:**\n\n| Past Simple | Present Perfect |\n|---|---|\n| yesterday, last week, in 2023 | this week, this quarter (chưa xong) |\n| at 3 PM, on Monday | recently, lately |\n| 2 days ago, when X happened | for / since |\n| ago, then | already, just, yet, ever, never |\n\n**Common mistakes trong client email:**\n\n- ❌ *We have shipped v2 yesterday.* → ✅ *We **shipped** v2 yesterday.* (có 'yesterday' → Simple)\n- ❌ *I worked here since 2021.* → ✅ *I **have worked** here since 2021.* (since → Perfect)\n- ❌ *Did you receive the email yet?* → ✅ *Have you **received** the email yet?* ('yet' → Perfect)\n\n**Pattern weekly update kết hợp tốt:**\n\n> *Yesterday, we **deployed** the auth service. So far this sprint, we **have completed** 4 of the 6 planned stories. The remaining 2 **haven't entered** code review **yet**.*\n\n(tên kỹ thuật: Present Perfect vs Past Simple — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "Câu nào đúng?",
+        "options": [
+          "We have shipped the feature yesterday.",
+          "We shipped the feature yesterday.",
+          "We are shipping the feature yesterday.",
+          "We have been shipping the feature yesterday."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Yesterday' = mốc cụ thể trong quá khứ → BẮT BUỘC Past Simple. Present Perfect không đi với mốc thời gian cụ thể."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Câu nào đúng?",
+        "options": [
+          "I worked here since 2021.",
+          "I have worked here since 2021.",
+          "I am working here since 2021.",
+          "I work here since 2021."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Since 2021' = từ mốc 2021 đến nay vẫn còn → Present Perfect. Past Simple + 'since' không tự nhiên."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "So far this quarter, our team ___ 8 features and ___ 3 critical incidents.",
+        "options": [
+          "shipped / resolved",
+          "has shipped / has resolved",
+          "have shipped / have resolved",
+          "ships / resolves"
+        ],
+        "correctAnswer": 1,
+        "explanation": "'So far this quarter' (chưa xong) + 'team' = singular (US) → has + V3. Present Perfect cho tích lũy đến hiện tại."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Email cho client mới — câu nào tự nhiên nhất?",
+        "options": [
+          "I joined Acme in 2020 and have led 4 enterprise rollouts since then.",
+          "I have joined Acme in 2020 and led 4 enterprise rollouts since then.",
+          "I joined Acme in 2020 and led 4 enterprise rollouts since then.",
+          "I have joined Acme in 2020 and have led 4 enterprise rollouts."
+        ],
+        "correctAnswer": 0,
+        "explanation": "'In 2020' = mốc cụ thể → Past Simple ('joined'). 'Since then' = kéo dài đến giờ → Present Perfect ('have led')."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Câu nào SAI?",
+        "options": [
+          "We deployed at 10 AM yesterday.",
+          "We have just deployed the hotfix.",
+          "Did you review the PR yet?",
+          "The client has approved the contract."
+        ],
+        "correctAnswer": 2,
+        "explanation": "'Yet' đi với Present Perfect → 'Have you reviewed the PR yet?'. Past Simple + 'yet' sai (trừ một số dialect)."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "When the alert ___ at 2 AM, our on-call team ___ already ___ on a separate issue.",
+        "options": [
+          "fires / has / been working",
+          "fired / had / been working",
+          "fired / has / been working",
+          "has fired / had / been working"
+        ],
+        "correctAnswer": 1,
+        "explanation": "'At 2 AM' = mốc cụ thể → Past Simple (fired). 'Already + working' xảy ra TRƯỚC alert → Past Perfect Continuous (had been working). Past Perfect sẽ học chi tiết Week 5."
+      },
+      {
+        "id": "r7",
+        "type": "multiple-choice",
+        "question": "Trong weekly update gửi client tối Chủ nhật, câu nào tự nhiên nhất?",
+        "options": [
+          "This week, we have completed the search performance work and have started UAT on Friday.",
+          "This week, we completed the search performance work and started UAT on Friday.",
+          "This week, we have completed the search performance work and started UAT on Friday.",
+          "This week, we completed the search performance work and have started UAT on Friday."
+        ],
+        "correctAnswer": 2,
+        "explanation": "'This week' (chưa xong) + tổng kết → Present Perfect cho phần đầu. 'On Friday' = mốc cụ thể → Past Simple cho phần sau. Mix có chủ đích."
+      },
+      {
+        "id": "r8",
+        "type": "multiple-choice",
+        "question": "Câu nào diễn đạt 'tôi từng làm việc tại Acme nhưng giờ không còn'?",
+        "options": [
+          "I have worked at Acme for 3 years.",
+          "I worked at Acme for 3 years.",
+          "I am working at Acme for 3 years.",
+          "I have been working at Acme for 3 years."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Past Simple + 'for X years' = đã hoàn tất (không còn ở đó). Present Perfect = vẫn đang ở đó."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 câu báo cáo deliverable có mốc thời gian CỤ THỂ (dùng Past Simple).",
+        "sampleAnswer": "On Tuesday morning, we deployed the new notification microservice to production and confirmed all health checks passed within the first 15 minutes.",
+        "evaluationCriteria": [
+          "Dùng Past Simple (V2/V-ed) đúng",
+          "Có mốc thời gian cụ thể (yesterday, on Tuesday, last week, at 10 AM...)",
+          "Câu chứa thông tin cụ thể về deliverable hoặc kết quả ngắn hạn"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 câu tổng kết deliverables trong sprint hiện tại (vẫn đang chạy) — dùng Present Perfect.",
+        "sampleAnswer": "So far this sprint, our team has merged 11 PRs, has resolved 8 customer-reported issues, and has not yet started the API documentation refresh due to a dependency on the architecture review.",
+        "evaluationCriteria": [
+          "Dùng Present Perfect (have/has + V3) cho ít nhất 2 deliverables",
+          "Có time marker thuộc nhóm Perfect (so far, this sprint, this quarter, recently, already, yet)",
+          "Có kết hợp positive (đã xong) và negative (chưa làm) — thể hiện status đầy đủ"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 1 đoạn 2 câu weekly update kết hợp CẢ Past Simple (cho 1 sự kiện có mốc cụ thể) và Present Perfect (cho tích lũy đến hiện tại).",
+        "sampleAnswer": "On Wednesday afternoon, we shipped v3.2 to all production tenants and confirmed zero rollback events. So far this week, our team has resolved 14 customer tickets and has reduced average response time on the dashboard API by 35% compared to last sprint.",
+        "evaluationCriteria": [
+          "Có ít nhất 1 câu Past Simple với mốc thời gian cụ thể (yesterday, on Wednesday, last Friday)",
+          "Có ít nhất 1 câu Present Perfect với marker phù hợp (so far, this week, recently)",
+          "Mix có lý do — không lẫn lộn: mốc cụ thể → Simple, khoảng kéo dài → Perfect"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w04-d01",
+    "week": 4,
+    "day": 1,
+    "order": 16,
+    "title": "Mô tả việc đang làm liên tục với nhấn vào thời lượng (have been doing)",
+    "technicalName": "Present Perfect Continuous",
+    "estimatedMinutes": 25,
+    "conceptMd": "Khi muốn diễn đạt **một hành động bắt đầu trong quá khứ, vẫn đang tiếp tục, và nhấn mạnh THỜI LƯỢNG hoặc QUÁ TRÌNH** — dùng `have/has been + V-ing`.\n\n**Cấu trúc:**\n- Khẳng định: *I **have been working** on the migration **for 2 weeks**.*\n- Phủ định: *We **haven't been receiving** any client feedback lately.*\n- Câu hỏi: *How long **have you been debugging** this issue?*\n\n**3 use case quan trọng trong PM:**\n\n1. **Nhấn vào thời lượng đầu tư:**\n   - *Our team **has been working on** the GraphQL migration **for 6 weeks**.* (vẫn đang làm, đầu tư rất lớn)\n\n2. **Giải thích trạng thái hiện tại bằng quá trình kéo dài:**\n   - *I look tired because we **have been doing** back-to-back demos all week.*\n\n3. **Diễn đạt trend / pattern gần đây:**\n   - *We **have been seeing** an uptick in 5xx errors **lately**.*\n   - *The client **has been requesting** more frequent updates **recently**.*\n\n**Time markers thường đi cùng:**\n- *for + duration* (for the past 3 days, for 2 sprints)\n- *since + mốc* (since Monday, since the kickoff)\n- *recently, lately, all morning/day/week*\n\n**Khác Present Perfect đơn giản:**\n- *We **have shipped** 5 features.* (đếm KẾT QUẢ — xong)\n- *We **have been shipping** features all quarter.* (nhấn QUÁ TRÌNH — vẫn đang)\n\n(tên kỹ thuật: Present Perfect Continuous — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "Trong status update, câu nào nhấn mạnh THỜI LƯỢNG team đã đầu tư vào migration?",
+        "options": [
+          "We migrate the legacy DB for 6 weeks.",
+          "We are migrating the legacy DB for 6 weeks.",
+          "We have been migrating the legacy DB for 6 weeks.",
+          "We migrated the legacy DB for 6 weeks."
+        ],
+        "correctAnswer": 2,
+        "explanation": "'Have been migrating for 6 weeks' nhấn mạnh quá trình kéo dài và vẫn đang tiếp tục. Câu D ngụ ý đã xong."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Câu nào diễn đạt 'gần đây team thấy nhiều 5xx errors' tốt nhất?",
+        "options": [
+          "We see an uptick in 5xx errors lately.",
+          "We have been seeing an uptick in 5xx errors lately.",
+          "We are seeing an uptick in 5xx errors for 2 days ago.",
+          "We saw an uptick in 5xx errors lately."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Lately' + trend kéo dài đến hiện tại → Present Perfect Continuous. 'Have been seeing' nhấn mạnh pattern đang xảy ra."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "I'm exhausted because I ___ ___ ___ for client demos all week.",
+        "options": [
+          "have / been / preparing",
+          "am / been / preparing",
+          "have / / prepared",
+          "have / been / prepare"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Cấu trúc: have/has + been + V-ing. 'All week' + 'exhausted because' nhấn quá trình kéo dài gây hệ quả hiện tại."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Câu hỏi nào tự nhiên nhất khi check-in với engineer đang debug?",
+        "options": [
+          "How long do you debug this issue?",
+          "How long have you been debugging this issue?",
+          "How long are you debugging this issue?",
+          "How long did you debug this issue?"
+        ],
+        "correctAnswer": 1,
+        "explanation": "'How long + have/has + been + V-ing' = chuẩn để hỏi thời lượng của hành động vẫn đang diễn ra."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Trong 1-on-1 với manager, câu nào diễn đạt 'tôi đã làm việc trên dự án X từ tháng 3' (vẫn đang làm) tốt nhất?",
+        "options": [
+          "I work on the X project since March.",
+          "I have been working on the X project since March.",
+          "I worked on the X project since March.",
+          "I am working on the X project since March."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Bắt đầu trong quá khứ (since March) + vẫn tiếp tục + nhấn quá trình → Present Perfect Continuous."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "The QA team ___ ___ on the regression suite ___ Monday and expects to finish by EOD Friday.",
+        "options": [
+          "have / been working / since",
+          "has / been working / since",
+          "has / worked / for",
+          "is / working / since"
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Team' (US) = singular → has. Cấu trúc: has + been + V-ing. 'Since Monday' = mốc cụ thể."
+      },
+      {
+        "id": "r7",
+        "type": "multiple-choice",
+        "question": "Câu nào SAI?",
+        "options": [
+          "We have been monitoring the latency for the past 3 hours.",
+          "We has been monitoring the latency for the past 3 hours.",
+          "We have been monitoring the latency since lunchtime.",
+          "We haven't been receiving alerts lately."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'We' (plural) → have, không phải has. Câu B sai subject-verb agreement."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 câu báo cáo cho client về 1 workstream team bạn đang đầu tư rất nhiều thời gian vào (dùng Present Perfect Continuous + for).",
+        "sampleAnswer": "Our engineering team has been working on the multi-tenant architecture refactor for the past 5 sprints, and we are now in the final integration phase before going to production.",
+        "evaluationCriteria": [
+          "Dùng cấu trúc 'have/has + been + V-ing' đúng",
+          "Có 'for + duration' (for X weeks, for the past N sprints) để nhấn thời lượng",
+          "Câu thể hiện đầu tư lớn + có thông tin về giai đoạn hiện tại / next step"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 câu báo cáo trend gần đây team bạn quan sát thấy (dùng Present Perfect Continuous + lately/recently).",
+        "sampleAnswer": "We have been seeing a steady increase in mobile signups over the past 3 weeks, with a 22% week-over-week growth on Android in particular.",
+        "evaluationCriteria": [
+          "Dùng 'have/has been + V-ing' đúng",
+          "Có time marker thuộc nhóm trend (lately, recently, over the past X, all month)",
+          "Có thông tin định lượng cụ thể về trend (số %, hoặc số tuyệt đối)"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 1 câu giải thích trạng thái hiện tại của bản thân/team bằng 1 quá trình kéo dài (dùng Perfect Continuous để liên kết quá trình với kết quả hiện tại).",
+        "sampleAnswer": "The on-call rotation has been pulling double shifts since the incident on Monday, which is why our response time on non-urgent tickets has slowed down this week.",
+        "evaluationCriteria": [
+          "Dùng Present Perfect Continuous cho quá trình kéo dài",
+          "Có liên kết rõ ràng: quá trình → hệ quả hiện tại (which is why / so / and that's why)",
+          "Context PM cụ thể (on-call, sprint, deadline, post-incident...)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w04-d02",
+    "week": 4,
+    "day": 2,
+    "order": 17,
+    "title": "Khi nào dùng have done, khi nào dùng have been doing",
+    "technicalName": "Present Perfect vs Present Perfect Continuous",
+    "estimatedMinutes": 30,
+    "conceptMd": "Hai thì rất gần nhau nhưng nhấn vào điều khác nhau — chọn sai sẽ làm client hiểu sai về **kết quả** và **trạng thái**.\n\n**Present Perfect (have/has + V3)** → nhấn vào **KẾT QUẢ** (đã xong, đếm được):\n- *We **have shipped** 5 features this quarter.* (kết quả: 5 features đã có mặt)\n- *I **have written** the design doc.* (xong rồi)\n\n**Present Perfect Continuous (have/has been + V-ing)** → nhấn vào **QUÁ TRÌNH / THỜI LƯỢNG** (vẫn đang, có thể chưa xong):\n- *We **have been shipping** features all quarter.* (quá trình liên tục)\n- *I **have been writing** the design doc all morning.* (vẫn đang viết, có thể chưa xong)\n\n**3 cách quyết định nhanh:**\n\n1. **Có con số/list deliverables?** → Present Perfect\n   - *We **have closed** 18 tickets.* (đếm được)\n\n2. **Nhấn 'how long' / 'all day' / 'for X hours'?** → Present Perfect Continuous\n   - *We **have been investigating** for 3 hours.* (focus vào duration)\n\n3. **Action vẫn đang tiếp diễn, có thể chưa xong?** → Present Perfect Continuous\n   - *I **have been reviewing** your proposal.* (đang xem, có thể chưa hết)\n   - *I **have reviewed** your proposal.* (xem xong rồi)\n\n**Common pattern trong client communication:**\n\n- *We **have been working** on the integration **for 3 weeks** and **have completed** the auth and webhook layers.* (quá trình → kết quả cụ thể)\n\n**Lưu ý:** Một số state verb (know, understand, need, believe) KHÔNG có dạng Continuous — chỉ dùng Present Perfect. Sẽ học rõ ở Day 4.\n\n(tên kỹ thuật: Present Perfect vs Present Perfect Continuous — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "Câu nào nhấn vào KẾT QUẢ (đã ship xong 5 features)?",
+        "options": [
+          "We have been shipping 5 features this quarter.",
+          "We have shipped 5 features this quarter.",
+          "We are shipping 5 features this quarter.",
+          "We shipped 5 features."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Có số cụ thể (5) → đếm kết quả → Present Perfect. Continuous nhấn quá trình, không đi tự nhiên với số đếm."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Câu nào nhấn vào QUÁ TRÌNH (vẫn đang điều tra, focus vào duration)?",
+        "options": [
+          "We have investigated the root cause for 3 hours.",
+          "We have been investigating the root cause for 3 hours.",
+          "We investigated the root cause for 3 hours.",
+          "We are investigating the root cause for 3 hours."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'For 3 hours' + vẫn đang điều tra (chưa có root cause) → Present Perfect Continuous nhấn quá trình."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "I ___ ___ your PR — I'll leave comments shortly.",
+        "options": [
+          "have / reviewed",
+          "have been / reviewing",
+          "am / reviewing",
+          "had / reviewed"
+        ],
+        "correctAnswer": 1,
+        "explanation": "'I'll leave comments shortly' = chưa xong, vẫn đang xem → 'have been reviewing'. 'Have reviewed' ngụ ý đã xem xong."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Trong sprint review, đoạn nào tốt nhất?",
+        "options": [
+          "We have been completing 4 stories. We have been merging 11 PRs.",
+          "We have completed 4 stories. We have merged 11 PRs.",
+          "We are completing 4 stories. We are merging 11 PRs.",
+          "We completed 4 stories yesterday. We merged 11 PRs yesterday."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Đếm kết quả cụ thể (4 stories, 11 PRs) → Present Perfect, không phải Continuous. Continuous không đi với số đếm."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Phân biệt: 'I have read your spec' vs 'I have been reading your spec.'",
+        "options": [
+          "Nghĩa giống hệt nhau",
+          "Câu 1 = đã đọc xong; Câu 2 = vẫn đang đọc, chưa hẳn xong",
+          "Câu 1 = đang đọc; Câu 2 = đã đọc xong",
+          "Cả 2 đều sai grammar"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Present Perfect = action completed. Present Perfect Continuous = action vẫn đang/có thể chưa hoàn tất."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "We ___ ___ on the integration for 3 weeks and ___ ___ the auth and payment layers.",
+        "options": [
+          "have / worked / have / completed",
+          "have / been working / have / completed",
+          "have / been working / have / been completing",
+          "are / working / have / completing"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Vế 1: 'for 3 weeks' + quá trình → Perfect Continuous. Vế 2: list deliverables xong → Perfect."
+      },
+      {
+        "id": "r7",
+        "type": "multiple-choice",
+        "question": "Câu nào tự nhiên nhất khi báo cáo client?",
+        "options": [
+          "Our team has been delivering 12 features this quarter.",
+          "Our team has delivered 12 features this quarter.",
+          "Our team is delivering 12 features this quarter.",
+          "Our team delivers 12 features this quarter."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Số đếm cụ thể (12) → Present Perfect. Continuous + số đếm thường không tự nhiên."
+      },
+      {
+        "id": "r8",
+        "type": "multiple-choice",
+        "question": "Trả lời client hỏi 'How's the migration going?' — câu nào tốt nhất?",
+        "options": [
+          "We have migrated for 4 weeks.",
+          "We have been migrating for 4 weeks and have moved 60% of tenants over.",
+          "We are migrating for 4 weeks.",
+          "We migrate for 4 weeks."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Câu B kết hợp: Perfect Continuous (quá trình kéo dài) + Perfect (kết quả định lượng). Pattern lý tưởng cho client update."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 câu báo cáo deliverables cụ thể với CON SỐ (dùng Present Perfect đơn giản).",
+        "sampleAnswer": "This sprint, our team has shipped 6 user-facing features, has closed 23 customer-reported bugs, and has reduced the staging deploy time by 40%.",
+        "evaluationCriteria": [
+          "Dùng Present Perfect (have/has + V3) cho ít nhất 2 deliverables",
+          "Có ít nhất 2 con số cụ thể (số features, % cải tiến, số tickets...)",
+          "KHÔNG dùng Continuous (vì đếm kết quả)"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 câu mô tả workstream vẫn đang chạy với focus vào THỜI LƯỢNG (dùng Present Perfect Continuous).",
+        "sampleAnswer": "Our SRE team has been investigating the intermittent 503 errors on the API gateway for the past 18 hours, and we are now zeroing in on the connection pool configuration as the likely cause.",
+        "evaluationCriteria": [
+          "Dùng 'have/has been + V-ing' đúng",
+          "Có time marker thời lượng (for X hours/days/weeks, all morning, since Monday)",
+          "Action vẫn đang tiếp diễn — có thông tin về tiến độ hoặc next step"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 1 đoạn 2 câu kết hợp CẢ 2 tense: Present Perfect Continuous cho quá trình kéo dài + Present Perfect cho kết quả cụ thể đã đạt được trong quá trình đó.",
+        "sampleAnswer": "Our team has been working on the GraphQL migration for the past 8 weeks. So far, we have converted 12 of the 18 endpoints and have reduced average response time on the migrated routes by 35%.",
+        "evaluationCriteria": [
+          "Câu 1 (hoặc vế 1) dùng Present Perfect Continuous + duration cho quá trình",
+          "Câu 2 (hoặc vế 2) dùng Present Perfect với CON SỐ cụ thể cho kết quả",
+          "2 vế liên kết logic: quá trình → kết quả đã đạt được tới giờ"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w04-d03",
+    "week": 4,
+    "day": 3,
+    "order": 18,
+    "title": "Time markers cho việc đang diễn ra kéo dài (lately, recently, for the past X)",
+    "technicalName": "Time Markers with Present Perfect Continuous",
+    "estimatedMinutes": 25,
+    "conceptMd": "Để diễn đạt action kéo dài đến hiện tại một cách tự nhiên, cần combo Present Perfect Continuous + đúng **time marker**.\n\n**1. For the past + duration** (cho khoảng thời gian gần đây):\n- *We **have been seeing** elevated error rates **for the past 3 days**.*\n- *I **have been pairing** with Mai **for the past 2 sprints** on the design system.*\n\n**2. Lately / recently** (gần đây, vague time):\n- *The client **has been requesting** more frequent updates **lately**.*\n- *Our deploy pipeline **has been failing recently** on the integration test stage.*\n- 'Lately' thường mang sắc thái tiêu cực / pattern không mong đợi.\n- 'Recently' trung tính hơn.\n\n**3. All + time unit** (cả morning / day / week):\n- *I **have been debugging** this race condition **all morning**.*\n- *The team **has been preparing** for the demo **all week**.*\n\n**4. Since + mốc cụ thể** (đã học Week 3, ôn lại trong Perfect Continuous):\n- *We **have been monitoring** the new service **since the launch**.*\n- *The metric **has been climbing since 8 AM**.*\n\n**5. Just / non-stop / constantly** (nhấn intensity):\n- *We **have just been responding** to incidents **non-stop** this week.*\n- *The QA team **has been constantly running** the regression suite.*\n\n**Pattern hay dùng trong standup / report:**\n\n> *We **have been seeing** an uptick in 5xx errors **for the past 48 hours** and **have been correlating** the spikes with the recent CDN rollout **since Tuesday**.*\n\n**Cẩn thận:** Past Simple + 'lately/recently' nghe lạ. Dùng Perfect / Perfect Continuous:\n- ❌ *We saw issues lately.* → ✅ *We **have been seeing** issues lately.*\n\n(tên kỹ thuật: Time Markers with PPC — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "Câu nào dùng time marker đúng nhất?",
+        "options": [
+          "We have been seeing 5xx errors yesterday.",
+          "We have been seeing 5xx errors for the past 48 hours.",
+          "We saw 5xx errors for the past 48 hours.",
+          "We have been seeing 5xx errors on Monday."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'For the past 48 hours' = khoảng kéo dài đến hiện tại — phù hợp Present Perfect Continuous. 'Yesterday' và 'on Monday' là mốc cụ thể → Past Simple."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Câu nào nghe tự nhiên nhất trong standup?",
+        "options": [
+          "I have debugged this race condition all morning.",
+          "I have been debugging this race condition all morning.",
+          "I am debugging this race condition all morning.",
+          "I debugged this race condition all morning."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'All morning' = thời lượng kéo dài, action vẫn đang → Present Perfect Continuous. 'Have debugged' ngụ ý xong rồi."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "The client ___ ___ ___ more frequent status updates lately, so we plan to switch to twice-weekly check-ins.",
+        "options": [
+          "has / been / requesting",
+          "have / been / requesting",
+          "is / / requesting",
+          "has / / requested"
+        ],
+        "correctAnswer": 0,
+        "explanation": "'Client' = singular → has. 'Lately' + pattern lặp lại gần đây → Present Perfect Continuous (has been requesting)."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Câu nào SAI?",
+        "options": [
+          "We have been monitoring the service since the launch.",
+          "We have been monitoring the service for the past week.",
+          "We have been monitoring the service yesterday.",
+          "We have been monitoring the service all weekend."
+        ],
+        "correctAnswer": 2,
+        "explanation": "'Yesterday' = mốc cụ thể trong quá khứ — KHÔNG đi với Present Perfect Continuous. Phải dùng Past Simple: 'We monitored... yesterday'."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Câu nào dùng 'lately' đúng nhất?",
+        "options": [
+          "Our deploy pipeline failed lately on integration tests.",
+          "Our deploy pipeline has been failing lately on integration tests.",
+          "Our deploy pipeline fails lately on integration tests.",
+          "Our deploy pipeline is failing lately on integration tests."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Lately' = pattern gần đây kéo dài → Present Perfect Continuous. Past Simple + 'lately' không tự nhiên."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "Our team ___ ___ on the rebrand ___ Monday — we expect to wrap it up by Friday.",
+        "options": [
+          "has / worked / for",
+          "has / been working / since",
+          "have / been working / for",
+          "is / working / since"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Team (US) = singular → has. 'Since Monday' = mốc → since. Action vẫn đang chạy → Perfect Continuous."
+      },
+      {
+        "id": "r7",
+        "type": "multiple-choice",
+        "question": "Báo cáo cho client trend gần đây: câu nào tốt nhất?",
+        "options": [
+          "We see signups growing recently.",
+          "We have been seeing signups grow steadily for the past 3 weeks, with a 22% week-over-week increase.",
+          "We saw signups grow for the past 3 weeks.",
+          "We are seeing signups grow for 3 weeks."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Câu B: Perfect Continuous + 'for the past 3 weeks' + số liệu định lượng — pattern chuẩn cho insight gần đây."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 câu standup dùng 'all morning' hoặc 'all week' để báo cáo việc bạn đã liên tục làm.",
+        "sampleAnswer": "I have been debugging an intermittent timeout in the search API all morning, and I'm narrowing it down to the new caching layer we deployed yesterday.",
+        "evaluationCriteria": [
+          "Dùng 'have/has + been + V-ing' đúng",
+          "Có marker 'all + time unit' (all morning, all week, all weekend)",
+          "Có thông tin tiến độ hiện tại / hypothesis (để teammate hiểu trạng thái)"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 câu báo cáo trend client-facing dùng 'lately' hoặc 'recently' + Perfect Continuous.",
+        "sampleAnswer": "Our enterprise customers have been requesting more granular permission controls lately, with 4 of our top 10 accounts raising this in their last QBR.",
+        "evaluationCriteria": [
+          "Dùng Present Perfect Continuous (have/has been + V-ing)",
+          "Có 'lately' hoặc 'recently' đúng vị trí (cuối câu hoặc giữa)",
+          "Có thông tin định lượng để trend có sức nặng (số khách hàng, % tăng...)"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 1 đoạn 2 câu kết hợp 'for the past X' + 'since Y' để mô tả 2 khía cạnh của cùng workstream đang diễn ra.",
+        "sampleAnswer": "Our SRE team has been investigating the latency spikes on the payment service for the past 4 days. Since we rolled out the new connection pooling on Tuesday, we have been seeing intermittent timeouts that don't show up on our standard dashboards.",
+        "evaluationCriteria": [
+          "Có dùng 'for the past + duration' ở ít nhất 1 vế",
+          "Có dùng 'since + mốc cụ thể' ở vế còn lại",
+          "Cả 2 vế dùng Perfect Continuous, liên kết logic về cùng vấn đề"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w04-d04",
+    "week": 4,
+    "day": 4,
+    "order": 19,
+    "title": "Động từ trạng thái không dùng dạng Continuous Perfect (know, understand, need)",
+    "technicalName": "State Verbs in Perfect Tense",
+    "estimatedMinutes": 25,
+    "conceptMd": "Tuần 1 Day 2 đã học state verbs KHÔNG dùng dạng Present Continuous. Quy tắc đó cũng áp dụng cho **Present Perfect Continuous** — state verbs CHỈ dùng **Present Perfect đơn giản**.\n\n**State verbs không dùng Perfect Continuous:**\n\n- **Mental:** know, understand, believe, remember, realize, think (= opinion)\n- **Feelings:** love, hate, like, prefer, want, need\n- **Possession:** have (= own), own, belong to\n- **Sense:** see, hear, seem, appear\n\n**Sai vs Đúng:**\n\n- ❌ *I **have been knowing** the client for 3 years.*\n- ✅ *I **have known** the client for 3 years.*\n\n- ❌ *We **have been needing** the credentials since Monday.*\n- ✅ *We **have needed** the credentials since Monday.*\n\n- ❌ *The team **has been understanding** the new spec for weeks.*\n- ✅ *The team **has understood** the new spec for weeks.*\n\n**Pattern trong client communication:**\n\nDuration + state verb → BẮT BUỘC dùng Present Perfect:\n- *I **have known** your CTO **since the kickoff in March**.*\n- *We **have believed** for a while that the bottleneck is in the auth service.*\n- *We **have had** strong test coverage on this module **since v2.0**.*\n\n**Cẩn thận double meaning:**\n\nVài verb có nghĩa state VÀ action:\n- *I **have had** 5 demos this week.* (have = experience → Perfect đơn giản đếm sự kiện)\n- *I **have been having** trouble with my IDE all morning.* (have = experiencing trouble → Continuous OK)\n- *We **have thought** about this for a while.* (think = opinion → Perfect)\n- *We **have been thinking** about migrating off Kafka.* (think = đang xử lý / consider → Continuous OK)\n\n**Quick check:** Nếu verb diễn đạt **trạng thái / cảm xúc / sự thật**, dùng Perfect. Nếu diễn đạt **hành động / quá trình tích cực**, có thể dùng Perfect Continuous.\n\n(tên kỹ thuật: State Verbs in Perfect — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "Câu nào đúng khi giới thiệu với new client?",
+        "options": [
+          "I have been knowing your CTO for 3 years.",
+          "I have known your CTO for 3 years.",
+          "I am knowing your CTO for 3 years.",
+          "I know your CTO for 3 years."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Know' là state verb → CHỈ dùng Present Perfect đơn giản, KHÔNG dùng Perfect Continuous."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Câu nào SAI trong escalation email?",
+        "options": [
+          "We have been waiting for the production API keys since Monday.",
+          "We have been needing the production API keys since Monday.",
+          "We have been investigating the auth issue since Monday.",
+          "We have been seeing intermittent failures since Monday."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Need' là state verb → 'We have NEEDED the keys since Monday' (Perfect đơn giản). Các verbs khác là action verbs nên Continuous OK."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "We ___ ___ that the bottleneck is in the auth service for a while now.",
+        "options": [
+          "have / believed",
+          "have been / believing",
+          "are / believing",
+          "have / been believed"
+        ],
+        "correctAnswer": 0,
+        "explanation": "'Believe' là state verb → CHỈ dùng Present Perfect đơn giản (have believed)."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Câu nào tự nhiên nhất?",
+        "options": [
+          "Our team has been having strong test coverage since v2.0.",
+          "Our team has had strong test coverage since v2.0.",
+          "Our team is having strong test coverage since v2.0.",
+          "Our team have strong test coverage since v2.0."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Have' nghĩa sở hữu = state → 'has had'. Perfect Continuous chỉ dùng khi 'have' nghĩa experience (have a meeting)."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Phân biệt 'have' với 2 nghĩa — câu nào dùng đúng?",
+        "options": [
+          "I have been having 5 demos this week, so I'm exhausted.",
+          "I have had 5 demos this week, so I'm exhausted.",
+          "I have having 5 demos this week.",
+          "I had been having 5 demos this week."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Đếm sự kiện (5 demos) → Perfect đơn giản. Câu A grammar OK nhưng nghĩa thiên về quá trình; đếm số dùng Perfect."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "The client ___ ___ what we mean by 'staged rollout' since our last call.",
+        "options": [
+          "has / been understanding",
+          "has / understood",
+          "is / understanding",
+          "have / understood"
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Understand' là state verb → CHỈ Perfect đơn giản (has understood). Client = singular → has."
+      },
+      {
+        "id": "r7",
+        "type": "multiple-choice",
+        "question": "Câu nào dùng 'think' đúng — phân biệt opinion vs process?",
+        "options": [
+          "We have been thinking the architecture is solid since the review.",
+          "We have thought the architecture is solid since the review.",
+          "We have been thinking about migrating off Kafka for a few weeks.",
+          "Both B and C are correct in their context."
+        ],
+        "correctAnswer": 3,
+        "explanation": "'Think' = opinion → Perfect đơn giản (have thought). 'Think' = đang cân nhắc/process → Perfect Continuous OK. B và C đều đúng theo nghĩa khác nhau."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 câu mô tả mối quan hệ / kinh nghiệm lâu năm với 1 stakeholder dùng state verb (know, understand, believe) ở Present Perfect.",
+        "sampleAnswer": "I have known your engineering lead for over 4 years, and I have understood the technical constraints of your legacy system since our first integration project together.",
+        "evaluationCriteria": [
+          "Dùng Present Perfect (have/has + V3) cho state verb",
+          "KHÔNG dùng dạng Continuous (have been + V-ing) cho state verbs",
+          "Có duration cụ thể (for X years, since Y) để nhấn relationship lâu năm"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 câu push-back lịch sự dùng 'we have needed' hoặc 'we have wanted' (KHÔNG dùng 'we have been needing').",
+        "sampleAnswer": "We have needed clarification on the SLA penalties section since our last review, and without that input we cannot finalize the contract this week.",
+        "evaluationCriteria": [
+          "Dùng 'have/has + V3' của state verb (need, want, prefer, believe)",
+          "KHÔNG dùng dạng Continuous (have been needing) — đây là lỗi phổ biến",
+          "Tone diplomatic + có nêu rõ impact / blocker"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 1 đoạn 2 câu dùng 'have' với CẢ 2 nghĩa — 1 nghĩa sở hữu (Perfect đơn giản) + 1 nghĩa experience (có thể Continuous).",
+        "sampleAnswer": "Our team has had a dedicated SRE since the start of the year, which has significantly improved our incident response. We have been having weekly architecture reviews with them ever since to keep the rest of the engineering team aligned.",
+        "evaluationCriteria": [
+          "Câu 1: 'have' nghĩa own/possess → Perfect đơn giản (has had)",
+          "Câu 2: 'have' nghĩa experience/conduct (meeting, review) → Continuous OK (have been having)",
+          "2 câu kết nối logic, cùng context business"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w04-d05",
+    "week": 4,
+    "day": 5,
+    "order": 20,
+    "title": "Viết weekly update kết hợp Present Perfect và Present Perfect Continuous",
+    "technicalName": "Present Perfect Tenses Review",
+    "estimatedMinutes": 30,
+    "conceptMd": "Tổng kết Week 3 + 4: 2 thì Present Perfect — chọn đúng để client hiểu chính xác **kết quả** và **trạng thái** công việc.\n\n**Decision tree cho weekly update:**\n\n1. **Đếm được deliverables / kết quả cụ thể?** → Present Perfect\n   - *We **have shipped** 4 features and **have closed** 18 tickets this sprint.*\n\n2. **Action vẫn đang diễn ra + focus vào duration?** → Present Perfect Continuous\n   - *We **have been working** on the migration **for 3 weeks**.*\n\n3. **Trend gần đây?** → Present Perfect Continuous + lately/recently\n   - *We **have been seeing** more enterprise inquiries **recently**.*\n\n4. **State verb (know, need, understand, believe)?** → CHỈ Present Perfect\n   - *We **have known** about this issue since the last incident.*\n\n5. **Có mốc thời gian cụ thể (yesterday, on Monday)?** → Past Simple (KHÔNG Perfect)\n   - *We **deployed** v3.0 **on Wednesday**.*\n\n**Pattern weekly update gộp tốt:**\n\n> *This week, our team **has shipped** 3 features (Perfect — đếm). We **have been investigating** an intermittent staging issue **since Tuesday** (Perfect Continuous — quá trình). We **have known** about this from earlier monitoring (Perfect — state verb), but we **haven't isolated** the root cause **yet** (Perfect — chưa xong). On Friday, we **rolled back** the suspect deploy (Past Simple — mốc cụ thể).*\n\n**3 lỗi phổ biến cần tránh:**\n\n- ❌ *We have shipped v2 yesterday.* → ✅ *We **shipped** v2 yesterday.* (mốc cụ thể → Simple)\n- ❌ *We have been knowing this for weeks.* → ✅ *We **have known** this for weeks.* (state verb)\n- ❌ *We have completed 4 stories this sprint that have been being delivered.* (over-complicated → đơn giản hơn)\n\n(tên kỹ thuật: Present Perfect Tenses Review — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "Câu nào báo cáo deliverables tốt nhất trong weekly update?",
+        "options": [
+          "We have been shipping 4 features and have been closing 18 tickets.",
+          "We have shipped 4 features and have closed 18 tickets.",
+          "We shipped 4 features and closed 18 tickets yesterday.",
+          "We are shipping 4 features and closing 18 tickets."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Đếm kết quả cụ thể (4 features, 18 tickets) → Present Perfect (không Continuous). Câu C có 'yesterday' = mốc cụ thể nhưng tổng kết sprint thì không tự nhiên với 'yesterday'."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Câu nào SAI?",
+        "options": [
+          "We have been knowing about this bug for 2 weeks.",
+          "We have known about this bug for 2 weeks.",
+          "We have been investigating this bug for 2 weeks.",
+          "We have not resolved this bug yet."
+        ],
+        "correctAnswer": 0,
+        "explanation": "'Know' là state verb → CHỈ dùng Perfect đơn giản (have known). Câu B đúng. C và D đều OK."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "On Tuesday, we ___ the migration script. So far this week, we ___ ___ ___ ___ over 60% of tenants.",
+        "options": [
+          "have launched / are migrating / / /",
+          "launched / have / been / migrating /",
+          "launched / have / migrated / / /",
+          "have launched / have / been / migrated /"
+        ],
+        "correctAnswer": 1,
+        "explanation": "'On Tuesday' = mốc cụ thể → Past Simple (launched). 'So far this week' + quá trình kéo dài → Perfect Continuous (have been migrating)."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Email cho client mô tả progress migration — đoạn nào tốt nhất?",
+        "options": [
+          "Our team works on the data migration since 4 weeks. We migrate 60% so far.",
+          "Our team has been working on the data migration for the past 4 weeks. So far, we have migrated 60% of tenants and have validated the data integrity on every batch.",
+          "Our team is working on the data migration for 4 weeks. We have been migrating 60% so far.",
+          "Our team worked on the migration since 4 weeks ago."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Câu B: Perfect Continuous (quá trình kéo dài) + Perfect (kết quả cụ thể đã đạt). Pattern chuẩn."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Trong escalation, câu nào diplomatic + đúng grammar nhất?",
+        "options": [
+          "We have been needing your sign-off since Monday.",
+          "We have needed your sign-off since Monday, and the delay is now putting our Friday release at risk.",
+          "We are needing your sign-off since Monday.",
+          "We need your sign-off since Monday."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Need' là state verb → 'have needed' (Perfect, không Continuous). Câu B thêm impact rõ ràng để escalation có hiệu quả."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "We ___ ___ an increase in mobile signups ___ the past 3 weeks, and our marketing team ___ ___ the new TikTok campaign.",
+        "options": [
+          "have / seen / for / launched / has",
+          "have / been seeing / for / has / launched",
+          "are / seeing / since / has / launched",
+          "have / been seeing / for / have / been launching"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Vế 1: trend kéo dài → Perfect Continuous (have been seeing). 'For the past 3 weeks'. Vế 2: marketing team = singular + sự kiện cụ thể đã xong → 'has launched'."
+      },
+      {
+        "id": "r7",
+        "type": "multiple-choice",
+        "question": "Câu nào tổng kết sprint kết hợp đúng nhiều tense nhất?",
+        "options": [
+          "This sprint, we have shipped 4 features. We have been investigating a staging issue all week. On Wednesday, we deployed v3.1. We haven't started the next epic yet.",
+          "This sprint we ship 4 features. We are investigating a staging issue. Wednesday we deploy v3.1. We don't start next epic yet.",
+          "This sprint we have been shipping 4 features. We have investigated a staging issue. We will deploy v3.1.",
+          "This sprint we have shipped 4 features yesterday."
+        ],
+        "correctAnswer": 0,
+        "explanation": "Câu A: Perfect cho deliverables đếm được + Perfect Continuous cho quá trình + Past Simple cho mốc cụ thể (Wednesday) + Perfect negative + 'yet'. Mix có chủ đích."
+      },
+      {
+        "id": "r8",
+        "type": "multiple-choice",
+        "question": "Câu nào SAI khi dùng state verb với duration?",
+        "options": [
+          "I have understood your concerns since our last 1-on-1.",
+          "We have known about this constraint for a few sprints.",
+          "We have been believing the architecture is solid for months.",
+          "The client has wanted this feature for over a year."
+        ],
+        "correctAnswer": 2,
+        "explanation": "'Believe' là state verb → 'have believed' (Perfect đơn giản), KHÔNG 'have been believing'. Các câu khác dùng state verbs đúng."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 weekly update ngắn (2-3 câu) tổng kết sprint cho client — gồm 1 vế Perfect (đếm kết quả) + 1 vế Perfect Continuous (quá trình kéo dài).",
+        "sampleAnswer": "This sprint, our team has shipped 5 customer-facing features and has resolved 14 of the 18 reported bugs. We have also been refactoring the notification service for the past 2 sprints and expect to merge the final PR next Tuesday.",
+        "evaluationCriteria": [
+          "Có ít nhất 1 câu Present Perfect với CON SỐ cụ thể (đếm kết quả)",
+          "Có ít nhất 1 câu Present Perfect Continuous với DURATION (for X sprints, all week)",
+          "Có thông tin next step / expectation cho client"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 đoạn 3 câu mix nhiều tense: 1 vế Past Simple (mốc cụ thể) + 1 vế Perfect Continuous (trend) + 1 vế Perfect với state verb.",
+        "sampleAnswer": "On Monday, we deployed the new search ranking algorithm to 25% of users. Since then, we have been monitoring engagement metrics closely and have been seeing a 12% lift in click-through rate. We have believed this approach would outperform the baseline since our offline experiments in Q2, and the live data is now confirming it.",
+        "evaluationCriteria": [
+          "Có 1 câu Past Simple với mốc cụ thể (on Monday, yesterday, last Friday)",
+          "Có 1 câu Present Perfect Continuous cho trend / quá trình gần đây",
+          "Có 1 câu dùng state verb (know, believe, understand) ở Present Perfect (KHÔNG Continuous)"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 1 email escalation ngắn (3 câu) kết hợp: Perfect Continuous (việc bạn đã đầu tư), Perfect với state verb (need/believe), và Perfect negative + yet (việc còn block) — đề xuất next step.",
+        "sampleAnswer": "Our team has been investigating the production latency issue around the auth service for the past 5 days, and we have isolated the bottleneck to a misconfigured connection pool. We have needed your platform team's review of the proposed configuration change since Tuesday, but we haven't received their feedback yet. Could we schedule a 15-minute alignment call tomorrow to unblock this and ship the fix before the weekend?",
+        "evaluationCriteria": [
+          "Dùng Perfect Continuous (have been + V-ing) cho phần đầu tư / investigation",
+          "Dùng state verb với Perfect đơn giản (have needed / have believed) — KHÔNG Continuous",
+          "Có Perfect negative + 'yet' cho phần block + đề xuất next step cụ thể"
+        ]
+      }
+    ]
+  }
+]

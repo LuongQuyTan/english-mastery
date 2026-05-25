@@ -128,9 +128,10 @@ Quiz content for new weeks goes in `src/lib/quiz/quiz-week-XX.ts` and gets regis
 
 **Content coverage:**
 
-- ✅ Week 1-2: 10 lessons + 2 weekly quizzes (Present Simple/Continuous, Past Simple/Continuous, State verbs, SV agreement, used to/would)
-- 🚧 Week 3-8: lesson content + quizzes to generate (Phase 1 remaining)
-- ⏳ Phase 2 (Modals, weeks 9-16) + Phase 3 (Conditionals + Business, weeks 17-24): deferred per MVP scope decision
+- ✅ **Phase 1 — Tenses (Week 1-8, 40 lessons + 8 quizzes):** Present Simple/Continuous, Past Simple/Continuous, Present Perfect, Present Perfect Continuous, Past Perfect, Future Forms, Future Perfect, Tenses Review
+- ✅ **Phase 2 part — Modals (Week 9-15, 35 lessons + 7 quizzes):** Can/Could, May/Might, Should/Ought, Must/Have to, Would, Modal+Perfect, Hedging language
+- ⏳ **Week 16-24 (Modals Review + Phase 3 Conditionals/Advanced):** deferred — user validating UX over 15-week run first
+- **Total in DB: 75 lessons + 15 quizzes** (covers ~3.5 months of daily learning)
 
 ## Architectural Notes
 

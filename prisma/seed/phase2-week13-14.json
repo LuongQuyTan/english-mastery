@@ -1,0 +1,1352 @@
+[
+  {
+    "id": "w13-d01",
+    "week": 13,
+    "day": 1,
+    "order": 61,
+    "title": "Đề nghị lịch sự với client và teammate (Would you...? / Would you mind...?)",
+    "technicalName": "Polite Requests with Would",
+    "estimatedMinutes": 25,
+    "conceptMd": "Khi cần nhờ ai làm gì trong context professional, **'Would'** giúp câu hỏi nghe lịch sự, mềm mại hơn 'Can' hoặc 'Will' — đặc biệt khi nói với client cấp cao hoặc người mới làm việc cùng.\n\n**3 cấu trúc phổ biến:**\n\n1. **Would you + V (nguyên mẫu)?** — đề nghị trực tiếp nhưng lịch sự:\n   - *Would you **share** the latest mockups by EOD Thursday?*\n   - *Would you **join** the architecture review tomorrow at 3 PM?*\n\n2. **Would you mind + V-ing?** — đề nghị nhẹ nhàng nhất, hợp khi nhờ favor:\n   - *Would you mind **forwarding** the contract to your legal team?*\n   - *Would you mind **double-checking** the staging credentials before we deploy?*\n   - ⚠️ Trả lời 'No, not at all' nghĩa là **đồng ý** (không phiền).\n\n3. **Would it be possible to + V?** — đề nghị siêu lịch sự, hợp escalation:\n   - *Would it be possible to **extend** the QA window by one day?*\n\n**Khác biệt tone:**\n\n- *Can you send the file?* (neutral, OK với teammate thân)\n- *Could you send the file?* (lịch sự hơn)\n- *Would you send the file?* (lịch sự + cảm giác 'optional, không ép')\n- *Would you mind sending the file?* (lịch sự nhất, hợp với client/sếp)\n\nVới enterprise client, dùng 'Would' / 'Would you mind' là default an toàn.\n\n(tên kỹ thuật: Polite Requests with Would — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "Email gửi VP Engineering của client để xin review. Câu nào lịch sự và phù hợp nhất?",
+        "options": [
+          "Send me your feedback by Friday.",
+          "Can you send feedback by Friday?",
+          "Would you share your feedback by Friday?",
+          "You need to send feedback by Friday."
+        ],
+        "correctAnswer": 2,
+        "explanation": "'Would you' lịch sự + phù hợp với người cấp cao. Câu A quá thẳng, câu B OK nhưng casual hơn, câu D mang tính ra lệnh."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Câu nào diễn đạt đề nghị NHẸ NHÀNG nhất khi nhờ teammate cuối ngày?",
+        "options": [
+          "Forward this to your legal team.",
+          "Could you forward this to your legal team?",
+          "Would you mind forwarding this to your legal team?",
+          "Will you forward this to your legal team?"
+        ],
+        "correctAnswer": 2,
+        "explanation": "'Would you mind + V-ing' là form nhẹ nhất, thể hiện sự ngại làm phiền — hợp khi nhờ favor."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "Client reply: 'Would you mind sending the updated contract?' — đồng ý nên trả lời sao?",
+        "options": [
+          "Yes, I would mind.",
+          "No, not at all — I'll send it within the hour.",
+          "Yes, I'll send it.",
+          "No, I can't."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Would you mind' = 'có phiền không?'. Trả lời 'No, not at all' = không phiền (= đồng ý). 'Yes, I would mind' = từ chối lịch sự."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Escalation email cho client xin gia hạn QA. Câu nào tone tốt nhất?",
+        "options": [
+          "We need 1 more day for QA.",
+          "Can we get 1 more day?",
+          "Would it be possible to extend the QA window by one day?",
+          "Give us 1 more day for QA."
+        ],
+        "correctAnswer": 2,
+        "explanation": "'Would it be possible to...' là form lịch sự nhất, hợp khi xin gì đó có thể bị từ chối (gia hạn deadline)."
+      },
+      {
+        "id": "r5",
+        "type": "fill-in-blank",
+        "question": "Slack ping teammate gấp: 'Hey Mai — ___ ___ taking a quick look at the failing test in PR #423?'",
+        "options": [
+          "would / you mind",
+          "you would / mind",
+          "could / you mind",
+          "would / mind"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Cấu trúc đúng: 'Would you mind + V-ing'. Câu D thiếu 'you'."
+      },
+      {
+        "id": "r6",
+        "type": "multiple-choice",
+        "question": "Câu nào SAI ngữ pháp?",
+        "options": [
+          "Would you join the demo tomorrow?",
+          "Would you mind joining the demo tomorrow?",
+          "Would you mind to join the demo tomorrow?",
+          "Would it be possible to join the demo tomorrow?"
+        ],
+        "correctAnswer": 2,
+        "explanation": "'Would you mind' luôn đi với V-ing (joining), không phải to + V. Lỗi rất phổ biến."
+      },
+      {
+        "id": "r7",
+        "type": "multiple-choice",
+        "question": "Trong PR description, nhờ reviewer focus vào 1 section. Câu nào tự nhiên nhất?",
+        "options": [
+          "Review the auth flow.",
+          "Would you pay particular attention to the auth flow during review?",
+          "You must review the auth flow carefully.",
+          "Would you minding reviewing the auth flow?"
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Would you + V' = đề nghị lịch sự, phù hợp trong PR description. Câu D sai cấu trúc 'minding' (phải 'mind')."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 câu email gửi client xin họ review 1 deliverable trong tuần này (dùng 'Would you...?').",
+        "sampleAnswer": "Would you have time to review the updated technical proposal by EOD Thursday so we can incorporate your feedback before the Friday sprint planning?",
+        "evaluationCriteria": [
+          "Dùng cấu trúc 'Would you + V' đúng",
+          "Có context cụ thể (deliverable nào, deadline, lý do)",
+          "Tone lịch sự — phù hợp gửi client cấp cao"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 Slack message nhờ teammate kiểm tra giúp 1 việc nhỏ (dùng 'Would you mind + V-ing').",
+        "sampleAnswer": "Hi Nam — would you mind running a quick sanity check on the staging database after the migration tonight? I want to make sure all foreign keys migrated cleanly before tomorrow's client demo.",
+        "evaluationCriteria": [
+          "Dùng cấu trúc 'Would you mind + V-ing' đúng (không phải to + V)",
+          "Có ngữ cảnh rõ ràng — việc gì, khi nào, tại sao cần",
+          "Tone friendly nhưng vẫn professional"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 1 email escalation cho client xin gia hạn deadline (dùng 'Would it be possible to...' để diplomatic).",
+        "sampleAnswer": "Given the additional accessibility audit you requested last week, would it be possible to push our release date from Friday to the following Tuesday so we can deliver the full scope at the quality bar we agreed on?",
+        "evaluationCriteria": [
+          "Dùng cấu trúc 'Would it be possible to + V' đúng",
+          "Có lý do cụ thể justify gia hạn (không chỉ xin chay)",
+          "Đề xuất deadline mới rõ ràng, không mơ hồ"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w13-d02",
+    "week": 13,
+    "day": 2,
+    "order": 62,
+    "title": "Diễn đạt mong muốn và lựa chọn lịch sự (I would prefer / We would rather)",
+    "technicalName": "Hypothetical Preferences with Would",
+    "estimatedMinutes": 25,
+    "conceptMd": "Khi cần nói **mình thích option nào hơn** trong context business, dùng 'would prefer' / 'would rather' giúp opinion nghe **mềm, không áp đặt** — phù hợp khi negotiation hoặc đề xuất hướng đi.\n\n**1. Would prefer + noun / to + V:**\n- *We **would prefer** option B over option A.* (so sánh 2 lựa chọn)\n- *I **would prefer to ship** the smaller scope this sprint.*\n- *The client **would prefer** a weekly cadence rather than bi-weekly.*\n\n**2. Would rather + V (nguyên mẫu, KHÔNG có 'to'):**\n- *We **would rather defer** this feature than rush it before QA is ready.*\n- *I **would rather discuss** it on a call than over Slack.*\n- ⚠️ KHÔNG nói *'would rather to defer'* — sai.\n\n**3. Would rather + chủ ngữ + Past Simple** (khi muốn người khác làm gì):\n- *I **would rather** we **scheduled** a 30-minute alignment first.* (đề xuất nhẹ)\n- *We **would rather** you **didn't** share the draft until QA signs off.*\n\n**4. Cấu trúc so sánh:** would rather X **than** Y / would prefer X **rather than** Y:\n- *I'd rather ship 2 polished features **than** 4 rough ones.*\n- *We'd prefer in-person workshop **rather than** Zoom-only.*\n\n**Use case PM:** sprint planning, scope negotiation, choosing technical approach.\n\n(tên kỹ thuật: Would prefer / Would rather — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "Sprint planning: bạn muốn nói 'team thích deliver ít feature hơn nhưng chất lượng cao'. Câu nào tự nhiên nhất?",
+        "options": [
+          "We would rather to ship 2 polished features than 4 rough ones.",
+          "We would rather ship 2 polished features than 4 rough ones.",
+          "We would prefer ship 2 polished features.",
+          "We rather ship 2 polished features."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Would rather' đi với V nguyên mẫu, KHÔNG có 'to'. Câu A sai vì có 'to'."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Trong negotiation cadence với client, câu nào lịch sự nhất?",
+        "options": [
+          "We need a weekly cadence.",
+          "We want weekly check-ins.",
+          "We would prefer a weekly cadence rather than bi-weekly.",
+          "Bi-weekly is bad for us."
+        ],
+        "correctAnswer": 2,
+        "explanation": "'Would prefer X rather than Y' lịch sự + có lý do so sánh. Các câu khác hoặc quá thẳng hoặc thiếu professional."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "I ___ rather we ___ a 30-minute alignment call before kicking off the implementation.",
+        "options": [
+          "would / scheduled",
+          "would / schedule",
+          "will / scheduled",
+          "would / to schedule"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Khi 'would rather' theo sau là chủ ngữ KHÁC, dùng Past Simple (scheduled). Cấu trúc: would rather + S + Past Simple."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Câu nào diplomatic nhất khi từ chối nhẹ proposal kỹ thuật của client?",
+        "options": [
+          "Your approach is wrong.",
+          "We don't like your approach.",
+          "We would prefer to evaluate option B before committing to your proposed architecture.",
+          "We rather go with option B."
+        ],
+        "correctAnswer": 2,
+        "explanation": "'Would prefer to + V' soft-launch sự không đồng ý, đề xuất hướng khác lịch sự. Câu D sai cấu trúc (thiếu 'would')."
+      },
+      {
+        "id": "r5",
+        "type": "fill-in-blank",
+        "question": "We ___ rather the client ___ share the draft externally until QA signs off.",
+        "options": [
+          "would / didn't",
+          "would / don't",
+          "will / didn't",
+          "would / doesn't"
+        ],
+        "correctAnswer": 0,
+        "explanation": "'Would rather + S + Past Simple (negative: didn't + V)'. Mang nghĩa hiện tại/tương lai dù dùng dạng past."
+      },
+      {
+        "id": "r6",
+        "type": "multiple-choice",
+        "question": "Câu nào SAI?",
+        "options": [
+          "I'd rather defer this feature.",
+          "I'd prefer to defer this feature.",
+          "I'd rather to defer this feature.",
+          "I'd prefer deferring this feature."
+        ],
+        "correctAnswer": 2,
+        "explanation": "'Would rather' KHÔNG đi với 'to'. Đúng: 'I'd rather defer' (V nguyên mẫu). Lỗi rất phổ biến."
+      },
+      {
+        "id": "r7",
+        "type": "multiple-choice",
+        "question": "Email reply về meeting format: bạn muốn họp trực tiếp thay vì Zoom. Câu nào natural?",
+        "options": [
+          "I prefer in-person to Zoom.",
+          "I would prefer an in-person workshop rather than a Zoom-only session.",
+          "I rather in-person than Zoom.",
+          "I want in-person."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Would prefer X rather than Y' đúng cấu trúc + tone lịch sự. Câu A grammar OK nhưng yếu, câu C sai, câu D quá thẳng."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 câu trong sprint planning đề xuất scope nhỏ hơn (dùng 'would rather + V').",
+        "sampleAnswer": "Our team would rather ship 3 stable features this sprint than commit to 5 and risk pushing testing into the buffer week before the release.",
+        "evaluationCriteria": [
+          "Dùng 'would rather + V (nguyên mẫu)' đúng, không có 'to'",
+          "Có cấu trúc so sánh 'X than Y' rõ ràng",
+          "Có lý do/trade-off cụ thể, không chỉ nói preference suông"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 câu email cho client đề xuất họp 1-1 thay vì gửi spec qua email (dùng 'would prefer').",
+        "sampleAnswer": "Given the complexity of the migration trade-offs, we would prefer a 45-minute working session with your architects rather than exchanging long email threads, which should help us align faster on the right approach.",
+        "evaluationCriteria": [
+          "Dùng 'would prefer + noun/to + V' đúng cấu trúc",
+          "Có 'rather than' để so sánh 2 option",
+          "Có lý do cụ thể tại sao option đề xuất tốt hơn"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 1 câu trong sprint review đề xuất client KHÔNG làm 1 việc cụ thể (dùng 'would rather + S + Past Simple negative').",
+        "sampleAnswer": "We would rather your team didn't share the v0 prototype with end customers until we've completed the accessibility audit, since several flows currently fall short of WCAG 2.1 AA compliance.",
+        "evaluationCriteria": [
+          "Dùng 'would rather + S + Past Simple (didn't + V)' đúng",
+          "Có lý do cụ thể tại sao không nên làm việc đó",
+          "Tone diplomatic — đề nghị, không ra lệnh"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w13-d03",
+    "week": 13,
+    "day": 3,
+    "order": 63,
+    "title": "Kể chuyện công việc thời 'ngày xưa' của team (would + V cho thói quen quá khứ)",
+    "technicalName": "Would for Past Habits",
+    "estimatedMinutes": 25,
+    "conceptMd": "Khi bạn kể chuyện team / company **ngày xưa làm thế nào** — quy trình cũ, cách làm việc trước khi có tooling hiện đại — `would + V` giúp giọng văn nghe hoài niệm, kể chuyện hay hơn so với chỉ dùng Past Simple.\n\n**Cấu trúc:**\n- *In the early days, the founder **would review** every PR personally.*\n- *Before we had CI/CD, our team **would deploy** manually every Friday at midnight.*\n- *During the startup phase, we **would meet** every Friday for a 'state of the union' chat.*\n\n**So sánh tone:**\n- *We deployed manually.* (Past Simple — fact, flat)\n- *We **would deploy** manually every Friday.* (storytelling — gợi pattern lặp lại trong giai đoạn cũ)\n\n**3 use case PM:**\n\n1. **Onboarding context cho new hire** — kể về cách team đã evolve:\n   - *In our first year, the team **would gather** in person every Monday for sprint planning. Now it's all async.*\n\n2. **Case study trong proposal** — kể về quy trình cũ của client:\n   - *Before this engagement, your QA team **would test** each release manually over 2 days.*\n\n3. **Sprint retrospective** — đối chiếu cũ vs mới:\n   - *We **would spend** hours debating estimates — now we use historical velocity.*\n\n**⚠️ Lưu ý quan trọng:**\n- **Would** CHỈ dùng cho **hành động lặp lại** trong quá khứ, KHÔNG dùng cho **trạng thái** (be, have, know, like):\n  - ❌ *We **would be** a small team.* → ✅ *We **used to be** a small team.*\n  - ✅ *We **would deploy** every Friday.* (action — OK)\n\n- 'Used to' luôn an toàn cho cả action và state. 'Would' hợp cho narrative storytelling.\n\n(tên kỹ thuật: Would for Past Habits — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "Kể về thời startup phase: 'Mỗi thứ Sáu founder review từng PR' — câu nào storytelling nhất?",
+        "options": [
+          "The founder reviewed every PR on Fridays.",
+          "The founder would review every PR personally every Friday.",
+          "The founder reviews every PR on Fridays.",
+          "The founder is reviewing every PR on Fridays."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Would + V' cho thói quen quá khứ + storytelling tone. Câu A grammar đúng nhưng flat hơn."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Câu nào SAI khi dùng 'would' cho quá khứ?",
+        "options": [
+          "We would deploy every Friday night.",
+          "The team would gather in the war room during incidents.",
+          "We would be a 5-person startup back then.",
+          "Our PM would write release notes by hand."
+        ],
+        "correctAnswer": 2,
+        "explanation": "'Be' là state verb — KHÔNG dùng với 'would' cho past habit. Phải dùng 'We used to be a 5-person startup'."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "Before we had CI/CD, our release engineer ___ ___ to production manually every Friday at midnight.",
+        "options": [
+          "would / deploy",
+          "would / deployed",
+          "is / deploying",
+          "would / deploying"
+        ],
+        "correctAnswer": 0,
+        "explanation": "'Would + V (nguyên mẫu)'. KHÔNG dùng V-ed hay V-ing sau 'would'."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Trong proposal kể về client trước khi engagement, câu nào storytelling tốt nhất?",
+        "options": [
+          "Your QA team tested releases manually.",
+          "Your QA team would spend two full days manually testing each release before we automated the regression suite.",
+          "Your QA team test releases manually.",
+          "Your QA team is testing releases manually."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Would spend' = thói quen quá khứ + storytelling. Câu A grammar OK nhưng thiếu chiều sâu narrative."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Onboarding 1 new hire: kể cách team họp sprint planning thời mới startup. Câu nào tự nhiên?",
+        "options": [
+          "In the early days, the team would gather in person every Monday for a 3-hour sprint planning.",
+          "In the early days, the team would gathered in person every Monday.",
+          "In the early days, the team would be small.",
+          "In the early days, the team would have many engineers."
+        ],
+        "correctAnswer": 0,
+        "explanation": "Câu A đúng cấu trúc + storytelling tone. Câu B sai (would + V nguyên mẫu, không V-ed). Câu C,D sai vì 'be/have' là state."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "We ___ hours debating estimates in the early years — now we ___ historical velocity to estimate.",
+        "options": [
+          "would spend / use",
+          "would spending / use",
+          "are spending / use",
+          "would spent / are using"
+        ],
+        "correctAnswer": 0,
+        "explanation": "'Would + V' cho past habit (would spend). Hiện tại dùng Present Simple (use)."
+      },
+      {
+        "id": "r7",
+        "type": "multiple-choice",
+        "question": "Câu nào cần SỬA?",
+        "options": [
+          "We would meet every Friday for a casual roadmap chat.",
+          "We would know all our customers by name.",
+          "Our CTO would walk the office every morning to chat with engineers.",
+          "We would push fixes directly to main before code review existed."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Know' là state verb — không dùng với 'would' cho past habit. Phải đổi: 'We used to know all our customers by name.'"
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 câu kể cho new hire về cách team bạn deploy ngày xưa (dùng 'would + V' cho storytelling).",
+        "sampleAnswer": "Before we adopted GitHub Actions two years ago, our team would manually run the deploy script from the release engineer's laptop every Friday afternoon, and we would all wait in Slack to verify the health checks.",
+        "evaluationCriteria": [
+          "Dùng 'would + V (nguyên mẫu)' đúng — không có 'to', không V-ed",
+          "Có mốc thời gian context ('before X', 'in the early days', 'two years ago')",
+          "Storytelling tone — gợi pattern lặp lại, không chỉ là 1 sự kiện"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 câu trong proposal mô tả quy trình cũ của client trước khi bạn vào (dùng 'would + V').",
+        "sampleAnswer": "Before our engagement, your support team would copy customer issues into a shared spreadsheet and would triage them every Monday morning — a process that delayed resolution by an average of 4 business days.",
+        "evaluationCriteria": [
+          "Dùng 'would + V' đúng cho hành động lặp lại quá khứ",
+          "Có 'before + mốc' để khung context",
+          "Có thông tin định lượng (impact của quy trình cũ) để justify cải tiến"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 2 câu đối chiếu cũ vs mới: câu 1 dùng 'would + V' (quá khứ), câu 2 dùng Present Simple (hiện tại).",
+        "sampleAnswer": "In our first two years, we would spend hours in sprint planning debating story points one ticket at a time. Today, we use a lightweight T-shirt sizing model that wraps up the same meeting in under 30 minutes.",
+        "evaluationCriteria": [
+          "Câu 1: 'would + V' cho thói quen quá khứ",
+          "Câu 2: Present Simple cho hiện tại (đối chiếu)",
+          "2 câu có sự đối lập rõ ràng (cũ kém efficient vs mới efficient)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w13-d04",
+    "week": 13,
+    "day": 4,
+    "order": 64,
+    "title": "Diễn đạt mong muốn lịch sự (I would like vs I want)",
+    "technicalName": "Would Like for Polite Wants",
+    "estimatedMinutes": 25,
+    "conceptMd": "**'I want'** trong công việc nghe **quá thẳng / trẻ con / đòi hỏi** — đặc biệt với client. **'I would like'** (hoặc dạng rút gọn 'I'd like') là form professional default cho mọi tình huống nói **mình muốn gì**.\n\n**Cấu trúc:**\n\n1. **Would like + noun:** *We **would like** an additional sprint for QA.*\n2. **Would like + to + V:** *I **would like to propose** a slight scope adjustment.*\n3. **Would like + object + to + V:** *We **would like your team to validate** the staging environment by Friday.*\n\n**So sánh tone:**\n\n| Want (tránh) | Would like (default) |\n|---|---|\n| *I want a status update.* | *I would like a status update.* |\n| *I want to discuss the budget.* | *I would like to discuss the budget.* |\n| *I want you to review this.* | *I would like you to review this.* |\n\n**Khi nào 'want' OK?**\n\n- **Internal Slack với teammate thân:** *I want to ship this today — anyone free to review?*\n- **Stating facts/needs neutrally:** *The client wants X.* (báo cáo, không phải yêu cầu của mình)\n- **Khi cần urgent emphasis:** *We want to be very clear — this is a hard blocker.* (rhetorical)\n\n**Pattern phổ biến trong client email:**\n\n- *I'd like to **follow up on**...* (mở email)\n- *We'd like to **propose**...* (đưa solution)\n- *I'd like to **understand**...* (hỏi clarification)\n- *We'd like you to **confirm**...* (xin xác nhận)\n\n**⚠️ Lưu ý:** 'Would like' KHÔNG có nghĩa quá khứ — luôn dùng cho hiện tại/tương lai lịch sự.\n\n(tên kỹ thuật: Would Like for Polite Wants — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "Email cho client: 'Tôi muốn discuss về budget tuần tới.' Câu nào professional nhất?",
+        "options": [
+          "I want to discuss the budget next week.",
+          "I would like to discuss the budget next week.",
+          "I am wanting to discuss the budget next week.",
+          "I will want to discuss the budget."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'I would like to' = default professional. 'I want' nghe quá thẳng trong client email. Câu C sai (want là state verb)."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Đề nghị client review deliverable. Câu nào lịch sự nhất?",
+        "options": [
+          "I want you to review this by Friday.",
+          "I would like you to review this by Friday.",
+          "I am liking you to review this by Friday.",
+          "You will review this by Friday."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Would like + object + to + V' = đề nghị lịch sự với rõ ai làm gì. Câu A quá thẳng, câu D mang tính ra lệnh."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "We ___ ___ propose an alternative architecture that reduces deployment complexity by 50%.",
+        "options": [
+          "would / like to",
+          "are / liking to",
+          "want / to",
+          "would / like"
+        ],
+        "correctAnswer": 0,
+        "explanation": "'Would like to + V'. Câu D thiếu 'to' trước V (propose)."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Câu nào tự nhiên trong context Slack INTERNAL với teammate thân?",
+        "options": [
+          "I would like to ship this today — anyone free to review?",
+          "I want to ship this today — anyone free to review?",
+          "I would like that someone reviews this today.",
+          "I'm wanting to ship this today."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Internal Slack với teammate thân — 'I want' OK và tự nhiên. 'I would like' đúng nhưng hơi formal trong context casual."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Mở đầu email cho client. Câu nào natural nhất?",
+        "options": [
+          "I want to follow up on our last call.",
+          "I'd like to follow up on our last call.",
+          "I am wanting to follow up.",
+          "I will like to follow up."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'I'd like to follow up' = formula chuẩn mở email professional. Câu D sai (không có 'will like to'). 'Want' OK nhưng yếu hơn."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "We'd ___ your engineering team ___ validate the staging credentials before tomorrow's cutover.",
+        "options": [
+          "like / to",
+          "want / to",
+          "like / /",
+          "liking / to"
+        ],
+        "correctAnswer": 0,
+        "explanation": "'Would like + object + to + V' = 'would like your team to validate'. Phải có 'to' trước V."
+      },
+      {
+        "id": "r7",
+        "type": "multiple-choice",
+        "question": "Câu nào SAI khi gửi cho client cấp cao?",
+        "options": [
+          "I'd like to understand your priorities for Q4.",
+          "We'd like to propose a phased rollout.",
+          "I want some clarifications.",
+          "We would like to schedule a 30-minute alignment call."
+        ],
+        "correctAnswer": 2,
+        "explanation": "'I want some clarifications' quá thẳng cho client cấp cao. Dùng 'I'd like a few clarifications' lịch sự hơn."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 câu mở email cho client follow up về 1 topic từ meeting trước (dùng 'I'd like to...').",
+        "sampleAnswer": "I'd like to follow up on the multi-region deployment trade-offs we discussed in last Wednesday's architecture review, as your team mentioned wanting to revisit the cost projection before we finalize the rollout plan.",
+        "evaluationCriteria": [
+          "Dùng 'I'd like to + V' đúng — không 'I want' (quá thẳng cho client)",
+          "Có context rõ ràng (topic gì, meeting nào)",
+          "Tone professional, mở email tự nhiên"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 câu đề nghị client làm 1 việc cụ thể trước deadline (dùng 'We'd like you to + V').",
+        "sampleAnswer": "We'd like your security team to confirm the production API keys are ready by EOD Thursday so we can proceed with the planned Friday cutover without any blockers.",
+        "evaluationCriteria": [
+          "Dùng cấu trúc 'We'd like + object + to + V' đúng",
+          "Có deadline cụ thể (không 'soon' chung chung)",
+          "Có nêu lý do/impact để client hiểu tại sao cần làm"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 1 câu đề xuất solution mới trong proposal (dùng 'We'd like to propose...' và kết hợp 1 reason).",
+        "sampleAnswer": "Based on the performance data from the past two sprints, we'd like to propose moving the search index to a dedicated Elasticsearch cluster, which should reduce p95 query latency from 800ms to under 200ms based on our load test results.",
+        "evaluationCriteria": [
+          "Dùng 'We'd like to propose + V' đúng",
+          "Có data / lý do justify proposal (không chỉ đề xuất chay)",
+          "Có expected outcome cụ thể (định lượng nếu có thể)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w13-d05",
+    "week": 13,
+    "day": 5,
+    "order": 65,
+    "title": "Tổng hợp 'Would' — escalation, asking for help, từ chối lịch sự",
+    "technicalName": "Diplomatic Communication with Would",
+    "estimatedMinutes": 30,
+    "conceptMd": "Tuần này bạn đã học 4 ứng dụng của **'would'** trong business. Đây là tổng kết để xử lý 3 tình huống khó nhất với client.\n\n**1. Escalation lịch sự (đẩy vấn đề lên cấp cao):**\n- Mở: *I'd like to flag a concern about the timeline...*\n- Đề nghị: *Would it be possible to schedule a 30-minute call this week to align?*\n- Đề xuất: *We'd rather extend the timeline by 1 week than ship with known regressions.*\n\n**2. Asking for help mà không gây cảm giác làm phiền:**\n- Soft ask: *Would you mind sharing the latest API documentation?*\n- With context: *We'd really appreciate it if your team could prioritize the staging credentials.*\n- Conditional: *If you'd be willing to join a 15-minute sync, that would help us unblock the design.*\n\n**3. Từ chối lịch sự (decline) mà giữ relationship tốt:**\n- *I'd love to help, but our team is fully committed to the Q4 release this sprint.*\n- *We would rather not commit to that scope without further discussion.*\n- *Unfortunately, that wouldn't be feasible within the current timeline — would another date work for you?*\n\n**Common phrases với 'would' trong diplomatic communication:**\n\n- *That would work for us.* (đồng ý mềm)\n- *That would be challenging.* (chưa từ chối hẳn, signal khó)\n- *It would help if...* (đề nghị nhẹ)\n- *We would appreciate...* (xin lịch sự)\n- *That wouldn't be ideal.* (không thích nhưng không từ chối thẳng)\n\n**⚠️ Common mistakes:**\n- ❌ *I would like that you review this.* → ✅ *I would like you to review this.*\n- ❌ *Would you to send the file?* → ✅ *Would you send the file?*\n- ❌ *I would rather to defer.* → ✅ *I would rather defer.*\n\n(tên kỹ thuật: Diplomatic Communication with Would — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "Email escalation gửi VP của client. Câu mở nào diplomatic nhất?",
+        "options": [
+          "We have a problem with the timeline.",
+          "I'd like to flag a concern about the current timeline.",
+          "The timeline is bad.",
+          "I want to talk about the timeline."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'I'd like to flag a concern' = formula diplomatic chuẩn cho escalation. Lịch sự nhưng vẫn rõ ràng rằng có vấn đề."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Từ chối scope mới của client mà giữ relationship — câu nào tốt nhất?",
+        "options": [
+          "No, we can't do that.",
+          "We refuse to add this scope.",
+          "I'd love to help, but our team is fully committed to the Q4 release this sprint — could we revisit this in the next sprint planning?",
+          "That's impossible."
+        ],
+        "correctAnswer": 2,
+        "explanation": "Pattern diplomatic decline: acknowledge willingness ('I'd love to') + reason + alternative. Giữ door mở cho future."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "If you ___ ___ willing to join a 15-minute sync today, that ___ help us unblock the design review.",
+        "options": [
+          "would / be / would",
+          "will / be / would",
+          "would / / will",
+          "are / / would"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Conditional polite request: 'If you would be willing to + V, that would help...'. Cả 2 vế dùng 'would'."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Câu nào SAI ngữ pháp?",
+        "options": [
+          "I would like you to review this draft.",
+          "I would like that you review this draft.",
+          "I'd appreciate it if you could review this draft.",
+          "Would you mind reviewing this draft?"
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Would like + that + S + V' sai trong English. Phải dùng 'would like + object + to + V': 'I would like you to review'."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Client đề xuất deadline rất căng. Câu nào signal 'khó nhưng chưa từ chối hẳn'?",
+        "options": [
+          "That's impossible.",
+          "We can't do it.",
+          "That would be challenging given our current sprint commitments — would there be flexibility on the scope or the date?",
+          "No."
+        ],
+        "correctAnswer": 2,
+        "explanation": "'That would be challenging' = soft signal khó, mở door negotiate. Câu A,B,D đóng door luôn."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "Diplomatic email opening: 'I'd ___ ___ ___ if you could prioritize the production API key request this week.'",
+        "options": [
+          "really appreciate / it /",
+          "appreciate / / it",
+          "like / appreciate / it",
+          "really / appreciating / it"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Cấu trúc: 'I'd (really) appreciate it if you could + V'. Form lịch sự nhất cho xin favor."
+      },
+      {
+        "id": "r7",
+        "type": "multiple-choice",
+        "question": "Đoạn nào tổng hợp tốt nhất cho escalation email gửi client?",
+        "options": [
+          "We need more time. You need to extend the deadline. Send confirmation.",
+          "I'd like to flag a timeline risk: with the new accessibility audit added last week, we would rather extend the release by one week than ship with known regressions. Would it be possible to discuss this in a 30-minute call tomorrow?",
+          "The deadline is bad. I want to push it. Call me.",
+          "We won't make the deadline. Push it back."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Câu B: dùng 'I'd like to flag' (escalation), 'would rather X than Y' (preference), 'Would it be possible to' (polite ask) — đầy đủ pattern Week 13."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 email escalation 2 câu gửi VP của client về timeline risk (dùng 'I'd like to flag' + 'Would it be possible to').",
+        "sampleAnswer": "I'd like to flag a timeline concern: the additional accessibility audit your team requested last Friday adds approximately 3 days of QA effort that we hadn't planned for. Would it be possible to schedule a brief call this week to align on either descoping a feature or shifting the release date by one week?",
+        "evaluationCriteria": [
+          "Dùng 'I'd like to flag...' để mở escalation diplomatic",
+          "Có 'Would it be possible to...' đề nghị next step",
+          "Có nêu impact cụ thể + đề xuất 2 option (descope / shift date), không chỉ phàn nàn"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 đoạn từ chối scope mới của client mà giữ relationship (kết hợp 'I'd love to' + lý do + alternative).",
+        "sampleAnswer": "I'd love to add the real-time notifications feature to this sprint, but our team is fully committed to closing out the payment migration before the Friday cutover, and adding scope now would put both deliverables at risk. Could we tentatively scope it for the next sprint starting on the 18th and confirm during planning on Monday?",
+        "evaluationCriteria": [
+          "Mở bằng 'I'd love to + V' để soften từ chối",
+          "Có lý do cụ thể tại sao không thể (không vague)",
+          "Có alternative đề xuất rõ ràng — giữ door mở cho tương lai"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 1 email 3 câu xin help từ team của client trong 1 việc gấp (kết hợp 'Would you mind' + 'We'd really appreciate it if' + signal khẩn).",
+        "sampleAnswer": "Would you mind asking your security team to expedite the production API key approval today rather than waiting for the standard 3-day review? We'd really appreciate it if they could turn this around by EOD Thursday, since it's currently the only blocker for our Friday morning cutover. If a quick 10-minute call would help unblock anything on their side, we're available any time today.",
+        "evaluationCriteria": [
+          "Dùng cả 'Would you mind + V-ing' và 'We'd appreciate it if + S + could + V'",
+          "Có context rõ ràng tại sao gấp (deadline, blocker)",
+          "Có offer help từ phía mình (call, sync) để giảm cảm giác 'làm phiền'"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w14-d01",
+    "week": 14,
+    "day": 1,
+    "order": 66,
+    "title": "Tự phản tỉnh nhẹ nhàng về quá khứ (should have done — lẽ ra nên)",
+    "technicalName": "Should Have + V3 (Past Regret)",
+    "estimatedMinutes": 25,
+    "conceptMd": "Khi viết postmortem hoặc retrospective, bạn cần nói **'lẽ ra team nên làm X nhưng đã không làm'** — `should have + V3` là cấu trúc chuẩn cho **regret / hindsight** mà không gay gắt.\n\n**Cấu trúc:**\n- Khẳng định: *We **should have caught** this in code review.* (lẽ ra nên catch, đã không)\n- Phủ định: *We **shouldn't have skipped** the load test before launch.* (lẽ ra không nên skip, đã skip)\n- Câu hỏi (ít dùng): *Should we have escalated earlier?*\n\n**3 sub-pattern trong postmortem:**\n\n1. **Self-reflection (team-level, no blame):**\n   - *We **should have validated** the cache TTL config before deploying to production.*\n   - *Looking back, we **should have communicated** the deployment window more clearly.*\n\n2. **Process gap (suggest improvement):**\n   - *Our pre-deploy checklist **should have included** a production smoke test.*\n   - *The alert threshold **should have been set** lower (300ms instead of 500ms).*\n\n3. **Acknowledging trade-off:**\n   - *We chose speed over safety on this release, and in hindsight we **should have invested** more in QA automation.*\n\n**Tone signals:**\n- *In hindsight,...* = nhìn lại\n- *Looking back,...* = nhìn lại\n- *Ideally, we **should have**...* = lý tưởng nhất là\n- *With the benefit of hindsight,...* = formal\n\n**⚠️ Khác biệt:**\n- *We **should** validate this.* (Present — đề xuất bây giờ)\n- *We **should have validated** this.* (Past — lẽ ra nên, đã không, regret)\n\n**Engineering culture note:** trong postmortem tốt, dùng 'we' (team-level), không 'you' (đổ lỗi cá nhân).\n\n(tên kỹ thuật: Should Have + V3 — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "Postmortem: 'Team đã skip load test trước launch — bây giờ thấy là sai lầm.' Câu nào diễn đạt tốt nhất?",
+        "options": [
+          "We didn't run the load test.",
+          "We shouldn't have skipped the load test before launch.",
+          "We shouldn't skip the load test.",
+          "We should not skipped the load test."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Shouldn't have + V3' = lẽ ra không nên (regret về past). Câu A chỉ kể fact, câu C nói về hiện tại, câu D sai cấu trúc."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Câu nào diễn đạt regret hindsight mà không gay gắt?",
+        "options": [
+          "You should have caught this bug.",
+          "In hindsight, we should have caught this in code review.",
+          "It's your fault for missing this bug.",
+          "Why didn't you catch this?"
+        ],
+        "correctAnswer": 1,
+        "explanation": "'In hindsight + we + should have' = team-level reflection, no blame. Câu A,C,D đều mang tính đổ lỗi cá nhân."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "Looking back, our pre-deploy checklist ___ ___ ___ a production smoke test.",
+        "options": [
+          "should / have / included",
+          "should / has / included",
+          "should / / include",
+          "should / having / included"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Cấu trúc: 'should + have + V3'. Bất biến với chủ ngữ (không 'has')."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "So sánh: 'We should validate this' vs 'We should have validated this' — sự khác biệt?",
+        "options": [
+          "Nghĩa giống hệt nhau.",
+          "Câu 1 = đề xuất bây giờ; Câu 2 = lẽ ra nên làm trong quá khứ, đã không.",
+          "Câu 1 = quá khứ; Câu 2 = hiện tại.",
+          "Cả 2 đều sai."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Should + V' = đề xuất hiện tại/tương lai. 'Should have + V3' = regret về quá khứ (đã không làm)."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Postmortem section 'What went wrong' — câu nào tone tốt nhất?",
+        "options": [
+          "Engineering didn't communicate the deployment window.",
+          "We should have communicated the deployment window more clearly to the on-call team.",
+          "The on-call team should have known about the deployment.",
+          "Communication was bad."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'We should have + V3' = team-level acknowledgement không đổ lỗi. Câu C đổ ngược về on-call, câu A,D thiếu reflection."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "The alert threshold ___ ___ ___ ___ lower — at 300ms instead of 500ms — so we'd catch latency spikes earlier.",
+        "options": [
+          "should / have / been / set",
+          "should / be / setted /",
+          "should / had / been / set",
+          "should / have / set /"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Passive past regret: 'should + have + been + V3'. 'The alert threshold should have been set'."
+      },
+      {
+        "id": "r7",
+        "type": "multiple-choice",
+        "question": "Câu nào SAI trong postmortem document?",
+        "options": [
+          "We should have invested more in QA automation last quarter.",
+          "In hindsight, we should have caught the regression earlier.",
+          "We should have to escalate this to leadership sooner.",
+          "Ideally, we should have included a rollback plan in the runbook."
+        ],
+        "correctAnswer": 2,
+        "explanation": "'Should have' KHÔNG đi với 'to' + V. Đúng: 'We should have escalated this to leadership sooner' (V3, không to + V)."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 câu postmortem self-reflection (dùng 'We should have + V3' — team-level, no blame).",
+        "sampleAnswer": "We should have validated the cache invalidation logic in a staging environment with production-like traffic before rolling out the feature flag to all tenants.",
+        "evaluationCriteria": [
+          "Dùng 'We should have + V3' đúng cấu trúc",
+          "Team-level (we), không 'you' / cá nhân hóa lỗi",
+          "Có thông tin cụ thể về việc lẽ ra nên làm (không chung chung)"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 câu nhận diện process gap (dùng 'Our [process] should have included / been + V3').",
+        "sampleAnswer": "Our pre-deploy checklist should have included a mandatory production smoke test for any change touching the authentication service, and we are adding that step starting this sprint.",
+        "evaluationCriteria": [
+          "Dùng 'should have + V3' hoặc 'should have been + V3' (passive) đúng",
+          "Nhận diện 1 process gap cụ thể",
+          "Có action item kèm theo (next step để fix gap)"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 2 câu liên tiếp: câu 1 acknowledge trade-off cũ (should have + V3 phủ định), câu 2 propose action mới (should + V).",
+        "sampleAnswer": "We shouldn't have prioritized launch speed over QA coverage in the last release, since the resulting hotfix cycle cost us more engineering time than a proper test pass would have. Going forward, we should require at least one full regression sweep before any P0-customer-facing deploy.",
+        "evaluationCriteria": [
+          "Câu 1: 'shouldn't have + V3' acknowledge trade-off quá khứ",
+          "Câu 2: 'should + V' đề xuất hành động tương lai (không 'should have')",
+          "2 câu có sự liên kết logic — học từ past, cải thiện future"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w14-d02",
+    "week": 14,
+    "day": 2,
+    "order": 67,
+    "title": "Suy luận về quá khứ với bằng chứng (must have done — chắc chắn đã)",
+    "technicalName": "Must Have + V3 (Past Deduction)",
+    "estimatedMinutes": 25,
+    "conceptMd": "Khi bạn **suy luận về quá khứ dựa trên bằng chứng** và **rất chắc chắn** — dùng `must have + V3`. Form này diễn đạt **deduction (kết luận logic)**, không phải obligation (must = phải).\n\n**Cấu trúc:**\n- Khẳng định: *The cache **must have expired** before the request came in.* (chắc chắn vậy, dựa trên log)\n- Phủ định (dùng 'can't have' thay vì 'mustn't have'): *The migration **can't have completed** — the new tables aren't there yet.*\n\n**3 use case PM:**\n\n1. **Root cause hypothesis (incident analysis):**\n   - *Based on the timing, the deploy **must have triggered** the connection pool overflow.*\n   - *The 500 spike happened at 14:03 — the cron job **must have caused** it.*\n\n2. **Reconstructing what happened:**\n   - *The client **must have approved** the spec on Friday — engineering already started implementation.*\n   - *Mai **must have missed** the message in her timezone — let me re-ping.*\n\n3. **Acknowledging effort/result:**\n   - *That refactor took 3 weeks — Linh **must have put** in a lot of late nights.*\n\n**Khác biệt tone:**\n- *The cache expired.* (fact — biết chắc)\n- *The cache **must have expired**.* (deduction — chưa thấy log nhưng suy ra rất chắc)\n- *The cache **may/might have expired**.* (possibility — có khả năng, sẽ học Day 3)\n\n**Negative form — chú ý:**\n- ❌ *The migration mustn't have completed.* (sai trong English chuẩn)\n- ✅ *The migration **can't have completed**.* (đúng — diễn đạt deduction phủ định)\n- ✅ *The migration **couldn't have completed**.* (cũng đúng)\n\n**Phân biệt với 'must + V' (present):**\n- *We **must escalate** this.* (Present obligation — phải làm bây giờ)\n- *Someone **must have escalated** this.* (Past deduction — chắc đã có người escalate)\n\n(tên kỹ thuật: Must Have + V3 — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "Incident review: '500 spike xảy ra đúng lúc cron chạy — chắc chắn là do cron.' Câu nào tự nhiên nhất?",
+        "options": [
+          "The cron caused it.",
+          "The cron must have caused the 500 spike.",
+          "The cron must cause the 500 spike.",
+          "The cron should have caused it."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Must have + V3' = deduction về quá khứ với bằng chứng (timing match). Câu C dùng present, câu D nghĩa khác (regret)."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Phân biệt: 'The cache expired' vs 'The cache must have expired.'",
+        "options": [
+          "Nghĩa giống hệt nhau.",
+          "Câu 1 = fact đã biết chắc; Câu 2 = suy luận chưa thấy bằng chứng trực tiếp nhưng rất chắc.",
+          "Câu 1 = hiện tại; Câu 2 = quá khứ.",
+          "Câu 2 sai grammar."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Câu 1: đã có evidence (log) confirm. Câu 2: chưa thấy log nhưng suy ra rất chắc dựa trên behavior."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "The client ___ ___ ___ the spec on Friday — engineering already started implementation Monday morning.",
+        "options": [
+          "must / have / approved",
+          "must / has / approved",
+          "should / have / approved",
+          "must / / approve"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Cấu trúc bất biến: 'must have + V3' (approved). Câu B sai (must have, không must has)."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Câu nào dùng để suy luận PHỦ ĐỊNH về quá khứ?",
+        "options": [
+          "The migration mustn't have completed.",
+          "The migration can't have completed — the new tables aren't there yet.",
+          "The migration must not completed.",
+          "The migration shouldn't have completed."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Negative deduction về past dùng 'can't have + V3' hoặc 'couldn't have + V3'. 'Mustn't have' SAI trong English chuẩn."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Slack message acknowledge effort của teammate. Câu nào tự nhiên nhất?",
+        "options": [
+          "That refactor took 3 weeks — Linh must put in lot of late nights.",
+          "That refactor took 3 weeks — Linh must have put in a lot of late nights.",
+          "That refactor took 3 weeks — Linh should have put in late nights.",
+          "That refactor took 3 weeks — Linh must to put in late nights."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Must have + V3' = deduction về effort đã bỏ ra. Câu C (should have) nghĩa khác = regret/lẽ ra nên."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "Mai didn't reply yet — she ___ ___ ___ the message in her late evening timezone.",
+        "options": [
+          "must / have / missed",
+          "should / have / missed",
+          "must / has / miss",
+          "could / have / miss"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Suy luận về past với bằng chứng (timezone + chưa reply) → 'must have missed'. Câu B sai nghĩa, C,D sai grammar."
+      },
+      {
+        "id": "r7",
+        "type": "multiple-choice",
+        "question": "Phân biệt 'must' và 'must have' trong incident report:",
+        "options": [
+          "Nghĩa giống hệt nhau.",
+          "'We must escalate' = phải làm bây giờ; 'Someone must have escalated' = chắc đã có người làm.",
+          "'We must escalate' = quá khứ; 'must have escalate' = hiện tại.",
+          "Cả 2 đều sai."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Must + V' = present obligation. 'Must have + V3' = past deduction. 2 nghĩa hoàn toàn khác nhau."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 câu suy luận root cause trong incident review (dùng 'X must have + V3' dựa trên evidence cụ thể).",
+        "sampleAnswer": "Based on the 14:03 timestamp on the error spike and the deploy log entry at 14:02, the v2.7.1 release must have triggered the connection pool exhaustion on the payment service.",
+        "evaluationCriteria": [
+          "Dùng 'must have + V3' đúng cấu trúc",
+          "Có evidence cụ thể (timestamp, log, observation) làm cơ sở suy luận",
+          "Suy luận hợp lý dựa trên bằng chứng (không guess chay)"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 câu suy luận PHỦ ĐỊNH về quá khứ (dùng 'can't have + V3' hoặc 'couldn't have + V3').",
+        "sampleAnswer": "The migration script can't have run to completion — the new audit_log table still doesn't exist in the production schema, even though the deploy logs show 'success'.",
+        "evaluationCriteria": [
+          "Dùng 'can't have + V3' (hoặc 'couldn't have + V3'), KHÔNG 'mustn't have'",
+          "Có bằng chứng cụ thể support suy luận phủ định",
+          "Câu reads logical (không mâu thuẫn với bằng chứng nêu ra)"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 1 đoạn 2 câu trong Slack: câu 1 acknowledge effort của teammate (must have + V3 positive), câu 2 đề xuất follow-up (we should + V).",
+        "sampleAnswer": "Sarah, that auth refactor PR is incredibly thorough — you must have spent the entire weekend on the test coverage alone. We should make sure the team learns from your approach in next Monday's tech sync so others can adopt the same patterns.",
+        "evaluationCriteria": [
+          "Câu 1: 'must have + V3' acknowledge effort/result quá khứ",
+          "Câu 2: 'should + V' (present, không must have) cho action mới",
+          "Tone genuine + có concrete follow-up (không chỉ khen chay)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w14-d03",
+    "week": 14,
+    "day": 3,
+    "order": 68,
+    "title": "Cơ hội đã bỏ lỡ trong quá khứ (could have done — đã có thể nhưng không)",
+    "technicalName": "Could Have + V3 (Missed Possibility)",
+    "estimatedMinutes": 25,
+    "conceptMd": "Khi nói về **việc có thể xảy ra/lẽ ra có thể làm trong quá khứ nhưng đã không** — `could have + V3` diễn đạt **possibility hoặc missed opportunity** mà KHÔNG gay gắt như 'should have'.\n\n**Cấu trúc:**\n- Khẳng định: *We **could have used** feature flags to roll out incrementally.* (đã có thể, không làm)\n- Phủ định: *We **couldn't have predicted** the spike in traffic.* (không thể đoán được — defending decision)\n- Câu hỏi: *Could we have prevented this incident with better monitoring?*\n\n**3 use case PM:**\n\n1. **Observing missed opportunity (no blame):**\n   - *We **could have caught** this earlier if we'd added monitoring on the queue depth.*\n   - *The team **could have spent** less time debugging if we'd had better logs.*\n\n2. **Defending a past decision:**\n   - *We **couldn't have known** the third-party API would change without notice.*\n   - *Nobody **could have predicted** the holiday traffic would 4x last year's peak.*\n\n3. **Hypothetical alternative (in postmortem):**\n   - *We **could have rolled back** within 5 minutes if the runbook had been clearer.*\n\n**Khác biệt tone — should have vs could have:**\n\n- *We **should have caught** this.* = lẽ ra phải catch — có regret, có chút self-criticism\n- *We **could have caught** this.* = đã có thể catch — chỉ observation, không blame\n\n→ 'Could have' nhẹ hơn 'should have' — phù hợp khi muốn nói về missed opportunity mà không đổ lỗi cho ai.\n\n**Pattern với 'if + had + V3' (Past Conditional — học Day 4):**\n- *We **could have prevented** the outage **if** we **had monitored** the queue depth.*\n\n**Lưu ý:** 'Could have' KHÔNG có nghĩa kỹ năng quá khứ (đó là 'was able to'):\n- ❌ *I could have run a marathon at 25.* (mơ hồ — nghĩa khả năng hay đã làm?)\n- ✅ *I was able to run a marathon at 25.* (rõ — có khả năng)\n\n(tên kỹ thuật: Could Have + V3 — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "Postmortem observation: 'Nếu có monitoring trên queue depth, team đã có thể catch sớm hơn.' Câu nào tone tốt nhất?",
+        "options": [
+          "We should have caught this earlier.",
+          "We could have caught this earlier if we'd added monitoring on the queue depth.",
+          "We caught this earlier.",
+          "We must have caught this earlier."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Could have caught' = đã có thể, không blame. 'Should have caught' nghe self-critical hơn. 'Must have' = nghĩa khác (chắc đã)."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Defending decision trong sprint retro: 'Không ai dự đoán được traffic 4x.' Câu nào tự nhiên nhất?",
+        "options": [
+          "Nobody should have predicted the holiday traffic would 4x.",
+          "Nobody could have predicted the holiday traffic would 4x last year's peak.",
+          "Nobody must have predicted the traffic.",
+          "Nobody can predict the traffic."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Couldn't have + V3' = không thể đoán được — defending decision. 'Should have' sai vì hàm ý lẽ ra phải đoán được."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "We ___ ___ ___ feature flags to roll out incrementally instead of all-at-once.",
+        "options": [
+          "could / have / used",
+          "should / have / use",
+          "must / have / used",
+          "could / having / used"
+        ],
+        "correctAnswer": 0,
+        "explanation": "'Could have + V3' = đã có thể (observation, không blame). Câu B sai cấu trúc (use thay vì used)."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "So sánh tone: 'We should have caught this' vs 'We could have caught this.'",
+        "options": [
+          "Nghĩa giống hệt nhau.",
+          "Should have = nhẹ hơn, không blame. Could have = self-criticism mạnh.",
+          "Should have = self-criticism / regret nhẹ. Could have = observation, không blame.",
+          "Cả 2 đều mang nghĩa fact."
+        ],
+        "correctAnswer": 2,
+        "explanation": "'Could have' nhẹ hơn 'should have'. Postmortem tốt thường dùng 'could have' để observe missed opportunity mà không đổ lỗi."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Câu nào tự nhiên trong post-incident review?",
+        "options": [
+          "We could have rolled back within 5 minutes if the runbook had been clearer.",
+          "We could rolled back within 5 minutes if the runbook had been clearer.",
+          "We could have to roll back within 5 minutes.",
+          "We can have rolled back within 5 minutes."
+        ],
+        "correctAnswer": 0,
+        "explanation": "Cấu trúc đúng: 'could have + V3' + 'if + had + V3'. Câu B,C,D sai grammar."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "We ___ ___ ___ the API breaking change — the vendor didn't publish a deprecation notice until the day after the rollout.",
+        "options": [
+          "couldn't / have / anticipated",
+          "shouldn't / have / anticipated",
+          "couldn't / have / anticipating",
+          "shouldn't / has / anticipated"
+        ],
+        "correctAnswer": 0,
+        "explanation": "'Couldn't have + V3' = defending decision (không thể đoán được). 'Shouldn't have' sai nghĩa (lẽ ra không nên anticipate?)."
+      },
+      {
+        "id": "r7",
+        "type": "multiple-choice",
+        "question": "Câu nào SAI trong context postmortem?",
+        "options": [
+          "We could have prevented the outage with better monitoring.",
+          "We could have prevent the outage with better monitoring.",
+          "We couldn't have prevented this without earlier escalation.",
+          "Could we have caught this in code review?"
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Could have + V3 (prevented)'. Câu B sai vì dùng V nguyên mẫu (prevent) sau 'have'."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 câu observation về missed opportunity trong postmortem (dùng 'could have + V3', no blame).",
+        "sampleAnswer": "We could have detected the memory leak earlier in staging if we had set up sustained load testing as part of our pre-deploy checks instead of relying only on smoke tests.",
+        "evaluationCriteria": [
+          "Dùng 'could have + V3' đúng cấu trúc",
+          "Tone observation — KHÔNG đổ lỗi cá nhân (we, not you)",
+          "Có suggested alternative cụ thể (nếu có thì sẽ thế nào)"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 câu defend decision cũ trong retro (dùng 'couldn't have + V3' để giải thích tại sao không thể biết trước).",
+        "sampleAnswer": "We couldn't have anticipated that the vendor would deprecate the v1 API mid-quarter without prior notice, so the migration was triggered reactively rather than scheduled into the original roadmap.",
+        "evaluationCriteria": [
+          "Dùng 'couldn't have + V3' đúng cấu trúc",
+          "Defend decision với lý do legitimate (không phải excuse)",
+          "Có thông tin context giải thích tại sao không lường trước được"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 2 câu liên tiếp trong sprint retro: câu 1 dùng 'could have + V3' (missed opportunity), câu 2 dùng 'should + V' (action mới sắp tới).",
+        "sampleAnswer": "Looking back, we could have saved at least 3 days of debugging this sprint if our service logs had captured the request payloads end-to-end. Going forward, we should add structured request logging to all customer-facing endpoints as part of the next sprint's tech-debt allocation.",
+        "evaluationCriteria": [
+          "Câu 1: 'could have + V3' observation past, không blame",
+          "Câu 2: 'should + V' (present, không 'should have') propose action",
+          "2 câu liên kết: lesson from past → action for future"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w14-d04",
+    "week": 14,
+    "day": 4,
+    "order": 69,
+    "title": "Tình huống giả định trong quá khứ (If we had known, we would have...)",
+    "technicalName": "Third Conditional (Past Hypothetical)",
+    "estimatedMinutes": 30,
+    "conceptMd": "Khi muốn nói **'NẾU ngày xưa X đã xảy ra, thì Y đã xảy ra'** — diễn tả 1 quá khứ KHÔNG xảy ra (hypothetical) — dùng **Third Conditional**.\n\n**Cấu trúc cốt lõi:**\n\n> **If + had + V3, ... would have + V3.**\n\n- *If we **had known** about the API change, we **would have postponed** the launch.* (thực tế: không biết → vẫn launch)\n- *If the runbook **had included** rollback steps, we **would have recovered** within 5 minutes.* (thực tế: runbook thiếu → mất 30 phút)\n\n**Có thể đảo vế:**\n- *We **would have caught** this in code review if Mai **had been** available.*\n\n**Variations với modal khác:**\n- *If we had escalated earlier, the client **might have agreed** to extend the deadline.* (might have = có thể đã)\n- *If we had load-tested properly, we **could have avoided** the outage.* (could have = có thể đã)\n\n**3 use case PM:**\n\n1. **Postmortem hypothetical:**\n   - *If we **had monitored** the cache hit rate, we **would have noticed** the regression a day earlier.*\n\n2. **Counterfactual về client decision:**\n   - *If the client **had shared** the volume estimates upfront, we **would have provisioned** more capacity.*\n\n3. **Trade-off reflection:**\n   - *If we **had invested** 1 more sprint in test automation, we **wouldn't have spent** 3 weeks firefighting later.*\n\n**⚠️ Common mistakes:**\n- ❌ *If we **would have known**, we would have postponed.* (sai — vế 'if' KHÔNG dùng 'would')\n- ✅ *If we **had known**, we would have postponed.*\n- ❌ *If we knew, we would have postponed.* (sai mix tense — past hypothetical phải 'had known')\n\n**Tone signals trong postmortem:**\n- *In hindsight, if we had... we would have...*\n- *Had we known... we could have...* (formal inversion — bỏ 'if')\n\n(tên kỹ thuật: Third Conditional — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "Postmortem: 'Nếu team biết về API change, đã postpone launch.' Câu nào đúng?",
+        "options": [
+          "If we knew about the API change, we would postpone the launch.",
+          "If we had known about the API change, we would have postponed the launch.",
+          "If we would have known about the API change, we would have postponed the launch.",
+          "If we know about the API change, we would have postponed the launch."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Third Conditional: 'If + had + V3, would have + V3'. Câu C SAI — KHÔNG dùng 'would' trong vế 'if'."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Lỗi phổ biến nào cần SỬA?",
+        "options": [
+          "If the runbook had included rollback steps, we would have recovered in 5 minutes.",
+          "If the runbook would have included rollback steps, we would have recovered in 5 minutes.",
+          "Had the runbook included rollback steps, we would have recovered in 5 minutes.",
+          "If we had had a better runbook, recovery would have been faster."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Vế 'if' của Third Conditional KHÔNG dùng 'would'. Phải 'If + had + V3'. Lỗi rất phổ biến với người học."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "If the client ___ ___ the volume estimates upfront, we ___ ___ ___ more capacity.",
+        "options": [
+          "had / shared / would / have / provisioned",
+          "would / share / would / have / provisioned",
+          "had / shared / would / / provision",
+          "shared / / would / have / provisioned"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Third Conditional cả 2 vế: 'If + had + V3, would have + V3'. Vế if KHÔNG dùng 'would'."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Trade-off reflection trong retro. Câu nào tự nhiên nhất?",
+        "options": [
+          "If we invest 1 more sprint in test automation, we wouldn't spend 3 weeks firefighting.",
+          "If we had invested 1 more sprint in test automation, we wouldn't have spent 3 weeks firefighting later.",
+          "If we would have invested 1 more sprint, we wouldn't have spent 3 weeks.",
+          "If we invested 1 more sprint, we wouldn't spend 3 weeks."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Past hypothetical về cả 2 vế (đã không invest, đã spend 3 tuần) → Third Conditional chuẩn."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Câu nào dùng 'might have' đúng trong context postmortem?",
+        "options": [
+          "If we had escalated earlier, the client might have agreed to extend the deadline.",
+          "If we escalated earlier, the client might agree.",
+          "If we had escalated, the client might agree.",
+          "If we would have escalated, the client might have agree."
+        ],
+        "correctAnswer": 0,
+        "explanation": "Third Conditional: 'If + had + V3, might have + V3'. Dùng 'might have' khi không chắc chắn 100% kết quả."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "Had we ___ the cache hit rate, we ___ ___ ___ the regression a day earlier.",
+        "options": [
+          "monitored / would / have / noticed",
+          "monitor / would / have / noticed",
+          "monitored / would / / notice",
+          "would have monitored / would / / notice"
+        ],
+        "correctAnswer": 0,
+        "explanation": "'Had + S + V3' = inversion thay cho 'If + S + had + V3' (formal). Vế chính giữ 'would have + V3'."
+      },
+      {
+        "id": "r7",
+        "type": "multiple-choice",
+        "question": "Câu nào SAI?",
+        "options": [
+          "If we had known earlier, we would have rolled back.",
+          "If we knew earlier, we would roll back.",
+          "If we had known earlier, we would roll back.",
+          "Had we known earlier, we would have rolled back."
+        ],
+        "correctAnswer": 2,
+        "explanation": "Câu C mix tense sai. Vế 'if' đã ở past hypothetical (had known) → vế chính phải 'would have rolled back' (cũng past). Câu B là Second Conditional (present hypothetical) — đúng grammar nhưng nghĩa khác."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 câu postmortem hypothetical về 1 incident (dùng 'If + had + V3, would have + V3').",
+        "sampleAnswer": "If we had set up alerting on database connection pool utilization, we would have caught the saturation 20 minutes before it cascaded into the customer-facing 500 errors.",
+        "evaluationCriteria": [
+          "Dùng Third Conditional đúng: 'If + had + V3, would have + V3'",
+          "Vế 'if' KHÔNG dùng 'would' (lỗi phổ biến)",
+          "Có scenario hợp lý — counterfactual về 1 incident thực tế trong context PM"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 câu trade-off reflection trong sprint retro (dùng Third Conditional với 'could have' hoặc 'might have' để soften).",
+        "sampleAnswer": "If we had allocated even one engineer to the API documentation refresh during the last sprint, the client integration team could have started two weeks earlier without needing those follow-up clarification calls.",
+        "evaluationCriteria": [
+          "Dùng Third Conditional với 'could have + V3' hoặc 'might have + V3'",
+          "Soften nhẹ hơn 'would have' — diễn đạt khả năng thay vì chắc chắn",
+          "Có trade-off thực tế từ context sprint/project"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 2 câu counterfactual gửi client trong post-incident review: câu 1 acknowledge client's part (If you had shared X), câu 2 acknowledge team's part (If we had done Y).",
+        "sampleAnswer": "If your team had shared the projected Black Friday traffic estimates during the October planning session, we would have provisioned an additional 40% capacity headroom across the order service. On our side, if we had load-tested at 5x baseline rather than the contractual 3x, we would have surfaced the connection pool ceiling well before the actual peak hit.",
+        "evaluationCriteria": [
+          "Cả 2 câu dùng Third Conditional đúng",
+          "Câu 1 acknowledge client's part (diplomatic, không đổ lỗi)",
+          "Câu 2 acknowledge team's part (self-reflection) — tone cân bằng, no-blame culture"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w14-d05",
+    "week": 14,
+    "day": 5,
+    "order": 70,
+    "title": "Viết postmortem — kết hợp tất cả modal + perfect",
+    "technicalName": "Modal Perfect Review (Postmortem Writing)",
+    "estimatedMinutes": 30,
+    "conceptMd": "Tuần này bạn đã học 4 dạng modal + perfect để nói về quá khứ. Tổng kết để viết 1 postmortem hoàn chỉnh.\n\n**4 dạng đã học — khi nào dùng:**\n\n| Cấu trúc | Nghĩa | Use case |\n|---|---|---|\n| **should have + V3** | Lẽ ra nên (regret) | Self-reflection, process gap |\n| **must have + V3** | Chắc chắn đã (deduction) | Root cause hypothesis |\n| **could have + V3** | Đã có thể (missed opp) | Observation, no blame |\n| **would have + V3** | Đã (hypothetical) | Third Conditional, counterfactual |\n\n**Postmortem template kết hợp tất cả:**\n\n> **What happened:** *At 14:03 yesterday, our payment service experienced a 5x spike in 500 errors. The deploy at 14:02 **must have triggered** the connection pool saturation.* (must have = deduction)\n>\n> **What went wrong:** *We **should have caught** this in load testing, but our test scenarios only covered baseline traffic. We **shouldn't have skipped** the production smoke test in the rush to ship before EOD.* (should have / shouldn't have = self-reflection)\n>\n> **What we missed:** *If we **had monitored** connection pool utilization, we **would have noticed** the saturation 15 minutes earlier. We **could have rolled back** in under 5 minutes if our runbook **had been** clearer.* (Third Conditional + could have)\n>\n> **Action items:**\n> - *Add connection pool alerts (we **should add** this by EOS).* (present 'should' for action)\n> - *Update runbook with explicit rollback commands.*\n\n**Tone signals across the document:**\n- *Looking back / In hindsight* — opens reflection\n- *We should have... / shouldn't have...* — process gap\n- *If we had... we would have...* — counterfactual\n- *Going forward / Next sprint* — pivot to action items (present tense)\n\n**⚠️ Engineering culture rule:**\n- Team-level ('we'), không cá nhân ('you')\n- Focus on **systems and processes**, không **people**\n- Mix self-reflection (should have) + observation (could have) + counterfactual (would have) — không chỉ 1 tone\n\n(tên kỹ thuật: Modal + Perfect Review — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "Phân biệt 4 modal+perfect: cái nào dùng cho 'kết luận chắc chắn về quá khứ dựa trên bằng chứng'?",
+        "options": [
+          "should have + V3",
+          "must have + V3",
+          "could have + V3",
+          "would have + V3"
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Must have + V3' = deduction (chắc chắn đã, dựa trên evidence). 'Should have' = regret, 'could have' = possibility, 'would have' = hypothetical."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Postmortem section 'What went wrong' — đoạn nào tone tốt nhất?",
+        "options": [
+          "You didn't run the load test. You should have caught this. You must do better.",
+          "We should have run the load test for production traffic patterns, and we shouldn't have skipped the smoke test before deploying.",
+          "Engineering must have screwed up. They could have prevented this.",
+          "The bug was bad. We could have prevent it."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Câu B: team-level 'we', dùng 'should have' + 'shouldn't have' cho self-reflection. Câu A đổ lỗi 'you', câu C blame, câu D sai grammar."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "If we ___ ___ alerting on queue depth, we ___ ___ ___ the bottleneck before it impacted customers.",
+        "options": [
+          "had / set up / would / have / caught",
+          "would / set up / would / have / caught",
+          "had / setting up / would / / catch",
+          "set / up / would / have / caught"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Third Conditional: 'If + had + V3 (had set up), would have + V3 (would have caught)'. Vế if không dùng 'would'."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Đoạn nào kết hợp 4 modal+perfect tự nhiên nhất?",
+        "options": [
+          "The cache must have expired right before the spike. We should have set a longer TTL. We could have caught this in staging. If we had monitored TTL hit rates, we would have noticed the regression earlier.",
+          "The cache should have expired. We must have set a longer TTL. We would have caught this in staging. If we monitored, we caught earlier.",
+          "The cache could have expired. We would have set TTL. We should have monitored.",
+          "Cache expire. Should set TTL. Could monitor."
+        ],
+        "correctAnswer": 0,
+        "explanation": "Câu A đúng cách dùng từng modal: must have (deduction) → should have (regret) → could have (observation) → if had/would have (counterfactual)."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Action items section trong postmortem — câu nào ĐÚNG TENSE?",
+        "options": [
+          "Going forward, we should have added connection pool alerts by EOS.",
+          "Going forward, we should add connection pool alerts by EOS.",
+          "Going forward, we must have add alerts.",
+          "Going forward, we could have added alerts."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Action items = future intention → 'should + V' (present), KHÔNG 'should have + V3' (past regret). 'Going forward' báo hiệu future."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "Looking back, the cron job ___ ___ ___ the spike at 14:03 — the timestamps align exactly with the deploy log entry.",
+        "options": [
+          "must / have / caused",
+          "should / have / caused",
+          "could / have / caused",
+          "would / have / caused"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Suy luận với bằng chứng cụ thể (timestamps align) → 'must have + V3' (deduction). Câu khác diễn đạt regret/possibility/hypothetical."
+      },
+      {
+        "id": "r7",
+        "type": "multiple-choice",
+        "question": "Câu nào tone TỆ NHẤT cho postmortem culture lành mạnh?",
+        "options": [
+          "We should have caught this in code review.",
+          "Linh should have caught this — it was in his PR.",
+          "We could have caught this with better tooling.",
+          "If we had paired on this PR, we would have caught it."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Câu B đổ lỗi cá nhân ('Linh should have... it was in his PR'). Postmortem tốt focus systems/process, không people. Các câu khác dùng 'we' (team-level)."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 đoạn 2 câu 'What happened + Root cause hypothesis' cho postmortem (kết hợp Past Simple cho event + 'must have + V3' cho deduction).",
+        "sampleAnswer": "At 14:03 yesterday, our payment service experienced a 5x spike in 500 errors that lasted approximately 12 minutes before we rolled back. Based on the timing and the deploy log entry at 14:02, the v2.7.1 release must have triggered connection pool saturation on the primary database replica.",
+        "evaluationCriteria": [
+          "Câu 1: Past Simple cho event (timestamp + happened)",
+          "Câu 2: 'must have + V3' cho root cause hypothesis dựa trên evidence",
+          "Có evidence cụ thể (timestamps, log entries) làm cơ sở suy luận"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 đoạn 2 câu 'What went wrong + What we could have done differently' (kết hợp 'should have + V3' và 'could have + V3').",
+        "sampleAnswer": "We should have included sustained load testing in our pre-deploy checklist instead of relying only on smoke tests, since our production traffic pattern differs significantly from the baseline scenarios. We could have caught the connection pool ceiling at least one sprint earlier if we had added p99 latency monitoring to the database health dashboard.",
+        "evaluationCriteria": [
+          "Câu 1: 'should have + V3' acknowledge process gap (team-level)",
+          "Câu 2: 'could have + V3' cho missed opportunity, no blame tone",
+          "KHÔNG dùng 'you' hoặc đổ lỗi cá nhân — chỉ 'we' / systems"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 1 đoạn 3 câu kết hợp CẢ 4 dạng modal+perfect (must have / should have / could have / Third Conditional với would have) trong context postmortem.",
+        "sampleAnswer": "The cache invalidation must have failed silently around 13:55 based on the missing entries in our Redis logs. We should have alerted on cache miss rate, and we could have prevented the cascade if we had circuit breakers in place between the API gateway and the upstream services. If our runbook had included explicit cache-flush commands, we would have recovered in under 5 minutes instead of the 22 minutes it actually took.",
+        "evaluationCriteria": [
+          "Có dùng cả 4 dạng: must have, should have, could have, và Third Conditional (if had + would have)",
+          "Tone postmortem tốt: team-level 'we', focus systems/process",
+          "Mỗi dạng dùng đúng nghĩa: must have (deduction) / should have (regret) / could have (missed opp) / would have (counterfactual)"
+        ]
+      }
+    ]
+  }
+]

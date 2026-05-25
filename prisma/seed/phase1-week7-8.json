@@ -1,0 +1,1334 @@
+[
+  {
+    "id": "w07-d01",
+    "week": 7,
+    "day": 1,
+    "order": 31,
+    "title": "Mô tả việc sẽ đang diễn ra tại một thời điểm tương lai (will be doing)",
+    "technicalName": "Future Continuous",
+    "estimatedMinutes": 25,
+    "conceptMd": "Khi muốn nói **tại một thời điểm trong tương lai, một hành động sẽ đang diễn ra** — dùng `will be + V-ing`.\n\n**3 use case business:**\n\n1. **Hành động đang diễn ra tại thời điểm tương lai cụ thể:**\n   - *At 10 AM tomorrow, our team **will be running** the load test against staging.*\n   - *Next Monday at 3 PM, I **will be presenting** the Q4 roadmap to the client.*\n\n2. **Hành động kéo dài trong một khoảng tương lai:**\n   - *Throughout next sprint, the backend team **will be migrating** the payment service.*\n\n3. **Polite request hoặc enquiry** (lịch sự hơn 'will you do'):\n   - *Will you **be joining** the demo on Friday?* (lịch sự, không áp lực)\n   - *Will Sarah **be reviewing** the PR today?* (hỏi nhẹ nhàng, không demanding)\n\n**Khác với 'will + V' đơn thuần:**\n\n- *I **will send** the report tomorrow.* (cam kết / quyết định)\n- *I **will be sending** the report all morning tomorrow.* (nhấn mạnh action đang diễn ra trong khoảng đó)\n\n**Tín hiệu nhận biết:**\n\n- 'at this time tomorrow / next week', 'throughout next sprint', 'during the demo' → Future Continuous\n- Hỏi lịch sự về kế hoạch ai đó → Will you be V-ing?\n\n(tên kỹ thuật: Future Continuous — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "At 9 AM tomorrow, our team ___ the sprint demo for the client.",
+        "options": ["will run", "will be running", "is running", "runs"],
+        "correctAnswer": 1,
+        "explanation": "'At 9 AM tomorrow' = thời điểm cụ thể trong tương lai, action đang diễn ra → Future Continuous."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Email lịch sự hỏi client có tham gia demo Friday không — câu nào tự nhiên nhất?",
+        "options": [
+          "Will you join the demo on Friday?",
+          "Will you be joining the demo on Friday?",
+          "Are you joining the demo on Friday?",
+          "Do you join the demo on Friday?"
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Will you be joining' lịch sự và tự nhiên nhất — không áp lực client phải commit. 'Will you join' nghe direct hơn."
+      },
+      {
+        "id": "r3",
+        "type": "multiple-choice",
+        "question": "Throughout next sprint, the backend team ___ the legacy auth service to OAuth 2.0.",
+        "options": [
+          "will migrate",
+          "will be migrating",
+          "migrates",
+          "is migrating"
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Throughout next sprint' = khoảng thời gian tương lai, action kéo dài → Future Continuous."
+      },
+      {
+        "id": "r4",
+        "type": "fill-in-blank",
+        "question": "I ___ at the client's office all day Wednesday, so please ping me on Slack only for urgent items.",
+        "options": [
+          "will work",
+          "am working",
+          "will be working",
+          "work"
+        ],
+        "correctAnswer": 2,
+        "explanation": "'all day Wednesday' = kéo dài trong tương lai → Future Continuous (will be working)."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Câu nào báo cáo lịch tự nhiên nhất cho client?",
+        "options": [
+          "Our SRE team will monitor the rollout from 2 PM until 6 PM tomorrow.",
+          "Our SRE team will be monitoring the rollout from 2 PM until 6 PM tomorrow.",
+          "Our SRE team monitors the rollout from 2 PM until 6 PM tomorrow.",
+          "Our SRE team is monitoring the rollout from 2 PM until 6 PM tomorrow."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Khoảng kéo dài 'from 2 PM until 6 PM tomorrow' = action sẽ đang diễn ra liên tục → Future Continuous."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "While you ___ the design review next Tuesday, our engineers ___ the API contracts in parallel.",
+        "options": [
+          "are running / will finalize",
+          "will be running / will be finalizing",
+          "run / finalize",
+          "will run / finalize"
+        ],
+        "correctAnswer": 1,
+        "explanation": "2 actions song song trong tương lai (next Tuesday) → cả 2 dùng Future Continuous."
+      },
+      {
+        "id": "r7",
+        "type": "multiple-choice",
+        "question": "Khi nào KHÔNG nên dùng Future Continuous?",
+        "options": [
+          "Khi mô tả action đang diễn ra tại thời điểm tương lai",
+          "Khi hỏi lịch sự về kế hoạch ai đó",
+          "Khi cam kết deliver một deliverable (single, completed action)",
+          "Khi mô tả action kéo dài trong khoảng tương lai"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Cam kết deliver 1 deliverable (completed) dùng 'will + V' hoặc 'will have + V3'. Future Continuous nhấn mạnh 'đang diễn ra', không phải 'hoàn thành'."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 câu báo cáo cho client về hoạt động team sẽ đang diễn ra tại 1 thời điểm cụ thể tuần sau (dùng Future Continuous).",
+        "sampleAnswer": "At 2 PM next Thursday, our engineering team will be running the final end-to-end regression suite on staging, so please hold any feature requests until after that window.",
+        "evaluationCriteria": [
+          "Dùng đúng cấu trúc 'will be + V-ing'",
+          "Có thời điểm cụ thể trong tương lai (at X PM, on date, next week...)",
+          "Câu có context business rõ ràng (không nói chung chung)"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 câu hỏi lịch sự cho client về lịch tham gia 1 hoạt động (demo, review, call) — dùng 'Will you be V-ing?'.",
+        "sampleAnswer": "Will you be attending the sprint review on Friday at 4 PM, or would you prefer that we send a recorded walkthrough instead?",
+        "evaluationCriteria": [
+          "Cấu trúc 'Will you be + V-ing?' chính xác",
+          "Tone lịch sự, không áp lực client phải commit",
+          "Có option/alternative để client dễ trả lời"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 1 câu mô tả 2 workstream song song trong tương lai (next sprint / next week) — dùng Future Continuous cho cả 2 vế.",
+        "sampleAnswer": "Throughout next sprint, the backend team will be migrating the user service to the new microservice architecture, while the frontend team will be rebuilding the dashboard with the updated design system tokens.",
+        "evaluationCriteria": [
+          "Cả 2 vế dùng 'will be + V-ing' đúng cấu trúc",
+          "2 workstream cùng giai đoạn tương lai (song song)",
+          "Có context cụ thể về phạm vi/thời gian"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w07-d02",
+    "week": 7,
+    "day": 2,
+    "order": 32,
+    "title": "Cam kết hoàn thành trước một mốc tương lai (will have done)",
+    "technicalName": "Future Perfect",
+    "estimatedMinutes": 25,
+    "conceptMd": "Khi muốn cam kết **một việc sẽ hoàn tất TRƯỚC một mốc thời gian cụ thể trong tương lai** — dùng `will have + V3 (past participle)`.\n\n**Use case business chính:**\n\n1. **Cam kết deadline với client:**\n   - *We **will have completed** the migration by Friday.* (xong trước Friday)\n   - *By end of Q4, our team **will have shipped** all 5 priority features.*\n\n2. **Dự đoán mốc đạt được tại 1 thời điểm:**\n   - *By next month, we **will have onboarded** 10 new enterprise clients.*\n   - *By the end of this sprint, we **will have closed** all P0 bugs.*\n\n3. **Roadmap projection:**\n   - *By Q2 2027, the platform **will have reached** 1 million monthly active users.*\n\n**Tín hiệu nhận biết:**\n\n- **by + mốc thời gian** (by Friday, by end of sprint, by Q4, by next month)\n- **before + sự kiện** (before the launch, before the demo)\n- **in X weeks** (in 3 weeks)\n\n**Khác với 'will + V':**\n\n- *We **will complete** the migration on Friday.* (xong vào Friday)\n- *We **will have completed** the migration by Friday.* (xong trước/vào Friday, có thể sớm hơn)\n\n'Will have done' rất hữu ích khi báo cáo roadmap, projection, hoặc deliverable commitment.\n\n(tên kỹ thuật: Future Perfect — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "By end of this sprint, our team ___ all 8 user stories we committed to.",
+        "options": [
+          "will deliver",
+          "will have delivered",
+          "delivers",
+          "is delivering"
+        ],
+        "correctAnswer": 1,
+        "explanation": "'By end of this sprint' = mốc tương lai, action hoàn tất trước mốc đó → Future Perfect (will have delivered)."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Câu nào cam kết deadline rõ nhất với client?",
+        "options": [
+          "We will finish the integration before Friday.",
+          "We will have finished the integration before Friday.",
+          "We are finishing the integration before Friday.",
+          "We finish the integration before Friday."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Will have finished before Friday' nhấn mạnh: deliverable sẽ hoàn tất TRƯỚC mốc Friday — thể hiện confidence về timeline."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "By the time you receive this email, the deploy ___ already ___ to production.",
+        "options": [
+          "will / go",
+          "will have / gone",
+          "is / going",
+          "will be / going"
+        ],
+        "correctAnswer": 1,
+        "explanation": "'By the time' + action đã hoàn tất trước → Future Perfect (will have gone)."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Roadmap projection cho client — câu nào tự nhiên nhất?",
+        "options": [
+          "By Q2 next year, our platform will support 1 million users.",
+          "By Q2 next year, our platform will have supported 1 million users.",
+          "By Q2 next year, our platform will have scaled to 1 million users.",
+          "By Q2 next year, our platform is scaling to 1 million users."
+        ],
+        "correctAnswer": 2,
+        "explanation": "'Will have scaled to X' = projection: đạt được mốc đó tại Q2. Câu A đúng ngữ pháp nhưng yếu hơn — không nhấn 'đạt mốc'."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Trong sprint planning, câu nào tự tin nhất về delivery?",
+        "options": [
+          "By end of sprint, we will have closed all P0 bugs and merged the dashboard PR.",
+          "By end of sprint, we will close all P0 bugs and merge the dashboard PR.",
+          "By end of sprint, we close all P0 bugs and merge the dashboard PR.",
+          "By end of sprint, we are closing all P0 bugs."
+        ],
+        "correctAnswer": 0,
+        "explanation": "Future Perfect 'will have closed/merged' với 'by end of sprint' diễn đạt commitment chính xác: hoàn tất trước mốc."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "In 3 weeks, the QA team ___ ___ the full automation suite for the checkout flow.",
+        "options": [
+          "will / build",
+          "will be / building",
+          "will have / built",
+          "have / built"
+        ],
+        "correctAnswer": 2,
+        "explanation": "'In 3 weeks' = mốc tương lai, deliverable hoàn tất → Future Perfect (will have built)."
+      },
+      {
+        "id": "r7",
+        "type": "multiple-choice",
+        "question": "Câu nào KHÔNG dùng Future Perfect đúng?",
+        "options": [
+          "By Friday, we will have shipped v3.",
+          "By next quarter, we will have onboarded 20 clients.",
+          "Tomorrow at 3 PM, we will have presented the demo.",
+          "Before the launch, we will have completed all security reviews."
+        ],
+        "correctAnswer": 2,
+        "explanation": "'Tomorrow at 3 PM' = thời điểm chính xác — demo sẽ diễn ra LÚC đó, không phải hoàn tất TRƯỚC đó. Nên dùng 'will present' hoặc 'will be presenting'."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 câu cam kết với client về 1 deliverable sẽ hoàn tất trước 1 mốc cụ thể (dùng Future Perfect với 'by').",
+        "sampleAnswer": "By next Wednesday, our team will have completed all UAT scenarios for the new checkout flow and shared the results with your QA lead for sign-off.",
+        "evaluationCriteria": [
+          "Dùng đúng cấu trúc 'will have + V3'",
+          "Có mốc thời gian rõ ràng với 'by' (by Friday, by end of sprint, by next month...)",
+          "Cam kết cụ thể, có thể đo lường (không nói chung chung)"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 câu projection cho roadmap — đạt được milestone gì tại thời điểm tương lai cụ thể (dùng Future Perfect).",
+        "sampleAnswer": "By end of Q4, we will have rolled out the multi-region deployment to all enterprise tenants and reduced average API latency from 220 ms to under 80 ms.",
+        "evaluationCriteria": [
+          "Cấu trúc 'will have + V3' chính xác",
+          "Có metric/số liệu cụ thể (% improvement, số người, latency, v.v.)",
+          "Mốc thời gian rõ ràng (by Q4, by end of year, by Jan 2027...)"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 1 câu kết hợp 'by the time + sự kiện' với Future Perfect — diễn đạt: trước khi sự kiện X xảy ra, team đã hoàn tất việc Y.",
+        "sampleAnswer": "By the time the client kicks off the live demo on Friday morning, our team will have already validated all 12 test scenarios on the production-like staging environment and pre-warmed the cache to avoid any cold-start latency.",
+        "evaluationCriteria": [
+          "Mệnh đề 'by the time + sự kiện' theo sau là Present Simple (kicks, starts...)",
+          "Mệnh đề chính dùng Future Perfect 'will have + V3'",
+          "Câu thể hiện preparation chu đáo, professional"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w07-d03",
+    "week": 7,
+    "day": 3,
+    "order": 33,
+    "title": "Nhấn mạnh thời gian đã đầu tư đến một mốc tương lai (will have been doing)",
+    "technicalName": "Future Perfect Continuous",
+    "estimatedMinutes": 25,
+    "conceptMd": "Khi muốn nhấn mạnh **một hành động đã kéo dài LIÊN TỤC trong một khoảng thời gian, tính đến một mốc tương lai** — dùng `will have been + V-ing`.\n\n**Use case business:**\n\n1. **Nhấn mạnh duration đầu tư vào 1 dự án:**\n   - *By December, our team **will have been working** on this migration for 8 months.*\n   - *By the end of Q4, I **will have been managing** this account for 2 years.*\n\n2. **Thể hiện sự kiên trì / commitment dài hạn:**\n   - *By the time we launch, we **will have been testing** edge cases for 6 weeks.*\n\n3. **Justify request hoặc compensation:**\n   - *By next sprint, the team **will have been working** overtime for a month — we need to plan recovery time.*\n\n**Phân biệt với Future Perfect:**\n\n- *By Friday, we **will have completed** the audit.* (focus: hoàn tất)\n- *By Friday, we **will have been auditing** the codebase for 3 weeks.* (focus: duration / effort)\n\n**Tín hiệu nhận biết:**\n\n- **for + duration** (for 6 months, for 2 weeks)\n- Kết hợp 'by + mốc' + 'for + khoảng thời gian'\n\n**Lưu ý:** KHÔNG dùng với state verbs (know, believe, understand, own). Với những verb này dùng Future Perfect:\n- ❌ *I will have been knowing the client for 3 years.*\n- ✅ *I will have known the client for 3 years.*\n\n(tên kỹ thuật: Future Perfect Continuous — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "By end of this year, our team ___ on this platform redesign for 18 months straight.",
+        "options": [
+          "will work",
+          "will have worked",
+          "will have been working",
+          "is working"
+        ],
+        "correctAnswer": 2,
+        "explanation": "'For 18 months straight' nhấn mạnh DURATION liên tục đến mốc tương lai → Future Perfect Continuous."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Câu nào nhấn 'effort/đầu tư thời gian' tốt nhất?",
+        "options": [
+          "By launch day, we will have tested the payment flow.",
+          "By launch day, we will have been testing the payment flow for 6 weeks.",
+          "By launch day, we will test the payment flow.",
+          "By launch day, we will be testing the payment flow."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Future Perfect Continuous + 'for 6 weeks' nhấn duration/effort. Future Perfect (câu A) chỉ nói 'hoàn tất' chứ không nhấn effort."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "By next Monday, the on-call engineers ___ ___ ___ rotating shifts for a full month — we need to schedule recovery time.",
+        "options": [
+          "will / be / working",
+          "will have / been / working",
+          "will be / / working",
+          "have / been / working"
+        ],
+        "correctAnswer": 1,
+        "explanation": "'For a full month' đến mốc 'by next Monday' → Future Perfect Continuous (will have been working)."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Câu nào SAI ngữ pháp?",
+        "options": [
+          "By December, I will have been leading this account for 2 years.",
+          "By December, I will have been knowing this client for 2 years.",
+          "By December, I will have known this client for 2 years.",
+          "By December, I will have led this account for 2 years."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Know' là state verb — không dùng Continuous. Đúng: 'will have known' (Future Perfect)."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Trong stakeholder update, câu nào diễn đạt commitment dài hạn rõ nhất?",
+        "options": [
+          "By end of next sprint, our QA team will have run the regression suite.",
+          "By end of next sprint, our QA team will have been running the regression suite continuously for 3 weeks.",
+          "By end of next sprint, our QA team runs the regression suite.",
+          "By end of next sprint, our QA team is running the regression suite."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Future Perfect Continuous + 'for 3 weeks' = thể hiện rõ effort liên tục — phù hợp khi muốn justify timeline hoặc xin support."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "By the time the client demo starts on Friday, we ___ ___ ___ the new feature for 5 sprints straight.",
+        "options": [
+          "will / be / building",
+          "will have / been / building",
+          "have / been / building",
+          "are / / building"
+        ],
+        "correctAnswer": 1,
+        "explanation": "'By the time + sự kiện' + 'for 5 sprints' → Future Perfect Continuous (will have been building)."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 câu báo cáo cho client về thời gian team đã đầu tư vào 1 dự án đến 1 mốc tương lai (dùng Future Perfect Continuous với 'for').",
+        "sampleAnswer": "By end of November, our engineering team will have been working on the multi-tenant architecture migration for 9 months, with the final cutover scheduled for the first week of December.",
+        "evaluationCriteria": [
+          "Dùng đúng cấu trúc 'will have been + V-ing'",
+          "Có 'for + duration' (for X months / weeks / sprints)",
+          "Có mốc thời gian tương lai rõ ràng (by + date / event)"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 câu để justify request cho client (xin thêm thời gian, budget, hoặc recovery sprint) — nhấn mạnh effort team đã đầu tư.",
+        "sampleAnswer": "By the end of this release cycle, our on-call team will have been responding to production incidents at 2-3 AM for 6 consecutive weeks, so we are proposing a dedicated 1-week recovery sprint before starting the next major workstream.",
+        "evaluationCriteria": [
+          "Cấu trúc 'will have been + V-ing' chính xác",
+          "Có 'for + duration' nhấn mạnh effort liên tục",
+          "Câu có request/đề xuất rõ ràng kèm theo (không chỉ kể khổ)"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 1 câu kết hợp: vế 1 dùng Future Perfect Continuous nhấn duration + vế 2 dùng Future Perfect nhấn deliverable hoàn tất.",
+        "sampleAnswer": "By the time we ship v4 next month, our team will have been refactoring the legacy notification service for 14 weeks, and we will have completely retired all 3 of the deprecated webhook endpoints in the process.",
+        "evaluationCriteria": [
+          "Vế 1: 'will have been + V-ing' với 'for + duration'",
+          "Vế 2: 'will have + V3' nhấn deliverable hoàn tất",
+          "2 vế có liên kết logic (cùng dự án / cùng sprint / cùng release)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w07-d04",
+    "week": 7,
+    "day": 4,
+    "order": 34,
+    "title": "Chọn đúng mốc thời gian tương lai (by, by the time, in X weeks)",
+    "technicalName": "Future Time Markers",
+    "estimatedMinutes": 25,
+    "conceptMd": "Khi viết roadmap, commit deadline, hoặc projection — chọn đúng **time marker** là rất quan trọng. Sai marker → client hiểu sai timeline.\n\n**4 markers phổ biến nhất:**\n\n**1. by + mốc thời gian** → hoàn tất TRƯỚC hoặc VÀO mốc đó:\n- *We **will have shipped** the feature **by Friday**.* (Future Perfect)\n- *I **will send** the report **by EOD**.* (Will + V cũng OK nếu là 1 action đơn)\n\n**2. by the time + sự kiện (Present Simple)** → khi sự kiện kia xảy ra, việc này đã xong:\n- *By the time the client **joins** the call, we **will have already prepared** the slides.*\n- Lưu ý: mệnh đề 'by the time' luôn Present Simple (không phải Future).\n\n**3. in + khoảng thời gian** → sau bao lâu nữa:\n- *We **will deliver** the prototype **in 2 weeks**.* (sau 2 tuần kể từ bây giờ)\n- *By **in 2 weeks***  ❌ KHÔNG dùng được — chọn 1 trong 2.\n\n**4. by then** → trở về mốc đã nhắc trước đó:\n- *The next release is on Dec 15. **By then**, we **will have completed** all P0 issues.*\n\n**Common mistakes:**\n\n- ❌ *By the time the client **will join** the call...* → ✅ *By the time the client **joins**...* (Present Simple)\n- ❌ *We will deliver **by 2 weeks**.* → ✅ *We will deliver **in 2 weeks**.*\n- ❌ *We will finish until Friday.* → ✅ *We will finish **by Friday**.*\n\n(tên kỹ thuật: Future Time Markers — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "Câu nào dùng marker đúng?",
+        "options": [
+          "We will ship v3 until Friday.",
+          "We will ship v3 by Friday.",
+          "We will ship v3 by in 2 weeks.",
+          "We will ship v3 at 2 weeks."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'By + mốc' = hoàn tất trước hoặc vào mốc đó. 'Until' nghĩa 'cho đến' — sai context cam kết deadline."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Mệnh đề 'by the time' theo sau là thì gì?",
+        "options": [
+          "Future Simple (will + V)",
+          "Present Simple (V / V-s)",
+          "Future Perfect (will have + V3)",
+          "Present Continuous (is V-ing)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Mệnh đề 'by the time' luôn dùng Present Simple. Mệnh đề chính dùng Future Perfect. Vd: 'By the time you arrive, we will have finished.'"
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "By the time the client ___ the demo on Friday, we ___ ___ already ___ all the test scenarios.",
+        "options": [
+          "joins / will / / completed",
+          "will join / will / have / completed",
+          "joins / will / have / completed",
+          "join / / have / completed"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Sau 'by the time' → Present Simple (joins). Mệnh đề chính → Future Perfect (will have completed)."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Câu nào SAI?",
+        "options": [
+          "We will release v4 in 3 weeks.",
+          "By next Monday, we will have closed all P0 bugs.",
+          "We will deliver the prototype by in 2 weeks.",
+          "By then, all migrations will have completed."
+        ],
+        "correctAnswer": 2,
+        "explanation": "'By in 2 weeks' = sai. Chọn 1: 'in 2 weeks' HOẶC 'by + mốc cụ thể'. KHÔNG kết hợp."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Email cho client: 'Our next sprint ends on March 15.' Câu tiếp theo nào tự nhiên nhất?",
+        "options": [
+          "By then, we will have shipped 6 of the 8 priority features.",
+          "By the time, we will have shipped 6 of the 8 priority features.",
+          "Until then, we will have shipped 6 of the 8 priority features.",
+          "In then, we will have shipped 6 of the 8 priority features."
+        ],
+        "correctAnswer": 0,
+        "explanation": "'By then' = trở về mốc đã nhắc trước đó (March 15). 'By the time' cần đi với mệnh đề (by the time X happens)."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "We ___ all the API contracts ___ 2 weeks, well ___ the integration starts.",
+        "options": [
+          "will finalize / in / before",
+          "will have finalized / by / before",
+          "finalize / by / by",
+          "will finalize / by / before"
+        ],
+        "correctAnswer": 0,
+        "explanation": "'In 2 weeks' = sau 2 tuần nữa. 'Before the integration starts' = trước khi sự kiện đó. Cả 2 đều natural cho timeline."
+      },
+      {
+        "id": "r7",
+        "type": "multiple-choice",
+        "question": "Câu nào báo cáo roadmap rõ nhất?",
+        "options": [
+          "By the time we will reach Q3, the platform will support 10x more traffic.",
+          "By the time we reach Q3, the platform will have scaled to support 10x more traffic.",
+          "By Q3, the platform support 10x more traffic.",
+          "In Q3, the platform will having scaled to 10x more traffic."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Sau 'by the time' → Present Simple (reach). Mệnh đề chính → Future Perfect (will have scaled). Câu A sai vì dùng 'will reach' sau 'by the time'."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 câu cam kết deliverable với client dùng 'by + mốc thời gian cụ thể' + Future Perfect.",
+        "sampleAnswer": "By the end of next week, our team will have rolled out the new permission system to all admin users and shared the migration guide with your operations team.",
+        "evaluationCriteria": [
+          "Dùng 'by + mốc thời gian' chính xác (by Friday, by end of week, by Dec 15...)",
+          "Mệnh đề chính ở Future Perfect (will have + V3)",
+          "Có deliverable cụ thể, không nói chung chung"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 câu dùng cấu trúc 'By the time + Present Simple, Future Perfect' — diễn đạt: trước khi client/sự kiện X xảy ra, team đã chuẩn bị xong Y.",
+        "sampleAnswer": "By the time you open the Monday status report, our team will have already deployed the hotfix, verified the metrics, and updated the changelog so you can see the resolution end-to-end in one place.",
+        "evaluationCriteria": [
+          "Mệnh đề 'by the time + Present Simple' (open, arrive, start... không 'will')",
+          "Mệnh đề chính 'will have + V3'",
+          "Câu thể hiện preparation chu đáo, anticipating client's needs"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 1 đoạn (2 câu) roadmap projection — câu 1 nhắc mốc cụ thể, câu 2 dùng 'by then' + Future Perfect để mô tả trạng thái team đạt được.",
+        "sampleAnswer": "Our next major release is scheduled for January 30. By then, we will have completed the full security audit, onboarded 3 new enterprise clients, and migrated the entire user base to the new authentication flow.",
+        "evaluationCriteria": [
+          "Câu 1: nhắc mốc thời gian cụ thể (date / quarter / event)",
+          "Câu 2: bắt đầu bằng 'By then' + Future Perfect",
+          "Có ≥ 2 deliverables hoặc milestones cụ thể trong câu 2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w07-d05",
+    "week": 7,
+    "day": 5,
+    "order": 35,
+    "title": "Tổng hợp Future — viết roadmap và ETA cho client",
+    "technicalName": "Future Forms Review (Perfect & Continuous)",
+    "estimatedMinutes": 30,
+    "conceptMd": "Tuần này bạn học 4 future forms. Tổng kết để chọn đúng khi báo cáo roadmap, ETA, hoặc milestone cho client.\n\n**Decision flow:**\n\n1. **Action đang diễn ra tại thời điểm tương lai cụ thể** → Future Continuous (will be V-ing)\n   - *At 3 PM tomorrow, we **will be running** the demo.*\n\n2. **Deliverable hoàn tất TRƯỚC mốc** → Future Perfect (will have + V3)\n   - *By Friday, we **will have shipped** v4.*\n\n3. **Nhấn mạnh duration đến mốc** → Future Perfect Continuous (will have been V-ing)\n   - *By December, we **will have been working** on this for 6 months.*\n\n4. **Time markers — chọn đúng:**\n   - **by** + mốc → hoàn tất trước mốc đó\n   - **by the time** + Present Simple → khi sự kiện kia xảy ra\n   - **in** + khoảng thời gian → sau bao lâu nữa\n   - **by then** → trở về mốc đã nhắc\n\n**Pattern roadmap update:**\n\n> *Our team **is currently building** the search feature. By next Friday, we **will have completed** the API contracts. **At 2 PM Monday**, we **will be running** the integration test with your QA team. By end of Q4, we **will have shipped** all 3 search variants and **will have been A/B testing** them for 4 weeks.*\n\n**Common mistakes:**\n\n- ❌ *We will deliver by in 2 weeks.* → ✅ *We will deliver in 2 weeks.* / *by Dec 15.*\n- ❌ *By the time the client will arrive...* → ✅ *By the time the client arrives...*\n- ❌ *I will have been knowing him for years.* → ✅ *I will have known him for years.*\n\n(tên kỹ thuật: Future Forms Review — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "Roadmap email — câu nào tự nhiên nhất?",
+        "options": [
+          "By end of Q4, our team will ship 5 features and will be testing them with beta users.",
+          "By end of Q4, our team will have shipped 5 features and will have been testing them with beta users for 6 weeks.",
+          "By end of Q4, our team is shipping 5 features and is testing them with beta users.",
+          "By end of Q4, our team will be ship 5 features and will be test them."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'By end of Q4' + deliverable hoàn tất → Future Perfect (will have shipped). 'For 6 weeks' = duration → Future Perfect Continuous (will have been testing)."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Câu nào SAI?",
+        "options": [
+          "By the time you join the call, we will have prepared the slides.",
+          "By the time you will join the call, we will have prepared the slides.",
+          "By Friday, we will have finished the integration.",
+          "At 3 PM tomorrow, we will be presenting to the stakeholders."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Sau 'by the time' phải Present Simple (join), KHÔNG 'will join'. Đây là common mistake."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "Throughout next sprint, the frontend team ___ the design system, and by sprint end we ___ ___ ___ all 12 reusable components.",
+        "options": [
+          "rebuilds / will / have / shipped",
+          "will be rebuilding / will / have / shipped",
+          "will rebuild / / have / shipped",
+          "is rebuilding / will / be / shipping"
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Throughout next sprint' + kéo dài → Future Continuous (will be rebuilding). 'By sprint end' + hoàn tất → Future Perfect (will have shipped)."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Sales pitch nào thể hiện rõ effort và commitment dài hạn nhất?",
+        "options": [
+          "By end of year, we will deliver the platform and we will work on it for 1 year.",
+          "By end of year, we will have delivered the platform and our team will have been working on it for 12 months straight.",
+          "By end of year, we deliver the platform and our team works on it for 12 months.",
+          "By end of year, we are delivering the platform."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Future Perfect (will have delivered) cho deliverable + Future Perfect Continuous (will have been working) cho effort liên tục → thể hiện cả commitment lẫn investment."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Email ETA cho client — câu nào tốt nhất?",
+        "options": [
+          "We will send the report by EOD Friday.",
+          "We will send the report until EOD Friday.",
+          "We will send the report at in 2 days.",
+          "We will sending the report by EOD Friday."
+        ],
+        "correctAnswer": 0,
+        "explanation": "'By EOD Friday' = hoàn tất trước/vào EOD Friday — clear ETA. Câu B 'until' sai nghĩa. Câu C kết hợp marker sai."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "I ___ ___ ___ this account for 2 years by next March — let's discuss a strategic review session.",
+        "options": [
+          "will / be / leading",
+          "will have / been / leading",
+          "will have / / led",
+          "have / been / leading"
+        ],
+        "correctAnswer": 1,
+        "explanation": "'For 2 years by next March' = duration đến mốc tương lai → Future Perfect Continuous (will have been leading)."
+      },
+      {
+        "id": "r7",
+        "type": "multiple-choice",
+        "question": "Trong sprint planning, câu nào commit timeline tự tin nhất?",
+        "options": [
+          "By the time we kick off the demo on Friday, we will have already validated all edge cases, will have deployed to staging, and will be monitoring the metrics live.",
+          "By the time we will kick off the demo on Friday, we will validate all edge cases and deploy to staging.",
+          "When we kick off the demo on Friday, we validate all edge cases.",
+          "By Friday demo, we validating all edge cases."
+        ],
+        "correctAnswer": 0,
+        "explanation": "Câu A đúng cú pháp: 'by the time + Present Simple' + chuỗi Future Perfect + Future Continuous. Câu B sai vì 'will kick off' sau 'by the time'."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 câu commit ETA cho client — kết hợp 'by + mốc' + Future Perfect (1 deliverable cụ thể).",
+        "sampleAnswer": "By the end of next Tuesday, our team will have completed the security review of the new SSO integration and shared a detailed remediation plan for any findings.",
+        "evaluationCriteria": [
+          "'By + mốc thời gian' chính xác (by Friday, by EOD, by Q4...)",
+          "Mệnh đề chính dùng Future Perfect 'will have + V3'",
+          "Có deliverable cụ thể, có thể đo lường"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 2 câu roadmap projection — câu 1 dùng Future Continuous (action đang diễn ra tại thời điểm tương lai), câu 2 dùng Future Perfect (mốc hoàn tất).",
+        "sampleAnswer": "Throughout Q4, our SRE team will be migrating all production workloads to the new Kubernetes cluster in weekly batches. By the end of December, we will have fully decommissioned the legacy infrastructure and reduced our monthly compute spend by an estimated 35%.",
+        "evaluationCriteria": [
+          "Câu 1: Future Continuous (will be + V-ing) với thời gian kéo dài",
+          "Câu 2: Future Perfect (will have + V3) với 'by + mốc'",
+          "Có ít nhất 1 metric/số liệu cụ thể (% saved, count, hoặc impact)"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 1 đoạn (3 câu) roadmap update cho client kết hợp ≥3 future forms khác nhau: Future Continuous + Future Perfect + Future Perfect Continuous + đúng time markers (by, by the time, in X, by then).",
+        "sampleAnswer": "Our next major release is scheduled for January 30. At 10 AM that morning, our deployment team will be coordinating the staged rollout across all four regions, and by 6 PM the same day we will have completed the migration for 100% of users. By then, our engineers will have been hardening this release for 5 sprints, so we are confident the cutover will be smooth and require minimal customer-side intervention.",
+        "evaluationCriteria": [
+          "Dùng ≥3 future forms khác nhau (will be V-ing / will have V3 / will have been V-ing)",
+          "Time markers chính xác: by + mốc / by then / by the time + Present Simple",
+          "Tone confident, có deliverable cụ thể + reasoning (justify timeline với effort/preparation)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w08-d01",
+    "week": 8,
+    "day": 1,
+    "order": 36,
+    "title": "Chọn đúng thì từ ngữ cảnh business (tense diagnostic)",
+    "technicalName": "Tense Diagnostic from Context",
+    "estimatedMinutes": 30,
+    "conceptMd": "Tuần này tổng hợp toàn bộ Phase 1 (8 tuần). Bắt đầu bằng kỹ năng quan trọng nhất: **đọc context business và chọn đúng thì**.\n\n**Decision tree 6 bước:**\n\n1. **Quy trình / thói quen / fact** → Present Simple\n   - *Our team deploys every Friday.*\n\n2. **Đang diễn ra trong sprint / hôm nay** → Present Continuous\n   - *We are migrating the auth service this sprint.*\n\n3. **Đã xong và có kết quả ở hiện tại** → Present Perfect (have/has + V3)\n   - *We have completed 7 of 10 stories.*\n\n4. **Đã làm liên tục đến hiện tại — nhấn duration** → Present Perfect Continuous\n   - *We have been investigating the bug for 3 hours.*\n\n5. **Sự kiện xong tại mốc cụ thể quá khứ** → Past Simple\n   - *We shipped v2 last Friday.*\n\n6. **Tương lai — chọn 1 trong 5:**\n   - **will + V**: quyết định ngay tại chỗ\n   - **going to + V**: kế hoạch đã có\n   - **will be + V-ing**: đang diễn ra tại mốc tương lai\n   - **will have + V3**: hoàn tất trước mốc tương lai\n   - **will have been + V-ing**: duration đến mốc tương lai\n\n**State verbs (know, need, understand, prefer, believe)** → KHÔNG Continuous (cả Present, Past, Future, Perfect Continuous).\n\n**Tín hiệu nhận biết nhanh:**\n\n| Marker | Thì |\n|---|---|\n| every day, usually | Present Simple |\n| now, this week | Present Continuous |\n| already, yet, just, since, for | Present Perfect |\n| yesterday, last X, at 3 PM | Past Simple |\n| by Friday, by end of Q4 | Future Perfect |\n\n(tên kỹ thuật: Tense Diagnostic — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "Status standup: 'Hôm nay tôi đang làm payment integration.' Câu nào tự nhiên nhất?",
+        "options": [
+          "Today I work on the payment integration.",
+          "Today I am working on the payment integration.",
+          "Today I have worked on the payment integration.",
+          "Today I will work on the payment integration."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Today + đang làm' = Present Continuous. 'Have worked' implies kết quả đã có, không phải đang làm."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Báo cáo: 'Team đã hoàn thành 7/10 stories tới thời điểm này.' Câu nào đúng?",
+        "options": [
+          "The team completed 7 of 10 stories.",
+          "The team has completed 7 of 10 stories.",
+          "The team is completing 7 of 10 stories.",
+          "The team will complete 7 of 10 stories."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Tới thời điểm này' = kết quả tích lũy đến hiện tại → Present Perfect (has completed)."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "Yesterday at 3 PM, while I ___ the PR, our staging ___ down for 10 minutes.",
+        "options": [
+          "reviewed / went",
+          "was reviewing / went",
+          "have reviewed / has gone",
+          "review / goes"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Reviewing = background đang diễn ra (Past Continuous). Staging went down = sự kiện điểm chen vào (Past Simple)."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Roadmap cho client: 'Trước Q4, team sẽ hoàn thành migration.' Câu nào đúng?",
+        "options": [
+          "By Q4, the team migrates everything.",
+          "By Q4, the team is migrating everything.",
+          "By Q4, the team will have completed the migration.",
+          "By Q4, the team will be completing the migration."
+        ],
+        "correctAnswer": 2,
+        "explanation": "'By Q4' + hoàn tất trước mốc → Future Perfect (will have completed)."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Email: 'I ___ this client since 2022, so I ___ their priorities well.'",
+        "options": [
+          "am managing / am knowing",
+          "have managed / know",
+          "manage / know",
+          "managed / knew"
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Since 2022 đến nay' → Present Perfect (have managed). 'Know' = state verb, dùng Simple (know)."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "We ___ the bug for 3 hours and still ___ the root cause. Need fresh eyes.",
+        "options": [
+          "investigate / don't find",
+          "are investigating / aren't finding",
+          "have been investigating / haven't found",
+          "investigated / didn't find"
+        ],
+        "correctAnswer": 2,
+        "explanation": "'For 3 hours' + vẫn đang diễn ra → Present Perfect Continuous (have been investigating). 'Find' (kết quả chưa có) → Present Perfect negative (haven't found)."
+      },
+      {
+        "id": "r7",
+        "type": "multiple-choice",
+        "question": "Câu nào SAI trong client email?",
+        "options": [
+          "I understand your priorities.",
+          "We have shipped v3 yesterday.",
+          "Our team is currently testing the rollback.",
+          "By Friday, we will have closed all P0 bugs."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Yesterday' = mốc thời gian cụ thể → Past Simple (We shipped v3 yesterday). Present Perfect KHÔNG dùng với mốc cụ thể."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 câu status standup mô tả: việc bạn đang làm hôm nay (Present Continuous) + việc đã hoàn thành tuần này (Present Perfect).",
+        "sampleAnswer": "Today I am pairing with Mai on the payment refactor, and so far this week our team has merged 5 PRs and closed 8 of the 12 reported bugs.",
+        "evaluationCriteria": [
+          "Vế 1: Present Continuous (am/is/are + V-ing) cho hôm nay",
+          "Vế 2: Present Perfect (have/has + V3) cho tuần này",
+          "Có context cụ thể (tên người, số liệu, hoặc deliverable)"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 câu mini timeline mô tả: 1 sự kiện đã xảy ra hôm qua (Past Simple) + 1 hành động đang diễn ra song song lúc đó (Past Continuous).",
+        "sampleAnswer": "Yesterday at 4 PM, our QA team caught a critical edge case in the checkout flow while they were running the full regression suite on the new release candidate.",
+        "evaluationCriteria": [
+          "Vế 1: Past Simple cho sự kiện điểm (yesterday at X PM, last week...)",
+          "Vế 2: Past Continuous cho action đang diễn ra (was/were + V-ing)",
+          "2 vế có liên kết logic (cùng dự án / cùng task)"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 1 câu kết hợp 3 thì khác nhau trong cùng 1 sentence — diễn đạt: quy trình team thường làm (Simple) + đang làm sprint này (Continuous) + cam kết deadline (Future Perfect).",
+        "sampleAnswer": "Our team typically ships features bi-weekly, but this sprint we are running a 3-week cycle to accommodate the security audit, and by end of October we will have delivered all 6 priority features for the Q4 launch.",
+        "evaluationCriteria": [
+          "Có Present Simple (quy trình typical)",
+          "Có Present Continuous (sprint này — đang làm khác thường)",
+          "Có Future Perfect ('by + mốc' + will have + V3) cho cam kết"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w08-d02",
+    "week": 8,
+    "day": 2,
+    "order": 37,
+    "title": "Sửa lỗi sai phổ biến trong email client (rewrite drill)",
+    "technicalName": "Common Tense Mistakes in Client Emails",
+    "estimatedMinutes": 30,
+    "conceptMd": "Day 2 tập trung **rewrite những lỗi sai phổ biến nhất** mà PM Việt Nam hay mắc khi viết email client.\n\n**Top 5 lỗi cần nhớ:**\n\n**1. State verbs + -ing (sai)** → KHÔNG dùng Continuous với know, need, understand, believe, prefer, want:\n- ❌ *We are needing your approval.* → ✅ *We need your approval.*\n- ❌ *I am understanding the issue.* → ✅ *I understand the issue.*\n\n**2. Subject-verb agreement (US English):**\n- ❌ *The team are working...* → ✅ *The team is working...*\n- ❌ *Each engineer have...* → ✅ *Each engineer has...*\n- ❌ *Our analysis suggest...* → ✅ *Our analysis suggests...*\n\n**3. Present Perfect vs Past Simple với mốc thời gian:**\n- ❌ *We have shipped v3 yesterday.* → ✅ *We shipped v3 yesterday.* (mốc cụ thể → Past Simple)\n- ❌ *We shipped v3 already.* → ✅ *We have shipped v3 already.* (already → Present Perfect)\n\n**4. Word order với 'always' + Continuous:**\n- ❌ *We always are pushing fixes.* → ✅ *We are always pushing fixes.*\n\n**5. Future markers sai:**\n- ❌ *We will deliver by in 2 weeks.* → ✅ *We will deliver in 2 weeks.* OR *by Friday.*\n- ❌ *By the time you will arrive...* → ✅ *By the time you arrive...* (Present Simple sau 'by the time')\n\n**Mindset rewrite:** đọc câu nháp → tìm trigger words (state verb? collective noun? mốc thời gian?) → quyết định thì → fix.\n\n(tên kỹ thuật: Common Tense Mistakes — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "Email nào SAI?",
+        "options": [
+          "We need your sign-off by EOD.",
+          "We are needing your sign-off by EOD.",
+          "Our team is currently testing the rollback.",
+          "I understand your priorities."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Need' là state verb → KHÔNG dùng Continuous. Sửa: 'We need your sign-off.'"
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Rewrite: 'The team are working on it and the data show a trend.' (US English)",
+        "options": [
+          "The team is working on it and the data shows a trend.",
+          "The team are working on it and the data show a trend.",
+          "The team works on it and the data shows a trend.",
+          "The team is work on it and the data is showing a trend."
+        ],
+        "correctAnswer": 0,
+        "explanation": "US English: 'team' (collective) → singular (is). 'Data' (business chấp nhận singular) → shows."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "Sửa: 'We ___ already ___ the migration last Friday.' — chọn đúng:",
+        "options": [
+          "have / completed",
+          "had / completed",
+          "/ completed",
+          "are / completing"
+        ],
+        "correctAnswer": 2,
+        "explanation": "'Last Friday' = mốc cụ thể → Past Simple (We already completed... HOẶC We completed it last Friday). KHÔNG dùng Present Perfect với mốc cụ thể."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Câu nào tự nhiên nhất khi report thói quen positive của teammate?",
+        "options": [
+          "Sarah always is finding edge cases in our PRs.",
+          "Sarah is always finding edge cases in our PRs.",
+          "Sarah is always find edge cases.",
+          "Sarah always finding edge cases."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Word order: be + always + V-ing (is always finding). 'Always' đứng GIỮA 'be' và 'V-ing'."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Rewrite: 'We will deliver by in 2 weeks.'",
+        "options": [
+          "We will deliver by 2 weeks.",
+          "We will deliver in 2 weeks.",
+          "We will delivering in 2 weeks.",
+          "We will be delivered in 2 weeks."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Chọn 1: 'in 2 weeks' (sau 2 tuần) HOẶC 'by + mốc cụ thể'. KHÔNG kết hợp 'by in'."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "Sửa: 'By the time you ___ the call, we ___ ___ all the slides ready.' (đúng cho client email)",
+        "options": [
+          "will join / will / have",
+          "join / will / have",
+          "joining / are / having",
+          "join / are / having"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Sau 'by the time' → Present Simple (join). Mệnh đề chính → Future Perfect (will have). Common mistake: viết 'will join' sau 'by the time'."
+      },
+      {
+        "id": "r7",
+        "type": "multiple-choice",
+        "question": "Email nào KHÔNG có lỗi nào?",
+        "options": [
+          "Our team have completed the audit yesterday.",
+          "We are needing your sign-off by EOD.",
+          "Each engineer has access to the staging environment.",
+          "The criteria is documented in Notion."
+        ],
+        "correctAnswer": 2,
+        "explanation": "Câu C đúng: 'each' → singular (has). Câu A: have + yesterday (sai), nên Past Simple. Câu B: 'need' = state verb. Câu D: 'criteria' = plural → are."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Rewrite cho professional: 'We are needing your feedback. The team are working hard. We have shipped 3 features last week.'",
+        "sampleAnswer": "We need your feedback at your earliest convenience. The team is working hard on the remaining items, and we shipped 3 features last week as planned.",
+        "evaluationCriteria": [
+          "Sửa 'are needing' → 'need' (state verb)",
+          "Sửa 'team are' → 'team is' (US singular)",
+          "Sửa 'have shipped...yesterday' → 'shipped...last week' (Past Simple cho mốc cụ thể)"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Rewrite cho professional: 'Each member have their tasks. The data are showing an issue. By the time you will check the dashboard, we will fix it.'",
+        "sampleAnswer": "Each team member has their own assigned tasks. The data shows a clear issue with the checkout funnel, and by the time you check the dashboard tomorrow, we will have already deployed a fix.",
+        "evaluationCriteria": [
+          "Sửa 'each member have' → 'each member has' (each = singular)",
+          "Sửa 'data are showing' → 'data shows' (business singular)",
+          "Sửa 'by the time you will check' → 'by the time you check' + Future Perfect 'will have deployed'"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 1 đoạn email status (3-4 câu) cho client — chú ý tránh hết 5 lỗi phổ biến (state verbs + -ing, SV agreement, perfect vs past, word order với always, future markers).",
+        "sampleAnswer": "We understand the timeline pressure for the Q4 launch and our engineering team is fully focused on closing the remaining gaps. So far this sprint, we have merged 8 PRs and the QA team has been validating the new flows for the past 4 days. By next Friday, we will have completed the integration testing, and we are always available for a quick sync if you need a deeper walkthrough.",
+        "evaluationCriteria": [
+          "KHÔNG dùng state verbs ở Continuous (understand, need, prefer giữ Simple)",
+          "Collective nouns (team, QA team) dùng singular verb (US English)",
+          "Phân biệt Present Perfect (have merged, đã có kết quả) vs Past Simple (mốc cụ thể) — word order 'are always available' đúng"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w08-d03",
+    "week": 8,
+    "day": 3,
+    "order": 38,
+    "title": "Daily standup — yesterday, today, blockers (mixed tenses)",
+    "technicalName": "Standup Language Drill",
+    "estimatedMinutes": 30,
+    "conceptMd": "Daily standup có cấu trúc 3 phần — mỗi phần thường dùng thì khác nhau. Đây là pattern bạn lặp lại mỗi sáng.\n\n**Cấu trúc chuẩn:**\n\n**1. Yesterday → Past Simple** (sự kiện hoàn tất tại thời điểm cụ thể)\n- *Yesterday, I **finished** the API contract for the search endpoint and **merged** the PR.*\n- *I **reviewed** Mai's PR and **left** 2 comments on the cache strategy.*\n\n**2. Today → Present Continuous** (đang làm hoặc sắp làm trong ngày) HOẶC **going to + V** (kế hoạch ngày)\n- *Today, I **am pairing** with Nam on the database migration.*\n- *I **am going to start** the load test this afternoon.*\n\n**3. Blockers → Present Simple / Present Continuous / Present Perfect** tùy ngữ cảnh:\n- *I **am waiting** for the design assets from Linh.* (đang chờ)\n- *I **need** access to the staging DB.* (state verb)\n- *I **haven't received** the API key yet.* (Present Perfect negative)\n\n**4. Optional — what's next (rest of week):** Future Continuous / Future Perfect\n- *By Friday, I **will have finished** the regression test setup.*\n\n**Common patterns:**\n\n- *Yesterday I **closed** 3 tickets. Today I **am working** on the dashboard. I **am blocked** on the staging access.*\n- *I **shipped** the hotfix at 4 PM yesterday. This morning I **am writing** the post-mortem. No blockers.*\n\n**Lưu ý:** state verbs (need, want, understand) luôn Simple kể cả trong context 'đang'.\n\n(tên kỹ thuật: Standup Language Drill — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "Standup mở đầu: 'Yesterday I ___ the auth refactor PR.'",
+        "options": [
+          "merge",
+          "merged",
+          "am merging",
+          "have merged"
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Yesterday' = mốc cụ thể quá khứ → Past Simple (merged)."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Standup giữa câu: 'Today I ___ with Mai on the search feature.'",
+        "options": [
+          "pair",
+          "pairs",
+          "am pairing",
+          "paired"
+        ],
+        "correctAnswer": 2,
+        "explanation": "'Today + đang làm' → Present Continuous (am pairing)."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "Standup blocker: 'I ___ the API documentation from the integration team for 2 days.' (vẫn chưa nhận được)",
+        "options": [
+          "wait",
+          "am waiting",
+          "have been waiting",
+          "waited"
+        ],
+        "correctAnswer": 2,
+        "explanation": "'For 2 days' + vẫn đang chờ → Present Perfect Continuous (have been waiting) — nhấn duration."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Standup nào tự nhiên nhất?",
+        "options": [
+          "Yesterday I am closing 3 tickets. Today I work on dashboard. I am needing access.",
+          "Yesterday I closed 3 tickets. Today I am working on the dashboard. I need access to staging.",
+          "Yesterday I close 3 tickets. Today I am work on dashboard. I needing access.",
+          "Yesterday I have closed 3 tickets. Today I will work on dashboard. I am needing access."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Past Simple (closed) cho yesterday + Present Continuous (am working) cho today + state verb (need) ở Simple. Câu A và D sai 'am needing'."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Standup blocker negative: 'I ___ the design assets yet.'",
+        "options": [
+          "don't receive",
+          "am not receiving",
+          "haven't received",
+          "didn't receive"
+        ],
+        "correctAnswer": 2,
+        "explanation": "'Yet' = chưa nhận được cho đến hiện tại → Present Perfect negative (haven't received)."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "Standup forward-looking: 'By end of this week, I ___ ___ the full integration test suite.'",
+        "options": [
+          "will / write",
+          "am / writing",
+          "will have / written",
+          "have / written"
+        ],
+        "correctAnswer": 2,
+        "explanation": "'By end of this week' + hoàn tất trước mốc → Future Perfect (will have written)."
+      },
+      {
+        "id": "r7",
+        "type": "multiple-choice",
+        "question": "Standup nào KHÔNG có lỗi?",
+        "options": [
+          "Yesterday I deploy v3. Today I monitor. I am needing more logs.",
+          "Yesterday I deployed v3 to production. Today I am monitoring the metrics. I need more logs for the new endpoints.",
+          "Yesterday I have deployed v3. Today I am monitor. I needing logs.",
+          "Yesterday I am deploying v3. Today I monitor. I need logs."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Past Simple (deployed yesterday) + Present Continuous (am monitoring today) + state verb (need) ở Simple. Câu A, C, D đều sai ít nhất 1 thì."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 standup ngắn (3 câu) theo cấu trúc: Yesterday (Past Simple) + Today (Present Continuous) + Blocker (Present Simple với state verb).",
+        "sampleAnswer": "Yesterday, I finished the user search API and merged the PR after review. Today, I am writing the integration tests and validating edge cases on staging. I need access to the production analytics dashboard to verify the new query performance.",
+        "evaluationCriteria": [
+          "Yesterday: Past Simple (V-ed / V2)",
+          "Today: Present Continuous (am/is/are + V-ing)",
+          "Blocker: dùng state verb (need / want / require) ở Present Simple — KHÔNG 'am needing'"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 standup nhấn duration của blocker (đã chờ X ngày) — dùng Present Perfect Continuous + Present Perfect negative.",
+        "sampleAnswer": "Yesterday, I drafted the API spec for the new export feature. Today, I am preparing the technical RFC document. I have been waiting for the security team's review for 4 days now and haven't received any feedback yet — could someone help unblock this?",
+        "evaluationCriteria": [
+          "Yesterday: Past Simple, Today: Present Continuous",
+          "Blocker câu 1: Present Perfect Continuous 'have been waiting for X days'",
+          "Blocker câu 2: Present Perfect negative 'haven't received...yet'"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 1 standup đầy đủ (4 câu) kết hợp: Yesterday (Past Simple) + Today (Present Continuous) + Blocker (Present Perfect Continuous) + Forward-looking (Future Perfect).",
+        "sampleAnswer": "Yesterday, I closed the 3 P1 bugs from last week's QA cycle and shipped the hotfix to production at 5 PM. Today, I am pairing with Nam on the database connection pool tuning. We have been hitting intermittent timeouts under load for the past 2 sprints, and the root cause is still unclear. By end of this week, I will have completed a full performance profiling report so we can decide on the long-term fix.",
+        "evaluationCriteria": [
+          "Yesterday: Past Simple với mốc cụ thể (yesterday at X PM)",
+          "Today: Present Continuous + Blocker: Present Perfect Continuous với 'for X days/sprints'",
+          "Forward-looking: 'By end of week' + Future Perfect 'will have + V3'"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w08-d04",
+    "week": 8,
+    "day": 4,
+    "order": 39,
+    "title": "Kể sprint retrospective — quá khứ, hiện tại, tương lai trong cùng câu chuyện",
+    "technicalName": "Sprint Retrospective Storytelling",
+    "estimatedMinutes": 30,
+    "conceptMd": "Sprint retrospective là tình huống thường nhất bạn phải **mix nhiều thì trong cùng 1 đoạn**. Master pattern này = communication skill jump 1 level.\n\n**Cấu trúc retrospective (3 phần):**\n\n**1. What happened (sprint vừa rồi) → Past Simple + Past Continuous + sequence markers**\n- *At the start of the sprint, we **scoped** 8 stories. While the backend team **was refactoring** the payment service, the frontend team **was finalizing** the new dashboard. Eventually, we **shipped** 6 stories and **descoped** 2.*\n\n**2. Where we are now (hiện tại / kết quả) → Present Simple + Present Perfect**\n- *Our team **is currently** in a stable rhythm. We **have closed** all P0 bugs and **are running** the post-release monitoring.*\n\n**3. What's next (sprint tới / xa hơn) → Future forms + going to**\n- *Next sprint, we **are going to focus** on the search feature. By end of next sprint, we **will have completed** the integration with the new SSO provider.*\n\n**Pattern đầy đủ (example):**\n\n> *Last sprint **was** challenging but productive. We **scoped** 8 stories and **delivered** 6. While the backend team **was migrating** the auth service, the frontend team **was finalizing** the design system tokens. We **have learned** that 8 stories per sprint **is** too aggressive for our current capacity. Next sprint, we **are going to scope** 6 stories with explicit buffer time, and by end of Q4 we **will have established** a stable velocity baseline.*\n\n**Markers thường dùng:** at the start of, while, eventually, currently, so far, looking ahead, going forward.\n\n(tên kỹ thuật: Sprint Retro Storytelling — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "Retro mở đầu: 'Last sprint we ___ 8 stories and ___ 6.'",
+        "options": [
+          "scope / deliver",
+          "scoped / delivered",
+          "have scoped / have delivered",
+          "are scoping / are delivering"
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Last sprint' = quá khứ hoàn tất → Past Simple (scoped, delivered)."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Retro giữa: 'We ___ that 8 stories per sprint ___ too aggressive.' (insight rút ra, vẫn đúng tới hiện tại)",
+        "options": [
+          "learned / was",
+          "have learned / is",
+          "learn / is",
+          "are learning / was"
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Đã rút ra insight và vẫn đúng tới hiện tại' → Present Perfect (have learned). Insight đó vẫn đúng bây giờ → 'is'."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "While the backend team ___ the migration, the QA team ___ a parallel regression suite.",
+        "options": [
+          "ran / ran",
+          "was running / was running",
+          "ran / was running",
+          "was running / ran"
+        ],
+        "correctAnswer": 1,
+        "explanation": "2 actions kéo dài song song trong quá khứ → cả 2 Past Continuous. 'While' báo hiệu duration."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Retro forward-looking: 'Next sprint, we ___ on the search feature, and by sprint end we ___ ___ the v1.'",
+        "options": [
+          "focus / will / ship",
+          "are going to focus / will have / shipped",
+          "will focus / will be / shipping",
+          "focus / will have / ship"
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Are going to focus' = plan có chủ ý (Going to + V). 'By sprint end' + hoàn tất → Future Perfect (will have shipped)."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Đoạn retro nào kể chuyện tự nhiên nhất?",
+        "options": [
+          "Sprint was hard. We ship 4 features. We will ship more next time.",
+          "Last sprint was challenging but productive. We delivered 6 of 8 stories. We have learned to scope more realistically. Next sprint we are going to add buffer time.",
+          "Last sprint we are challenging. We deliver 6 stories. We learning to scope.",
+          "Last sprint is challenge. We are delivering 6 stories. Next sprint will be better."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Câu B mix đúng 3 thì: Past Simple (was, delivered) + Present Perfect (have learned) + Going to (next sprint plan)."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "So far this quarter, we ___ 18 features ___ production, and by end of Q4 we ___ ___ at least 8 more.",
+        "options": [
+          "shipped / to / will / ship",
+          "have shipped / to / will have / shipped",
+          "ship / to / will / ship",
+          "are shipping / to / will be / shipping"
+        ],
+        "correctAnswer": 1,
+        "explanation": "'So far this quarter' = từ đầu Q tới nay → Present Perfect (have shipped). 'By end of Q4' + hoàn tất → Future Perfect (will have shipped)."
+      },
+      {
+        "id": "r7",
+        "type": "multiple-choice",
+        "question": "Retro phần 'where we are now' — câu nào tự nhiên nhất?",
+        "options": [
+          "Our team currently is in stable rhythm. We have closed P0 bugs.",
+          "Our team is currently in a stable rhythm. We have closed all P0 bugs and are running post-release monitoring.",
+          "Our team is currently in stable rhythm. We closed all P0 bugs yesterday.",
+          "Our team currently in stable rhythm. We close all P0 bugs."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Word order: 'is currently' đúng. Present Perfect (have closed) cho kết quả tích lũy + Present Continuous (are running) cho action đang diễn ra."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 2 câu mở đầu retro: câu 1 mô tả 1 sự kiện đã xảy ra (Past Simple) + câu 2 mô tả 2 workstream song song trong sprint (Past Continuous với 'while').",
+        "sampleAnswer": "Last sprint, we kicked off the Q4 release cycle and onboarded 2 new engineers to the payment team. While the backend team was migrating the legacy webhook service, the QA team was building the new contract testing framework in parallel.",
+        "evaluationCriteria": [
+          "Câu 1: Past Simple cho sự kiện hoàn tất ở quá khứ",
+          "Câu 2: 'While + Past Continuous + Past Continuous' cho 2 workstream song song",
+          "Có context cụ thể (team name, deliverable, sprint identifier)"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 2 câu phần 'where we are now' — câu 1 dùng Present Perfect (kết quả tích lũy), câu 2 dùng Present Continuous (đang làm hiện tại).",
+        "sampleAnswer": "So far this sprint, we have closed all 5 P0 bugs from the last release and have onboarded 1 enterprise client to the new dashboard. The team is currently running soak tests on the search feature and preparing the release notes for next Friday's deployment.",
+        "evaluationCriteria": [
+          "Câu 1: Present Perfect với 'so far / already / since' cho kết quả tích lũy",
+          "Câu 2: Present Continuous (is/are + V-ing) cho action đang diễn ra",
+          "Có ít nhất 1 số liệu cụ thể hoặc deliverable name"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 1 đoạn retro đầy đủ (4-5 câu) cho client integration: phần What happened (Past Simple + Past Continuous), Where we are now (Present Perfect + Present Continuous), What's next (Going to + Future Perfect).",
+        "sampleAnswer": "Last sprint, we kicked off the Stripe billing integration and shipped the initial webhook handler to staging. While the backend team was building the subscription logic, the frontend team was finalizing the billing dashboard mockups with your design lead. So far, we have completed 70% of the integration scope and are currently running end-to-end tests across all subscription tiers. Next sprint, we are going to focus on edge cases like proration and failed payments, and by end of next sprint we will have shipped the full v1 to production for your beta customers.",
+        "evaluationCriteria": [
+          "Phần What happened: Past Simple + Past Continuous (với 'while')",
+          "Phần Where we are now: Present Perfect ('so far we have...') + Present Continuous ('are currently running')",
+          "Phần What's next: 'Going to + V' cho plan + Future Perfect 'by + mốc + will have + V3' cho commitment"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w08-d05",
+    "week": 8,
+    "day": 5,
+    "order": 40,
+    "title": "Capstone — viết project update email 5 đoạn tích hợp tất cả thì",
+    "technicalName": "Phase 1 Capstone — Full Tense Integration",
+    "estimatedMinutes": 40,
+    "conceptMd": "Capstone của Phase 1. Hôm nay viết **1 email project update đầy đủ 5 đoạn** gửi senior stakeholder bên client. Đây là dạng email thường nhất bạn sẽ viết trong vai trò PM.\n\n**Cấu trúc 5 đoạn (chuẩn enterprise):**\n\n**Đoạn 1 — Context & opener (Present Simple / Present Perfect):**\n- Mô tả tình hình chung và kết quả tích lũy từ đầu dự án.\n- *Our team **has been partnering** with your engineering org **since** January, and we **are now** at the midpoint of the Q4 deliverables.*\n\n**Đoạn 2 — Last period recap (Past Simple + Past Continuous + sequence markers):**\n- Kể chuyện sprint vừa rồi: deliverables, sự cố, parallel workstreams.\n- *Last sprint, we **shipped** 6 features. While we **were running** UAT, we **discovered** an edge case in...*\n\n**Đoạn 3 — Current state (Present Continuous + Present Perfect Continuous):**\n- Mô tả việc team đang làm + duration của ongoing efforts.\n- *We **are currently scaling** the new search service. We **have been monitoring** the latency for the past 2 weeks.*\n\n**Đoạn 4 — Upcoming (Future Continuous + Future Perfect):**\n- Cam kết deliverable và timeline với mốc cụ thể.\n- *Throughout next sprint, we **will be running** load tests. By end of Q4, we **will have completed**...*\n\n**Đoạn 5 — Ask & closing (State verbs ở Present Simple + lịch sự):**\n- Xin feedback / approval / sync, lịch sự.\n- *We **understand** your priorities and **appreciate** the close partnership. **Will you be joining** the demo on Friday?*\n\n**Pro tips:**\n- Mỗi đoạn 2-3 câu, KHÔNG dài.\n- State verbs (understand, appreciate, know, need) → luôn Simple.\n- Tránh 5 lỗi phổ biến đã học Day 2.\n\n(tên kỹ thuật: Phase 1 Capstone — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "Email opener — câu nào tự nhiên cho 'từ tháng 1 đến nay'?",
+        "options": [
+          "We are partnering with your team since January.",
+          "We have been partnering with your team since January.",
+          "We partner with your team since January.",
+          "We partnered with your team since January."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Since January + đến nay vẫn đang' → Present Perfect Continuous (have been partnering)."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Đoạn recap: 'Last sprint, we ___ 6 features. While we ___ UAT, we ___ an edge case.'",
+        "options": [
+          "ship / run / discover",
+          "shipped / were running / discovered",
+          "have shipped / were running / have discovered",
+          "shipped / ran / discovered"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Past Simple (shipped, discovered) + Past Continuous với while (were running). Edge case = sự kiện điểm chen vào context UAT đang chạy."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "Đoạn current: 'We ___ the search service, and we ___ ___ ___ the latency for 2 weeks.'",
+        "options": [
+          "are scaling / are / / monitoring",
+          "scale / have / been / monitoring",
+          "are scaling / have / been / monitoring",
+          "scale / are / / monitoring"
+        ],
+        "correctAnswer": 2,
+        "explanation": "'Are scaling' = đang làm (Present Continuous). 'For 2 weeks + vẫn đang làm' → Present Perfect Continuous (have been monitoring)."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Đoạn upcoming — câu cam kết nào tự nhiên nhất?",
+        "options": [
+          "By end of Q4, we will deliver all features and we will monitor them.",
+          "By end of Q4, we will have delivered all features and we will be monitoring them in production.",
+          "By end of Q4, we deliver all features and we monitor them.",
+          "By end of Q4, we are delivering all features."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Future Perfect (will have delivered) cho hoàn tất + Future Continuous (will be monitoring) cho action đang diễn ra trong khoảng đó."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Đoạn closing — câu nào lịch sự nhất?",
+        "options": [
+          "We are understanding your priorities. Will you join the demo?",
+          "We understand your priorities and appreciate the partnership. Will you be joining the demo on Friday?",
+          "We understand priorities. You will join the demo?",
+          "We are understanding priorities. You joining demo?"
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Understand, appreciate' = state verbs ở Simple. 'Will you be joining' = polite enquiry (Future Continuous)."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "Email opener kết hợp: 'Our team ___ ___ this account for 9 months, and so far we ___ 4 major releases.'",
+        "options": [
+          "have / managed / shipped",
+          "has / been managing / have shipped",
+          "is / managing / shipped",
+          "are / managing / are shipping"
+        ],
+        "correctAnswer": 1,
+        "explanation": "'For 9 months + vẫn đang' → Present Perfect Continuous (has been managing). 'So far' + kết quả tích lũy → Present Perfect (have shipped). Note: 'team' = singular (US) → 'has'."
+      },
+      {
+        "id": "r7",
+        "type": "multiple-choice",
+        "question": "Câu transition từ 'current state' sang 'upcoming' — câu nào natural nhất?",
+        "options": [
+          "Looking ahead, we are going to focus on stability throughout next sprint, and by sprint end we will have closed all remaining P1 bugs.",
+          "Looking ahead, we focus on stability, and by sprint end we close P1 bugs.",
+          "Looking ahead, we will be focus on stability, and by sprint end we will closed P1 bugs.",
+          "Looking ahead, we are focusing on stability now, and by sprint end we will closing P1 bugs."
+        ],
+        "correctAnswer": 0,
+        "explanation": "'Going to + V' cho plan, 'throughout next sprint' kéo dài (OK với going to). 'By sprint end' + hoàn tất → Future Perfect."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 đoạn opener (2 câu) cho project update email — dùng Present Perfect Continuous (since...) + Present Perfect (so far...).",
+        "sampleAnswer": "Our team has been partnering with your engineering org since January, and we are now at the midpoint of the Q4 deliverables. So far, we have shipped 12 features, onboarded 3 enterprise clients to the new platform, and reduced average API latency by 40%.",
+        "evaluationCriteria": [
+          "Câu 1: Present Perfect Continuous với 'since + mốc' (since January, since Q1)",
+          "Câu 2: Present Perfect với 'so far' + ≥2 metrics/deliverables cụ thể",
+          "Tone professional, phù hợp gửi senior stakeholder"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 đoạn recap (3 câu) cho last sprint — dùng Past Simple cho deliverables, Past Continuous (với 'while') cho parallel workstreams, sequence markers (initially / eventually) cho timeline.",
+        "sampleAnswer": "Last sprint was the most productive cycle of the quarter. Initially, we scoped 8 stories and quickly aligned on priorities during the planning session. While the backend team was rebuilding the notification service, the frontend team was integrating the new design system, and we eventually shipped 7 stories and deferred 1 to next sprint due to a third-party dependency delay.",
+        "evaluationCriteria": [
+          "Past Simple cho deliverables hoàn tất (scoped, shipped, deferred)",
+          "Past Continuous với 'while' cho 2 workstream song song",
+          "Có ≥2 sequence markers (initially, meanwhile, eventually, finally)"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 1 email update đầy đủ 5 đoạn (mỗi đoạn 2-3 câu) cho client senior stakeholder, tích hợp ít nhất 6 thì khác nhau: Present Perfect Continuous, Present Perfect, Past Simple, Past Continuous, Present Continuous, Future Continuous, Future Perfect, Going to.",
+        "sampleAnswer": "Hi Sarah,\n\nOur team has been partnering with your platform org since January, and we are at the midpoint of the Q4 roadmap. So far, we have delivered 12 of the 18 committed features and have reduced average API latency from 220 ms to 95 ms across all production regions.\n\nLast sprint, we shipped the new merchant onboarding flow and migrated 8 enterprise tenants to the redesigned dashboard. While the backend team was running the multi-region data backfill, the QA team was validating the new permission model in parallel, which let us close the sprint with all committed stories delivered.\n\nThis week, our team is focused on the search and analytics workstreams. We have been load-testing the new search service for the past 5 days, and early results show a 3x throughput improvement at p99.\n\nThroughout next sprint, we are going to harden the analytics pipeline, and our SRE team will be monitoring the rollout in 24/7 shifts. By end of Q4, we will have completed all 18 features and will have onboarded the remaining 4 enterprise tenants per our agreed roadmap.\n\nWe understand the Q1 launch is a critical milestone for your team, and we appreciate the tight collaboration with your engineering leads. Will you be joining the sprint review on Friday at 3 PM, or would you prefer that we send an async walkthrough video instead?\n\nBest,\nLuong",
+        "evaluationCriteria": [
+          "Có đủ 5 đoạn (opener / recap / current / upcoming / closing), mỗi đoạn 2-3 câu",
+          "Tích hợp ≥6 thì khác nhau (Present Perfect Continuous, Present Perfect, Past Simple, Past Continuous, Present Continuous, Future Continuous, Future Perfect, Going to)",
+          "KHÔNG mắc 5 lỗi phổ biến (state verbs + ing, SV agreement, perfect vs past với mốc cụ thể, word order always, future markers); state verbs (understand, appreciate, need) ở Simple"
+        ]
+      }
+    ]
+  }
+]

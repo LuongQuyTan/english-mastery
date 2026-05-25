@@ -1,0 +1,1345 @@
+[
+  {
+    "id": "w09-d01",
+    "week": 9,
+    "day": 1,
+    "order": 41,
+    "title": "Nói về khả năng hiện tại và quá khứ (can / could / could not)",
+    "technicalName": "Can / Could for Ability",
+    "estimatedMinutes": 25,
+    "conceptMd": "Khi muốn diễn đạt **khả năng** — làm được hay không làm được việc gì — dùng `can` (hiện tại / general) và `could` (quá khứ / general past).\n\n**1. Can / cannot (can't) — khả năng hiện tại:**\n\n- *Our team **can** support 3 concurrent deployments.* (năng lực hiện có)\n- *I **can't** commit to a Friday release without QA sign-off.* (không làm được)\n\n**2. Could / could not (couldn't) — khả năng chung trong quá khứ:**\n\n- *Before the CI upgrade, we **could** only run one pipeline at a time.* (năng lực cũ)\n- *We **couldn't** access the staging logs during the outage.* (không làm được tại thời điểm đó)\n\n**Cấu trúc:** `can / could + V (nguyên mẫu)` — KHÔNG có 'to', KHÔNG chia theo subject:\n\n- ✅ *She **can** ship today.*\n- ❌ *She cans ship today.* / *She can to ship today.*\n\n**Use case PM:**\n\n- Mô tả năng lực team trong proposal: *Our engineering team **can** deliver in 2-week sprints.*\n- Báo cáo limitation: *We **can't** roll back without the latest backup.*\n- Phản hồi client về quá khứ: *We **couldn't** reproduce the bug on staging yesterday.*\n\n**Lưu ý:** `could` cho **khả năng chung** trong quá khứ. Khi nói **làm được 1 lần cụ thể** thì dùng `was/were able to` (học Day 3).\n\n(tên kỹ thuật: Can / Could for Ability — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "Trong proposal, câu nào mô tả năng lực team tự nhiên nhất?",
+        "options": [
+          "Our team can to deliver 2 features per sprint.",
+          "Our team can deliver 2 features per sprint.",
+          "Our team cans deliver 2 features per sprint.",
+          "Our team can delivers 2 features per sprint."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Can' + V nguyên mẫu (không 'to', không chia). Cấu trúc đúng: can deliver."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Báo cáo limitation hiện tại cho client — câu nào tự nhiên?",
+        "options": [
+          "We don't can roll back without the backup.",
+          "We can't roll back without the latest backup.",
+          "We cannot to roll back without the backup.",
+          "We can rolling back without the backup."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Can't' (= cannot) + V nguyên mẫu. Modal verb không cần trợ động từ 'do'."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "Before we adopted feature flags, we ___ ship risky changes safely to a subset of users.",
+        "options": ["can't", "couldn't", "don't can", "didn't could"],
+        "correctAnswer": 1,
+        "explanation": "'Before we adopted' = quá khứ → 'couldn't' (= could not) cho năng lực không có trong quá khứ."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Email cho client về một việc team không làm được tuần trước — câu nào tự nhiên nhất?",
+        "options": [
+          "We can't reproduce the bug on staging last week.",
+          "We couldn't reproduce the bug on staging last week.",
+          "We not could reproduce the bug.",
+          "We didn't can reproduce the bug."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Last week' = quá khứ → 'couldn't'. Câu A sai vì 'can't' là hiện tại, không hợp với 'last week'."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Trong standup, báo cáo blocker hiện tại — câu nào tự nhiên?",
+        "options": [
+          "I cannot access the production database without VPN.",
+          "I cans not access the production database.",
+          "I am not can access the production database.",
+          "I don't can access the production database."
+        ],
+        "correctAnswer": 0,
+        "explanation": "'Cannot' (1 từ) hoặc 'can't' đều OK. 'I' + cannot + V nguyên mẫu — chuẩn modal verb."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "Our legacy auth service ___ handle only 100 requests per second, but the new one ___ scale to 10,000.",
+        "options": [
+          "could / can",
+          "can / could",
+          "cans / can",
+          "can / can"
+        ],
+        "correctAnswer": 0,
+        "explanation": "'Legacy' = đã thay rồi → quá khứ (could). 'The new one' = hiện tại (can). So sánh năng lực cũ vs mới."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 câu mô tả 1 năng lực hiện tại của team bạn cho client mới (dùng can + V).",
+        "sampleAnswer": "Our engineering team can ship production releases on a weekly cadence, and we can provide 24/7 incident response for any tier-1 issue on your platform.",
+        "evaluationCriteria": [
+          "Dùng cấu trúc 'can + V nguyên mẫu' đúng",
+          "Mô tả năng lực cụ thể (cadence, số liệu, scope) — không nói chung chung",
+          "Tone professional, phù hợp pitch cho client mới"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 câu báo cáo cho client 1 việc team KHÔNG làm được trong quá khứ — kèm lý do (dùng couldn't + V).",
+        "sampleAnswer": "We couldn't complete the load test last Friday because the staging cluster lost connectivity to the shared Redis instance for about 90 minutes.",
+        "evaluationCriteria": [
+          "Dùng 'couldn't + V nguyên mẫu' đúng",
+          "Có thời điểm quá khứ cụ thể (yesterday, last Friday, during the incident)",
+          "Có lý do/context rõ ràng để client hiểu, không phải lỗi do năng lực kém"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 1 câu so sánh năng lực cũ (couldn't) và năng lực mới (can) của team/hệ thống — sau 1 thay đổi nào đó.",
+        "sampleAnswer": "Before we migrated to the new CI platform, we could only run integration tests sequentially, but now we can run all 12 test suites in parallel and cut the build time from 45 to 8 minutes.",
+        "evaluationCriteria": [
+          "Có vế quá khứ với 'could/couldn't' và vế hiện tại với 'can'",
+          "Có ngữ cảnh thay đổi (migration, upgrade, refactor) rõ ràng",
+          "Có số liệu cụ thể để chứng minh sự cải tiến"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w09-d02",
+    "week": 9,
+    "day": 2,
+    "order": 42,
+    "title": "Yêu cầu lịch sự với client (Could you...? / Could I...?)",
+    "technicalName": "Could you / Could I for Polite Requests",
+    "estimatedMinutes": 25,
+    "conceptMd": "Trong tiếng Anh chuyên nghiệp, **`could`** dùng nhiều nhất KHÔNG phải để nói về quá khứ — mà để **yêu cầu lịch sự**. Đây là khác biệt cốt lõi với 'can'.\n\n**Mức độ lịch sự (từ casual → formal):**\n\n1. *Can you send me the spec?* — casual, OK với teammate thân\n2. *Could you send me the spec?* — lịch sự, OK với client / stakeholder\n3. *Could you please send me the spec?* — rất lịch sự, an toàn cho mọi context\n4. *Would you be able to send me the spec?* — formal nhất, dùng khi sensitive\n\n**Pattern 'Could you...?' — yêu cầu người khác:**\n\n- *Could you **review** the PR by EOD?* (nhờ teammate)\n- *Could you **share** the latest requirements?* (nhờ client)\n- *Could you **clarify** the acceptance criteria for story 4?*\n\n**Pattern 'Could I...?' — xin phép / xin được làm gì đó:**\n\n- *Could I **schedule** a 30-minute sync with your team tomorrow?*\n- *Could I **suggest** breaking this into 2 sprints?*\n- *Could I **get** your input on the rollback plan?*\n\n**Soften thêm bằng:**\n\n- 'please' (Could you please...?)\n- 'when you have a moment' / 'at your convenience'\n- 'if possible' / 'if that works for you'\n\n**Cẩn thận tone:** *Can you do this?* trong email cho client có thể bị đọc là demanding. Đổi sang **Could you** để diplomatic.\n\n(tên kỹ thuật: Could for Polite Requests — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "Email cho client xin clarification — câu nào lịch sự nhất?",
+        "options": [
+          "Send me the updated requirements.",
+          "Can you send me the updated requirements?",
+          "Could you please send me the updated requirements when you have a moment?",
+          "You should send the updated requirements."
+        ],
+        "correctAnswer": 2,
+        "explanation": "'Could you please ... when you have a moment' = polite + soften. 'Can you' OK nhưng thẳng hơn. 'Send me' (imperative) thiếu lịch sự cho client."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Xin phép đề xuất ý tưởng trong meeting với senior stakeholders — câu nào tự nhiên?",
+        "options": [
+          "I want to suggest breaking this into 2 sprints.",
+          "Could I suggest breaking this into 2 sprints?",
+          "Suggest breaking this into 2 sprints.",
+          "I will suggest breaking this into 2 sprints."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Could I suggest...?' = xin phép nhẹ nhàng để đưa ra ý tưởng. Diplomatic cho meeting có senior stakeholders."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "Slack message cho client PM: '___ you share the design files when you get a chance?'",
+        "options": ["Can", "Could", "Will", "Would"],
+        "correctAnswer": 1,
+        "explanation": "'Could' lịch sự nhất cho client communication async. 'Can' OK nhưng casual hơn."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Cùng nội dung yêu cầu — câu nào DIPLOMATIC nhất cho email gửi VP của client?",
+        "options": [
+          "Send the contract by Friday.",
+          "Can you send the contract by Friday?",
+          "Could you please send the contract by Friday, if possible?",
+          "Could you send the contract Friday?"
+        ],
+        "correctAnswer": 2,
+        "explanation": "'Could you please... if possible' = tone formal nhất với softener. Phù hợp khi gửi VP của client."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Trong daily standup với team thân, câu nào tự nhiên (không cần quá formal)?",
+        "options": [
+          "Could you please kindly review my PR if it would not inconvenience you?",
+          "Can you take a look at my PR when you have a sec?",
+          "You must review my PR.",
+          "Review my PR."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Với teammate thân, 'Can you... when you have a sec?' tự nhiên. Câu A quá formal cho context internal. C/D thiếu lịch sự."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "Email cho client: '___ ___ schedule a 30-minute call this week to align on scope?'",
+        "options": [
+          "Can I / /",
+          "Could I /",
+          "Could we",
+          "Will I"
+        ],
+        "correctAnswer": 2,
+        "explanation": "'Could we schedule...?' = vừa lịch sự vừa inclusive (we = chúng ta cùng). Tự nhiên cho client meeting request."
+      },
+      {
+        "id": "r7",
+        "type": "multiple-choice",
+        "question": "Phân biệt: 'Could you' (request) vs 'You could' (suggestion). Câu nào là REQUEST?",
+        "options": [
+          "You could ship this on Friday.",
+          "Could you ship this on Friday?",
+          "You could be on the next release.",
+          "We could ship by Friday."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Could you...?' (đảo ngữ) = yêu cầu. 'You could...' (không đảo) = đề xuất khả năng. Phân biệt rất quan trọng."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 email request ngắn cho client xin requirements bị thiếu (dùng 'Could you please...' + softener).",
+        "sampleAnswer": "Could you please share the updated acceptance criteria for the checkout flow when you have a moment? Having them by Wednesday would help us scope the remaining work for this sprint accurately.",
+        "evaluationCriteria": [
+          "Dùng 'Could you please + V nguyên mẫu' đúng cấu trúc",
+          "Có softener (when you have a moment / if possible / at your convenience)",
+          "Có nêu lý do / impact để client hiểu vì sao cần (timeline, scope, planning)"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 câu xin phép đề xuất 1 cách tiếp cận khác trong meeting với client (dùng 'Could I suggest...?').",
+        "sampleAnswer": "Could I suggest we tackle the high-risk integration in the first sprint and use the second sprint for polish? That way, we can validate the technical assumptions early and avoid surprises closer to the launch date.",
+        "evaluationCriteria": [
+          "Dùng 'Could I suggest + V-ing' hoặc 'Could I suggest we + V' đúng",
+          "Có nêu cụ thể đề xuất là gì (không nói chung chung)",
+          "Có nêu lý do / benefit của đề xuất để client thấy giá trị"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 1 đoạn 2 câu trong email cho client — câu 1 là REQUEST lịch sự ('Could you...'), câu 2 là OFFER giúp đỡ ('Could I help by...').",
+        "sampleAnswer": "Could you please confirm the production credentials are ready by Thursday so we can stay on track for the Monday cutover? In the meantime, could I help by drafting the runbook and rollback procedure for your security team to review in parallel?",
+        "evaluationCriteria": [
+          "Câu 1 dùng 'Could you...?' để request — có deadline / context rõ ràng",
+          "Câu 2 dùng 'Could I...?' để offer giúp đỡ chủ động",
+          "Tone diplomatic: vừa nhờ vừa offer, thể hiện partnership chứ không chỉ demand"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w09-d03",
+    "week": 9,
+    "day": 3,
+    "order": 43,
+    "title": "Khẳng định 1 lần làm được trong quá khứ (was/were able to)",
+    "technicalName": "Be Able To",
+    "estimatedMinutes": 25,
+    "conceptMd": "Khi muốn nói **làm được 1 việc CỤ THỂ trong quá khứ** (không phải khả năng chung), dùng `was/were able to` — KHÔNG dùng `could`.\n\n**Quy tắc cốt lõi (rất hay sai):**\n\n- ✅ *We **were able to** fix the bug within 2 hours.* (1 lần cụ thể, thành công)\n- ❌ *We **could** fix the bug within 2 hours.* (sai — could chỉ dùng cho khả năng chung)\n\n**Nhưng:** ở câu PHỦ ĐỊNH, cả 2 đều OK:\n\n- ✅ *We **couldn't** fix the bug yesterday.*\n- ✅ *We **weren't able to** fix the bug yesterday.*\n\n**3 use case business quan trọng:**\n\n1. **Báo cáo thành công cụ thể (1 lần):**\n   - *We **were able to** restore service within 30 minutes.*\n   - *I **was able to** secure budget approval from the CFO.*\n\n2. **Tương lai (will be able to):**\n   - *We **will be able to** ship the feature by Friday.*\n   - *With the new infra, we **will be able to** support 5x more traffic.*\n\n3. **Present perfect (have been able to):**\n   - *We **have been able to** reduce p95 latency by 40% this quarter.*\n\n**Cấu trúc:** `am/is/are/was/were/will be / have been + able to + V`\n\n**Khi nào dùng can/could vs be able to:**\n\n- Khả năng **chung** hiện tại/quá khứ → can / could\n- **1 lần cụ thể** trong quá khứ thành công → were able to\n- Các thì khác (future, perfect) → be able to\n\n(tên kỹ thuật: Be Able To — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "Báo cáo client về 1 incident đã xử lý xong — câu nào tự nhiên?",
+        "options": [
+          "We could restore service within 30 minutes.",
+          "We were able to restore service within 30 minutes.",
+          "We can restore service within 30 minutes.",
+          "We are able restore service within 30 minutes."
+        ],
+        "correctAnswer": 1,
+        "explanation": "1 lần cụ thể thành công trong quá khứ → 'were able to'. 'Could' chỉ dùng cho khả năng chung, không phải sự kiện đơn lẻ thành công."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Estimation cho client — câu nào tự nhiên nhất?",
+        "options": [
+          "We can able to ship by Friday.",
+          "We will be able to ship by Friday.",
+          "We could to ship by Friday.",
+          "We are can ship by Friday."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Tương lai → 'will be able to + V'. Cấu trúc đúng: subject + will be able to + V nguyên mẫu."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "After 3 weeks of investigation, the team finally ___ ___ ___ reproduce the intermittent crash.",
+        "options": [
+          "could to",
+          "was able to",
+          "were able to",
+          "can to"
+        ],
+        "correctAnswer": 2,
+        "explanation": "'The team' (US) = singular nhưng đi sau collective verb có thể plural — ở đây dùng 'were able to' phổ biến hơn vì hành động cụ thể của nhiều người. ('Was able to' cũng chấp nhận được.) Câu B sai vì hành động cụ thể không dùng 'could'."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Quý vừa rồi (đã kết thúc) team improve được performance — câu nào tự nhiên?",
+        "options": [
+          "Last quarter, we could reduce p95 latency by 40%.",
+          "Last quarter, we were able to reduce p95 latency by 40%.",
+          "Last quarter, we can reduce p95 latency by 40%.",
+          "Last quarter, we are able reduce p95 latency by 40%."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Thành tựu cụ thể trong quá khứ (last quarter) → 'were able to'. Câu A sai pattern dù grammar nhìn có vẻ OK."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Câu nào TƯƠNG ĐƯƠNG với 'We couldn't deploy yesterday'?",
+        "options": [
+          "We can't deploy yesterday.",
+          "We weren't able to deploy yesterday.",
+          "We don't able to deploy yesterday.",
+          "We not able to deploy yesterday."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Ở phủ định, 'couldn't' và 'weren't able to' tương đương. Cả 2 đều OK báo cáo việc KHÔNG làm được trong quá khứ."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "With the new caching layer, we ___ ___ ___ ___ handle 3x the traffic without scaling out.",
+        "options": [
+          "will be able to",
+          "can to able",
+          "could to",
+          "are can"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Tương lai (sau khi triển khai caching) → 'will be able to + V'."
+      },
+      {
+        "id": "r7",
+        "type": "multiple-choice",
+        "question": "Sprint review — báo cáo accomplishment cụ thể tốt nhất?",
+        "options": [
+          "This sprint, we could close 18 tickets.",
+          "This sprint, we were able to close 18 tickets despite losing 2 days to the staging outage.",
+          "This sprint, we can close 18 tickets.",
+          "This sprint, we are able close 18 tickets."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Accomplishment cụ thể trong sprint vừa rồi (đặc biệt là 'despite' something) → 'were able to'. Câu A sai vì 'could' không dùng cho thành tựu cụ thể."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 câu báo cáo client về 1 thành tựu cụ thể tuần này (dùng 'were able to' + impact).",
+        "sampleAnswer": "We were able to ship the new search functionality on Wednesday, two days ahead of the original estimate, by parallelizing the indexing work across two engineers.",
+        "evaluationCriteria": [
+          "Dùng 'were able to + V nguyên mẫu' đúng (không phải 'could')",
+          "Có thời điểm cụ thể trong quá khứ (this week, on Wednesday, last sprint)",
+          "Có thêm context giải thích vì sao làm được (kỹ thuật, người, quy trình)"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 câu cam kết tương lai với client về năng lực mới (dùng 'will be able to' + lý do).",
+        "sampleAnswer": "Once the new auth service is live next month, your team will be able to onboard new tenants in under 10 minutes instead of the current 2-day manual process.",
+        "evaluationCriteria": [
+          "Dùng 'will be able to + V nguyên mẫu' đúng",
+          "Có mốc thời gian trong tương lai (next month, by Q4, after the migration)",
+          "So sánh với hiện tại / quá khứ để làm rõ value (instead of, compared to)"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 1 câu báo cáo trong post-mortem: dùng 'were able to' cho phần fix thành công + 'weren't able to' cho phần chưa fix.",
+        "sampleAnswer": "During the incident, we were able to restore read traffic within 12 minutes by failing over to the standby database, but we weren't able to recover the 4 lost write transactions and will be reaching out to the affected customers individually this week.",
+        "evaluationCriteria": [
+          "Có cả 'were able to' (thành công) và 'weren't able to' (không thành công)",
+          "Có timeline / số liệu cụ thể trong cả 2 vế",
+          "Tone professional và transparent — báo cáo cả mặt được và chưa được"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w09-d04",
+    "week": 9,
+    "day": 4,
+    "order": 44,
+    "title": "Xin phép trong môi trường formal vs informal (can I / could I / may I)",
+    "technicalName": "Permission Requests (formality levels)",
+    "estimatedMinutes": 25,
+    "conceptMd": "Khi xin phép, chọn modal phù hợp với **context** — Slack với teammate khác email với VP của client.\n\n**3 mức độ formality (từ casual → formal):**\n\n1. **Can I...?** — casual, OK với teammate / Slack:\n   - *Hey, **can I** grab 10 minutes after standup?*\n\n2. **Could I...?** — neutral-polite, OK cho client async / email:\n   - ***Could I** push this PR after EOD review?*\n   - ***Could I** propose an alternative timeline for the launch?*\n\n3. **May I...?** — formal, OK cho exec / sensitive context:\n   - ***May I** suggest revisiting the scope before sign-off?*\n   - ***May I** ask which option your team prefers?*\n\n**Pattern phổ biến trong client communication:**\n\n- **Slack với teammate:** Can I review your draft tomorrow?\n- **Email cho client PM:** Could I get your input on the spec by Wednesday?\n- **Email cho client exec:** May I propose a 30-minute working session to align on priorities?\n\n**'May' có 2 nghĩa khác nhau:**\n\n- *May I help you?* (xin phép — formal)\n- *We **may** ship on Friday.* (khả năng — học Week 10)\n\n**Pattern formal nhất:** 'Would it be possible to...?' / 'Would you mind if I...?'\n\n- *Would it be possible to **reschedule** the demo to next Tuesday?*\n- *Would you mind if I **looped in** our security lead?*\n\n**Cẩn thận:** dùng 'Can I' với client exec có thể bị đọc là casual / unprofessional. Default cho email gửi client: **Could I** hoặc cao hơn.\n\n(tên kỹ thuật: Permission Modals — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "Slack DM cho teammate thân: xin 15 phút meeting nhanh — câu nào tự nhiên?",
+        "options": [
+          "May I respectfully request 15 minutes of your time?",
+          "Can I grab 15 minutes after standup?",
+          "Would it be possible to schedule a 15-minute meeting?",
+          "I demand 15 minutes."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Slack với teammate thân — 'Can I' phù hợp tone casual. Câu A quá formal cho context này; C OK nhưng hơi over."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Email cho client PM xin clarification — câu nào tự nhiên nhất?",
+        "options": [
+          "Can I get your input on the spec?",
+          "Could I get your input on the spec by Wednesday?",
+          "I need your input on the spec.",
+          "Give me your input on the spec."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Email với client → 'Could I' phù hợp tone professional. 'Can I' OK nhưng casual hơn. Câu C/D quá demanding."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "Email gửi VP của client trong escalation: '___ I propose a 30-minute working session to align on the new priorities?'",
+        "options": ["Can", "Could", "May", "Will"],
+        "correctAnswer": 2,
+        "explanation": "VP của client + escalation = formal context → 'May I' phù hợp nhất. 'Could I' cũng OK nhưng 'May I' nâng cao tone."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Câu nào quá CASUAL không phù hợp email gửi client exec?",
+        "options": [
+          "Could I propose an alternative approach?",
+          "May I share my concerns about the timeline?",
+          "Can I send you a quick draft to look at?",
+          "Would you mind if I looped in our security lead?"
+        ],
+        "correctAnswer": 2,
+        "explanation": "'Can I send you a quick' + 'to look at' = quá casual cho exec. 'Could I' + 'for your review' sẽ professional hơn."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Trong meeting với client + nội bộ — câu nào diplomatic nhất để đề xuất change?",
+        "options": [
+          "We should change the approach.",
+          "May I suggest revisiting the scope before we commit to the timeline?",
+          "Change the scope now.",
+          "I think we change the scope."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'May I suggest + V-ing' = diplomatic, mở đường cho đối thoại. Không áp đặt như 'we should' hay 'change now'."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "Most formal request: '___ ___ ___ ___ reschedule the demo to next Tuesday?'",
+        "options": [
+          "Can I to",
+          "Would it be possible to",
+          "May I to",
+          "Could you to"
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Would it be possible to + V nguyên mẫu' = pattern formal nhất khi xin thay đổi schedule với client."
+      },
+      {
+        "id": "r7",
+        "type": "multiple-choice",
+        "question": "Phân biệt 'May I help you?' (xin phép) vs 'We may ship Friday.' (khả năng) — câu nào là XIN PHÉP?",
+        "options": [
+          "Our deploy may fail.",
+          "May I ask which option you prefer?",
+          "It may rain tomorrow.",
+          "We may need more time."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Cấu trúc 'May I + V' (đảo ngữ) = xin phép. Câu A/C/D dùng 'may' theo nghĩa khả năng (sẽ học Week 10)."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 Slack message cho teammate xin phép join review meeting (tone casual, dùng 'Can I...?').",
+        "sampleAnswer": "Hey, can I join the architecture review at 3 PM today? I want to understand the new event-driven design before we kick off the implementation next sprint.",
+        "evaluationCriteria": [
+          "Dùng 'Can I + V nguyên mẫu' phù hợp tone casual",
+          "Có lý do cụ thể vì sao muốn join (không phải chỉ 'I want to join')",
+          "Tone tự nhiên cho Slack — ngắn gọn, không quá formal"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 email cho client PM xin phép loop thêm 1 engineer vào discussion (tone professional, dùng 'Could I...?').",
+        "sampleAnswer": "Could I bring our backend lead into the next planning call? She has been driving the API design and can answer technical questions on the integration approach directly.",
+        "evaluationCriteria": [
+          "Dùng 'Could I + V nguyên mẫu' đúng",
+          "Có lý do business cho việc loop thêm người (chuyên môn, ownership, efficiency)",
+          "Tone professional, phù hợp email cho client peer"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 1 email formal cho client exec (CTO/VP) trong tình huống escalation — dùng 'May I...?' hoặc 'Would it be possible to...?' để xin phép re-prioritize scope.",
+        "sampleAnswer": "May I propose a 20-minute call this week to revisit the Q4 roadmap together? With the new compliance requirements that landed last Friday, I believe we should align on which two features to prioritize before we commit the engineering team to the original delivery dates.",
+        "evaluationCriteria": [
+          "Dùng 'May I + V' hoặc 'Would it be possible to + V' phù hợp tone formal",
+          "Có context rõ ràng cho escalation (lý do vì sao cần align lại)",
+          "Tone respectful, không sound như đang demand hay đổ lỗi"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w09-d05",
+    "week": 9,
+    "day": 5,
+    "order": 45,
+    "title": "Tổng hợp Week 9 — viết email diplomatic với can / could / be able to",
+    "technicalName": "Week 9 Review",
+    "estimatedMinutes": 30,
+    "conceptMd": "Tuần này bạn đã học 4 use case của can / could / be able to. Tổng kết để dùng thành thạo trong client communication.\n\n**Decision tree khi viết email/message:**\n\n1. **Mô tả năng lực hiện tại của team** → can\n   - *Our team **can** deliver in 2-week sprints.*\n\n2. **Báo cáo limitation / quá khứ chung** → can't / couldn't\n   - *We **couldn't** access staging during the outage.*\n\n3. **Báo cáo thành công CỤ THỂ trong quá khứ** → were able to\n   - *We **were able to** restore service in 12 minutes.*\n\n4. **Cam kết tương lai** → will be able to\n   - *We **will be able to** ship by Friday.*\n\n5. **Yêu cầu lịch sự (request)** → Could you...? (+ please)\n   - ***Could you please** confirm by EOD?*\n\n6. **Xin phép theo formality:**\n   - Slack teammate → **Can I...?**\n   - Email client peer → **Could I...?**\n   - Email client exec → **May I...?** / **Would it be possible to...?**\n\n**Common mistakes trong client emails:**\n\n- ❌ *We could fix the bug yesterday.* → ✅ *We **were able to** fix the bug yesterday.*\n- ❌ *Can you send the contract by Friday?* (cho VP) → ✅ ***Could you please** send the contract by Friday?*\n- ❌ *We will can ship by Friday.* → ✅ *We **will be able to** ship by Friday.*\n- ❌ *I cans help.* → ✅ *I **can** help.* (modal không chia)\n\nTuần này luyện diplomatic email — biến request thẳng thừng thành professional.\n\n(tên kỹ thuật: Week 9 Review — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "Email gửi client có 1 lỗi — câu nào sai?",
+        "options": [
+          "We can support weekly releases.",
+          "We could fix the production bug yesterday in under an hour.",
+          "Could you please share the latest spec?",
+          "We will be able to deliver by Friday."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Thành công cụ thể trong quá khứ ('yesterday in under an hour') → BẮT BUỘC 'were able to', không phải 'could'. 'Could' chỉ dùng cho khả năng chung."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Rewrite cho diplomatic: 'Send me the API keys today.'",
+        "options": [
+          "Can you send me the API keys today?",
+          "Could you please share the API keys by EOD today so we can stay on track for tomorrow's cutover?",
+          "I demand the API keys today.",
+          "Send the API keys."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Could you please...' + softener (so we can stay on track) + business reason → diplomatic và đầy đủ. Câu A OK nhưng thiếu context."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "Despite the staging outage last Tuesday, our team ___ ___ ___ ship 12 of the 14 planned stories this sprint.",
+        "options": [
+          "could to",
+          "were able to",
+          "can",
+          "will can"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Thành tựu cụ thể trong sprint vừa rồi (despite + obstacle) → 'were able to'. 'Could' không phù hợp với sự kiện cụ thể."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Câu nào phù hợp NHẤT để xin phép trong email gửi VP của client?",
+        "options": [
+          "Can I move the meeting to next week?",
+          "May I propose rescheduling the meeting to next week to give your team more prep time?",
+          "I will move the meeting to next week.",
+          "Move the meeting to next week."
+        ],
+        "correctAnswer": 1,
+        "explanation": "VP của client → 'May I' formal nhất. Kèm lý do (give your team more prep time) làm câu professional và xét đến phía client."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Estimation cho tương lai — câu nào tự nhiên nhất?",
+        "options": [
+          "We will can deliver next month.",
+          "We can to deliver next month.",
+          "We will be able to deliver the migration next month, contingent on the infra approval landing this week.",
+          "We could deliver next month."
+        ],
+        "correctAnswer": 2,
+        "explanation": "'Will be able to + V' = future ability. Kèm điều kiện (contingent on...) để tone không over-commit."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "Status update: 'Our team ___ ___ resolve the incident in 25 minutes yesterday, and we ___ continue to maintain 99.95% uptime this quarter.'",
+        "options": [
+          "could / can",
+          "was able to / can",
+          "were able to / can",
+          "can / could"
+        ],
+        "correctAnswer": 2,
+        "explanation": "'Yesterday' + thành công cụ thể → 'were able to' (team là collective + multiple people = 'were'). 'This quarter' = năng lực hiện tại → can."
+      },
+      {
+        "id": "r7",
+        "type": "multiple-choice",
+        "question": "Email opening diplomatic nhất cho client?",
+        "options": [
+          "Could you please share an update when you have a moment? We are at a point where we would benefit from your input to keep things moving.",
+          "Send me an update.",
+          "Can you send update?",
+          "I need an update now."
+        ],
+        "correctAnswer": 0,
+        "explanation": "'Could you please + softener (when you have a moment) + business reason (to keep things moving)' = pattern diplomatic chuẩn."
+      },
+      {
+        "id": "r8",
+        "type": "multiple-choice",
+        "question": "Câu nào diplomatic nhất khi push-back về deadline với client?",
+        "options": [
+          "We can't deliver by Friday.",
+          "We won't deliver by Friday.",
+          "We weren't able to meet the original Friday date because of the dependency on your security review, but could we agree on Wednesday next week as the new target?",
+          "Friday is impossible."
+        ],
+        "correctAnswer": 2,
+        "explanation": "'Weren't able to' + lý do + 'could we agree' = diplomatic push-back với alternative. Không chỉ từ chối mà còn đề xuất giải pháp."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Rewrite cho diplomatic: 'Send me the spec. We can't do this in 1 sprint. We could fix the bug yesterday.'",
+        "sampleAnswer": "Could you please share the updated spec when you have a moment? Based on what we've seen so far, delivering everything in a single sprint would be tight — could we discuss splitting it into two? On a related note, our team was able to fix the priority-1 bug yesterday within 2 hours and confirmed it in production.",
+        "evaluationCriteria": [
+          "Sửa 'Send me' → 'Could you please share + softener'",
+          "Sửa 'can't do this in 1 sprint' → diplomatic phrasing + alternative ('could we discuss splitting it into two')",
+          "Sửa 'could fix' → 'was able to fix' (sự kiện cụ thể, thành công)"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 đoạn email (3 câu) cho client mới giới thiệu năng lực team — kết hợp 'can' (năng lực hiện tại), 'were able to' (case study quá khứ), 'will be able to' (cam kết tương lai).",
+        "sampleAnswer": "Our team can support full-cycle delivery from discovery through post-launch monitoring across web, mobile, and backend. Last year, we were able to take a similar enterprise SaaS rollout from kickoff to GA in 14 weeks, including SOC 2 readiness. With the dedicated team we are proposing for your engagement, we will be able to commit to a 2-week sprint cadence with bi-weekly demos starting from week 3.",
+        "evaluationCriteria": [
+          "Có ít nhất 1 câu 'can + V' cho năng lực hiện tại",
+          "Có ít nhất 1 câu 'were able to + V' cho case study quá khứ (số liệu cụ thể)",
+          "Có ít nhất 1 câu 'will be able to + V' cho cam kết tương lai (có timeline)"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 1 email escalation diplomatic cho client exec (CTO) — dùng 'May I...?' để propose alternative + 'Could you...?' để request action + 'were able to / weren't able to' để báo cáo progress trung thực.",
+        "sampleAnswer": "May I propose a short alignment call this week to revisit the launch timeline? Our team was able to complete the auth integration and the payment flow ahead of schedule, but we weren't able to finalize the analytics pipeline due to a blocking dependency on your data warehouse team. Could you please help connect us with the right contact on your side so we can unblock this and confirm a realistic go-live date together?",
+        "evaluationCriteria": [
+          "Dùng 'May I propose...?' để mở escalation respectful",
+          "Có cả 'were able to' (positive progress) và 'weren't able to' (blocker) — báo cáo trung thực",
+          "Dùng 'Could you please help...' để request hành động cụ thể từ client, không chỉ phàn nàn"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w10-d01",
+    "week": 10,
+    "day": 1,
+    "order": 46,
+    "title": "Diễn đạt khả năng có thể xảy ra (may / might / could + V)",
+    "technicalName": "May / Might / Could for Possibility",
+    "estimatedMinutes": 25,
+    "conceptMd": "Khi muốn nói **việc gì đó CÓ THỂ xảy ra trong hiện tại hoặc tương lai** — chưa chắc chắn — dùng `may`, `might`, hoặc `could`.\n\n**Cấu trúc:** `may / might / could + V (nguyên mẫu)`\n\n**3 modal — sắc thái khác nhau:**\n\n- **May** = khả năng ~50%, hơi formal:\n  *We **may** need an extra sprint to finalize the migration.*\n\n- **Might** = khả năng ~30-40%, thấp hơn may chút:\n  *The client **might** push back on the new pricing model.*\n\n- **Could** = khả năng tương tự might, nhưng nhấn 1 trong nhiều option:\n  *This **could** be a configuration issue — let me check the logs.*\n\n**Lưu ý:** sự khác biệt giữa 3 modal này NHỎ — trong client email thường dùng thay thế được nhau. Quan trọng là dùng đúng cấu trúc + đúng context.\n\n**3 use case PM quan trọng:**\n\n1. **Soften 1 estimate / dự đoán:**\n   - *The release **might** slip to Tuesday.* (mềm hơn 'will slip')\n\n2. **Đề xuất 1 trong nhiều giả thuyết / option:**\n   - *This **could** be a caching issue, or it **could** be a CDN config problem.*\n\n3. **Diplomatic acknowledgment về risk:**\n   - *Adding this scope **may** impact our Friday deadline.*\n\n**Phân biệt với 'will':**\n\n- *We **will** ship Friday.* (chắc chắn, commit)\n- *We **may** ship Friday.* (có khả năng, chưa chắc)\n- *We **might** ship Friday.* (khả năng thấp hơn)\n\nTrong client communication, dùng may/might/could để **không over-commit** khi còn rủi ro.\n\n(tên kỹ thuật: Modals for Possibility — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "Báo cáo client về risk với release — câu nào diplomatic nhất?",
+        "options": [
+          "The release will slip to Tuesday.",
+          "The release might slip to Tuesday if the QA cycle takes longer than expected.",
+          "The release slips to Tuesday.",
+          "The release is slipping to Tuesday."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Might slip + if...' = diplomatic acknowledgment về risk, không commit cứng vào việc slip. Câu A là chắc chắn slip (commitment có thể không cần thiết)."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Trong incident investigation — câu nào tự nhiên đề xuất 1 hypothesis?",
+        "options": [
+          "This is definitely a caching issue.",
+          "This could be a caching issue — let me check the logs to confirm.",
+          "This will be a caching issue.",
+          "This is being a caching issue."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Could be' = mở 1 hypothesis mà chưa khẳng định. Câu A quá chắc chắn khi chưa có evidence. Câu C/D sai tense."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "Adding the new compliance scope ___ impact our Friday deadline — let's discuss before committing.",
+        "options": ["will", "may", "can", "is"],
+        "correctAnswer": 1,
+        "explanation": "'May impact' = diplomatic acknowledgment about risk + mở đường cho discussion. 'Will impact' quá khẳng định."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Phân biệt: 'We will deploy Friday' vs 'We might deploy Friday.' — câu 2 nghĩa gì?",
+        "options": [
+          "Chắc chắn deploy Friday",
+          "Có khả năng deploy Friday, chưa chắc",
+          "Chắc chắn KHÔNG deploy Friday",
+          "Đang deploy Friday"
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Might' = khả năng, chưa chắc. 'Will' = chắc chắn / commitment. Trong PM context dùng might để không over-commit."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Câu nào SAI về cấu trúc?",
+        "options": [
+          "The client may approve the proposal.",
+          "The client might to approve the proposal.",
+          "The client could approve the proposal.",
+          "The client may not approve the proposal."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Modal verb + V nguyên mẫu — KHÔNG có 'to'. ❌ 'might to approve' / ✅ 'might approve'."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "Trong root cause analysis: 'The latency spike ___ ___ caused by the new query, or it ___ ___ a network issue.'",
+        "options": [
+          "may have / might be",
+          "may be / might be",
+          "could be / could be",
+          "will be / will be"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Đề xuất 2 hypothesis song song — 'could be ... or it could be ...' rất tự nhiên. Câu A dùng 'may have' nhưng cần PP (sẽ học D2)."
+      },
+      {
+        "id": "r7",
+        "type": "multiple-choice",
+        "question": "Trong estimation meeting, câu nào tự nhiên để diễn đạt 1 risk có thể xảy ra?",
+        "options": [
+          "We will definitely face issues with the legacy API.",
+          "We might run into compatibility issues with the legacy API given its age — worth budgeting buffer time.",
+          "We running into compatibility issues.",
+          "We have run into compatibility issues."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Might run into' = diplomatic flag risk + đề xuất buffer. Câu A quá khẳng định khi chưa biết chắc."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 câu báo cáo client về 1 risk có thể impact đến release (dùng 'may' hoặc 'might' để soften).",
+        "sampleAnswer": "The third-party payment provider migration may delay our Friday release by a day or two if their sandbox environment continues to return intermittent errors during integration testing.",
+        "evaluationCriteria": [
+          "Dùng 'may / might + V nguyên mẫu' đúng cấu trúc",
+          "Có nêu cụ thể risk là gì (không nói chung chung 'may have issues')",
+          "Có context / điều kiện để client hiểu vì sao có risk (if X, given Y, due to Z)"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 câu đề xuất 2 hypothesis trong incident investigation (dùng 'could be ... or could be ...').",
+        "sampleAnswer": "The spike in 500 errors could be related to the deploy we pushed at 2 PM, or it could be a downstream issue with the recently upgraded auth provider — let me check both before we decide on a rollback.",
+        "evaluationCriteria": [
+          "Có 2 hypothesis song song dùng 'could be ... or could be ...'",
+          "Cả 2 hypothesis đều plausible với context cụ thể",
+          "Có next step rõ ràng (let me check / will investigate) — không bỏ ngỏ"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 1 đoạn 2 câu diplomatic flag risk với client — câu 1 dùng 'may impact' để raise concern, câu 2 đề xuất giải pháp.",
+        "sampleAnswer": "Adding the new analytics requirement to the current sprint may impact our ability to finish the in-flight migration work on time and could introduce instability if we rush testing. Could we discuss either moving analytics to next sprint or descoping one of the smaller features so the team can absorb this change safely?",
+        "evaluationCriteria": [
+          "Câu 1: dùng 'may / might / could + V' để diplomatic flag risk",
+          "Câu 2: đề xuất giải pháp cụ thể (alternative, descoping, buffer)",
+          "Tone collaborative, không sound như đang đổ lỗi hay từ chối"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w10-d02",
+    "week": 10,
+    "day": 2,
+    "order": 47,
+    "title": "Suy đoán về quá khứ chưa chắc chắn (may/might have + V3)",
+    "technicalName": "May / Might Have for Past Possibility",
+    "estimatedMinutes": 25,
+    "conceptMd": "Khi muốn diễn đạt **suy đoán về 1 việc CÓ THỂ ĐÃ xảy ra trong quá khứ** — chưa chắc chắn — dùng `may have / might have / could have + V3`.\n\n**Cấu trúc:** `may / might / could + have + V3 (past participle)`\n\n**Ví dụ:**\n\n- *The error **may have been** caused by the recent deploy.* (có khả năng, chưa chắc)\n- *The client **might have missed** our email — let's resend.*\n- *The 5xx spike **could have been** triggered by the load test.*\n\n**3 use case PM cốt lõi:**\n\n1. **Post-mortem hypothesis:**\n   - *The pod **may have run** out of memory before crashing.*\n   - *The DB connection **could have timed out** during the migration.*\n\n2. **Giải thích diplomatic về việc thiếu sót:**\n   - *I **may have missed** the latest spec — could you resend?*\n   - *The notification **might have been** stuck in our spam filter.*\n\n3. **Suy đoán hành vi client / user:**\n   - *The user **might have abandoned** the flow because of the slow page load.*\n\n**Phân biệt với Past Simple:**\n\n- *The deploy **caused** the issue.* (chắc chắn — chỉ dùng khi có evidence)\n- *The deploy **may have caused** the issue.* (suy đoán — phù hợp khi đang investigation)\n\n**Negative — 'may not have' / 'might not have' (ít gặp 'couldn't have'):**\n\n- *The client **may not have seen** our update.*\n- *We **might not have provisioned** enough capacity for peak.*\n\n**'Couldn't have + V3'** = chắc chắn KHÔNG thể đã xảy ra (rất mạnh):\n\n- *The bug **couldn't have been** in our code — we only deployed config changes.*\n\n(tên kỹ thuật: Modal Perfect for Past — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "Trong post-mortem hypothesis — câu nào tự nhiên?",
+        "options": [
+          "The pod may run out of memory before crashing.",
+          "The pod may have run out of memory before crashing — the logs show a steady memory climb.",
+          "The pod may has run out of memory.",
+          "The pod may to have run out of memory."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Cấu trúc: may/might/could + have + V3. Suy đoán về việc đã xảy ra trong quá khứ → 'may have run'."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Diplomatic giải thích cho client khi bạn không nhớ email — câu nào tốt nhất?",
+        "options": [
+          "I didn't see your email.",
+          "I may have missed your latest message — could you forward it again?",
+          "Your email may not be sent.",
+          "I will miss your email."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'May have missed' = diplomatic suy đoán (nhận trách nhiệm nhẹ + mở đường để client resend) — phù hợp tone professional."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "The user ___ ___ ___ the checkout flow because of the slow page load — we saw a 60% drop-off at step 3.",
+        "options": [
+          "might has abandoned",
+          "might have abandoned",
+          "might to abandon",
+          "might abandoned"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Cấu trúc: might + have + V3 (past participle of 'abandon' = abandoned)."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Phân biệt: 'The deploy caused the issue' vs 'The deploy may have caused the issue.'",
+        "options": [
+          "Nghĩa giống hệt nhau",
+          "Câu 1 = khẳng định (có evidence); Câu 2 = suy đoán (chưa chắc)",
+          "Câu 1 = quá khứ; Câu 2 = tương lai",
+          "Câu 2 sai grammar"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Past Simple = khẳng định/biết chắc. 'May have + V3' = suy đoán/đang investigation. Quan trọng để tone đúng trong post-mortem."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Trong RCA, câu nào diễn đạt 'chắc chắn KHÔNG phải do code của team'?",
+        "options": [
+          "The bug may have been in our code.",
+          "The bug could have been in our code.",
+          "The bug couldn't have been in our code — we only deployed config changes that day.",
+          "The bug must be in our code."
+        ],
+        "correctAnswer": 2,
+        "explanation": "'Couldn't have + V3' = khẳng định mạnh rằng việc đó không thể xảy ra. Câu A/B là 'có khả năng đã'."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "The notification ___ ___ ___ in your spam filter — could you check?",
+        "options": [
+          "might have ended up",
+          "might end up",
+          "may has ended up",
+          "might to end up"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Suy đoán việc đã xảy ra trong quá khứ → 'might have + V3' (ended up). Cấu trúc đúng để diplomatic flag possibility."
+      },
+      {
+        "id": "r7",
+        "type": "multiple-choice",
+        "question": "Câu nào SAI trong post-mortem doc?",
+        "options": [
+          "The cache may have served stale data for about 15 minutes.",
+          "The cache might have invalidated incorrectly during the deploy.",
+          "The cache could have caused the issue.",
+          "The cache may caused the issue."
+        ],
+        "correctAnswer": 3,
+        "explanation": "'May caused' sai — phải là 'may have caused' (modal + have + V3). Đây là lỗi rất hay gặp."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 câu hypothesis trong post-mortem về 1 incident (dùng 'may have / might have + V3' + evidence).",
+        "sampleAnswer": "The database connection pool may have been exhausted by the long-running migration query, which is consistent with the timeout errors we saw spike around 2:30 PM.",
+        "evaluationCriteria": [
+          "Dùng cấu trúc 'may have / might have / could have + V3' đúng",
+          "Có context / evidence cho hypothesis (consistent with X, given Y, the logs show Z)",
+          "Tone investigative, không khẳng định chắc khi chưa có root cause"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 reply diplomatic cho client khi bạn không thấy email họ gửi (dùng 'may have missed' + đề xuất resend).",
+        "sampleAnswer": "Apologies — I may have missed your message in the volume of escalations from last week. Could you forward it again, and I will make sure to respond by EOD today with the answers your team needs to keep moving.",
+        "evaluationCriteria": [
+          "Dùng 'may have / might have + V3' để diplomatic nhận trách nhiệm nhẹ",
+          "Có lời xin lỗi nhẹ (apologies / sorry for the delay)",
+          "Có commit cụ thể cho next step (deadline, action) — không chỉ xin lỗi xong"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 1 đoạn 2 câu trong post-mortem — câu 1 đưa ra 2 hypothesis ('may have ... or might have ...'), câu 2 nêu kế hoạch verify.",
+        "sampleAnswer": "The latency degradation may have been caused by the new query plan after the index rebuild, or it might have been triggered by the increased traffic from the marketing campaign that launched the same morning. To verify, we are running a controlled test with the old query plan today and comparing metrics with and without the campaign traffic.",
+        "evaluationCriteria": [
+          "Câu 1: có 2 hypothesis song song dùng 'may have ... or might have ...' (hoặc 'could have')",
+          "Câu 2: có kế hoạch verify cụ thể, methodical (controlled test, A/B compare, isolate variable)",
+          "Cả 2 hypothesis đều plausible cho context (không random)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w10-d03",
+    "week": 10,
+    "day": 3,
+    "order": 48,
+    "title": "Đề xuất nhẹ nhàng không áp đặt (You might want to... / We could consider...)",
+    "technicalName": "Soft Suggestions",
+    "estimatedMinutes": 25,
+    "conceptMd": "Khi muốn **đề xuất 1 hành động cho client / teammate mà không sound như đang chỉ đạo** — dùng các cấu trúc soft suggestion. Đây là chìa khóa của tone diplomatic.\n\n**5 pattern soft suggestion phổ biến:**\n\n1. **You might want to + V** = bạn có thể cân nhắc làm X (mềm nhất):\n   - *You **might want to** loop in the security team before the demo.*\n\n2. **We could + V** = chúng ta có thể (đề xuất option):\n   - *We **could** consider postponing the analytics work to next sprint.*\n\n3. **It might be worth + V-ing** = có lẽ đáng để làm X:\n   - *It **might be worth** running a quick performance test before we deploy.*\n\n4. **Have you considered + V-ing?** = đã cân nhắc X chưa?\n   - **Have you considered** breaking this story into smaller chunks?*\n\n5. **One option might be to + V** = một option là làm X:\n   - **One option might be to** ship a feature flag first and roll out gradually.*\n\n**So với 'You should...' (áp đặt) và 'You must...' (mệnh lệnh):**\n\n- ❌ *You **should** add validation here.* (tone bossy, không phù hợp với client)\n- ✅ *You **might want to** add validation here for edge cases.* (diplomatic suggestion)\n- ✅ *We **could** add validation here — what do you think?* (collaborative)\n\n**Use case PM:**\n\n- Code review: *You might want to extract this into a helper function for reusability.*\n- Client call: *We could consider phasing the rollout to reduce risk.*\n- Sprint planning: *Have you considered moving the API work upstream?*\n\n**Nguyên tắc:** càng senior người nghe, càng cần soft suggestion thay vì direct command.\n\n(tên kỹ thuật: Soft Suggestions — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "Code review comment cho engineer khác — câu nào diplomatic nhất?",
+        "options": [
+          "You should extract this into a helper.",
+          "Extract this into a helper.",
+          "You might want to extract this into a helper for reusability across the other 2 controllers.",
+          "Extract this helper now."
+        ],
+        "correctAnswer": 2,
+        "explanation": "'You might want to + V' = mềm + có lý do (reusability across 2 controllers). 'You should' tone bossy hơn cho PR review."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Đề xuất với client về cách giảm rủi ro launch — câu nào tốt nhất?",
+        "options": [
+          "You must do a phased rollout.",
+          "We could consider phasing the rollout to reduce risk — happy to walk through the plan together.",
+          "Do phased rollout.",
+          "You will do phased rollout."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'We could consider + V-ing' = inclusive (we) + mềm + có offer collaborate (happy to walk through). Diplomatic chuẩn cho client."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "Sprint planning suggestion: '___ ___ ___ ___ breaking story 4 into 3 smaller stories so we can ship incrementally?'",
+        "options": [
+          "Have you considered",
+          "You should consider",
+          "You will consider",
+          "You consider"
+        ],
+        "correctAnswer": 0,
+        "explanation": "'Have you considered + V-ing?' = câu hỏi mềm để gợi ý mà không áp đặt — phù hợp planning meeting."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Phân biệt: 'You should do X' vs 'You might want to do X.' — câu nào DIPLOMATIC hơn?",
+        "options": [
+          "Cả 2 giống nhau",
+          "'You should' diplomatic hơn",
+          "'You might want to' diplomatic hơn",
+          "Cả 2 đều không diplomatic"
+        ],
+        "correctAnswer": 2,
+        "explanation": "'You might want to' = mềm + tôn trọng quyền tự quyết. 'You should' = mạnh hơn, có thể bị đọc là tone áp đặt."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Câu nào tự nhiên trong demo Q&A khi client hỏi về roadmap?",
+        "options": [
+          "You must change the priorities.",
+          "One option might be to swap feature B with feature C since C has more user demand based on the recent survey.",
+          "Change the priorities now.",
+          "Swap B with C."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'One option might be to + V' = mềm và có evidence (recent survey) để justify. Diplomatic và actionable."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "Pre-deploy check: '___ ___ ___ ___ running a smoke test on staging first given the size of this change.'",
+        "options": [
+          "It might be worth",
+          "You must",
+          "You will",
+          "It will be"
+        ],
+        "correctAnswer": 0,
+        "explanation": "'It might be worth + V-ing' = mềm đề xuất hành động phòng ngừa. Tự nhiên trong context engineering review."
+      },
+      {
+        "id": "r7",
+        "type": "multiple-choice",
+        "question": "Câu nào KHÔNG phải soft suggestion?",
+        "options": [
+          "You might want to add a unit test.",
+          "We could consider adding a unit test.",
+          "Have you considered adding a unit test?",
+          "Add a unit test now."
+        ],
+        "correctAnswer": 3,
+        "explanation": "Câu D là imperative (mệnh lệnh trực tiếp). 3 câu kia đều là soft suggestion với modal hoặc câu hỏi mở."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 code review comment soft suggestion cho teammate junior (dùng 'You might want to...' + lý do).",
+        "sampleAnswer": "You might want to extract the validation logic into a separate function — it would make the controller easier to test and you could reuse it in the upcoming order endpoint we're building next sprint.",
+        "evaluationCriteria": [
+          "Dùng 'You might want to + V nguyên mẫu' đúng",
+          "Có lý do cụ thể tại sao đề xuất (testability, reusability, performance)",
+          "Tone mentoring chứ không bossy — không demand teammate phải làm"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 câu đề xuất với client trong call về cách giảm risk cho launch (dùng 'We could consider...' hoặc 'It might be worth...').",
+        "sampleAnswer": "We could consider running the launch behind a feature flag for the first week so we can gradually ramp traffic and roll back quickly if any issues come up before going fully GA.",
+        "evaluationCriteria": [
+          "Dùng 'We could consider + V-ing' hoặc 'It might be worth + V-ing' đúng",
+          "Có nêu cụ thể đề xuất là gì + benefit (giảm risk, validate, rollback)",
+          "Tone collaborative (we), không direct command"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 1 đoạn 2 câu trong sprint planning — câu 1 dùng 'Have you considered...?' để gợi mở, câu 2 dùng 'One option might be to...' để propose alternative.",
+        "sampleAnswer": "Have you considered splitting the payment refactor into a separate spike sprint? One option might be to do a 1-week spike to validate the new approach with the third-party SDK, then commit to the full implementation only after we know it works end to end.",
+        "evaluationCriteria": [
+          "Câu 1 dùng 'Have you considered + V-ing?' để mở discussion",
+          "Câu 2 dùng 'One option might be to + V' để propose cụ thể",
+          "2 câu liên kết logic — câu 2 phát triển ý từ câu 1, không rời rạc"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w10-d04",
+    "week": 10,
+    "day": 4,
+    "order": 49,
+    "title": "Phủ định khả năng và lệnh cấm (may not / might not / cannot)",
+    "technicalName": "Negation - Possibility vs Prohibition",
+    "estimatedMinutes": 25,
+    "conceptMd": "Khi dùng phủ định với modal có 2 nhóm nghĩa khác nhau — quan trọng để tránh hiểu nhầm trong client communication.\n\n**1. May not / might not = KHẢ NĂNG KHÔNG xảy ra (possibility):**\n\n- *We **may not** make the Friday deadline.* (có khả năng không kịp — chưa chắc)\n- *The client **might not** approve this scope change.* (có khả năng không duyệt)\n- *The latency issue **may not be** caused by our service.* (có thể không phải)\n\n**2. May not / cannot = LỆNH CẤM (prohibition — formal):**\n\n- *External vendors **may not** access the production database.* (cấm — formal rule)\n- *You **cannot** share customer data without legal approval.* (cấm — mạnh hơn)\n\n**Cách phân biệt 2 nghĩa của 'may not':**\n\n- Context business prediction → khả năng: *The deploy **may not** finish today.*\n- Context policy / rule → cấm: *Contractors **may not** use personal devices.*\n\n**3. Couldn't have + V3 = chắc chắn KHÔNG thể đã xảy ra (rule out hypothesis):**\n\n- *The bug **couldn't have been** in our service — we didn't deploy that day.*\n- Mạnh hơn 'may not have' rất nhiều.\n\n**4. Won't be able to = future inability (khác 'may not'):**\n\n- *We **won't be able to** ship by Friday.* (chắc chắn không kịp)\n- *We **may not be able to** ship by Friday.* (có khả năng không kịp)\n\n**Common mistakes:**\n\n- ❌ *We may not to ship Friday.* → ✅ *We **may not** ship Friday.*\n- ❌ *We might to not ship Friday.* → ✅ *We **might not** ship Friday.*\n- 'May not' KHÔNG viết tắt thành 'mayn't' trong business English (rất hiếm).\n\n(tên kỹ thuật: Modal Negation — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "Báo cáo client diplomatic về risk không kịp deadline — câu nào tốt nhất?",
+        "options": [
+          "We won't make the Friday deadline.",
+          "We may not make the Friday deadline if the QA cycle stretches longer than planned.",
+          "We do not make the Friday deadline.",
+          "We will not making the Friday deadline."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'May not make' = diplomatic flag risk, chưa khẳng định. 'Won't make' = chắc chắn không kịp (chỉ dùng khi đã biết rõ)."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Câu nào diễn đạt LỆNH CẤM (formal policy)?",
+        "options": [
+          "We may not finish today.",
+          "External contractors may not access the production database without prior approval.",
+          "It may not rain tomorrow.",
+          "The deploy may not succeed."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'May not access ... without approval' = formal prohibition (rule/policy). Các câu khác là 'khả năng không xảy ra'."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "The client ___ ___ approve the additional scope without going through their procurement process.",
+        "options": [
+          "may not",
+          "may not to",
+          "might to not",
+          "doesn't may"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Cấu trúc: subject + may not + V nguyên mẫu (không 'to')."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Trong RCA, câu nào RULE OUT 1 hypothesis mạnh nhất?",
+        "options": [
+          "The bug may not have been in our service.",
+          "The bug might not have been in our service.",
+          "The bug couldn't have been in our service — we didn't deploy that day, and our metrics were flat.",
+          "The bug may not be in our service."
+        ],
+        "correctAnswer": 2,
+        "explanation": "'Couldn't have + V3' + evidence = rule out mạnh nhất. 'May not have' / 'might not have' nhẹ hơn (vẫn để mở khả năng)."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Phân biệt: 'We may not ship Friday' vs 'We won't ship Friday' — khi nào dùng câu nào?",
+        "options": [
+          "Nghĩa giống nhau",
+          "Câu 1 = chưa chắc (có khả năng); Câu 2 = chắc chắn không",
+          "Câu 1 = chắc chắn không; Câu 2 = chưa chắc",
+          "Cả 2 đều sai"
+        ],
+        "correctAnswer": 1,
+        "explanation": "'May not' = khả năng (chưa chắc — vẫn còn chance kịp). 'Won't' = chắc chắn không (commit không kịp)."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "We ___ ___ ___ ___ ship by Friday if the security review takes more than 2 days.",
+        "options": [
+          "may not be able to",
+          "may not able",
+          "could not to",
+          "won't being able"
+        ],
+        "correctAnswer": 0,
+        "explanation": "'May not be able to + V' = future inability với khả năng (chưa chắc). Diplomatic flag risk cho client."
+      },
+      {
+        "id": "r7",
+        "type": "multiple-choice",
+        "question": "Câu nào trong security policy đúng tone formal nhất?",
+        "options": [
+          "Don't share customer data without legal approval.",
+          "You can't share customer data without legal approval.",
+          "You cannot share customer data without prior written approval from the legal team.",
+          "Sharing customer data is bad."
+        ],
+        "correctAnswer": 2,
+        "explanation": "'Cannot' (1 từ) + chi tiết approval requirement = formal policy tone. 'Can't' và 'don't' casual hơn; câu D không actionable."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 câu diplomatic flag risk cho client về deadline (dùng 'may not + V' hoặc 'may not be able to + V' + lý do).",
+        "sampleAnswer": "We may not be able to deliver the full payment flow by next Friday if the third-party sandbox keeps returning intermittent errors during our integration tests this week.",
+        "evaluationCriteria": [
+          "Dùng 'may not + V' hoặc 'may not be able to + V' đúng cấu trúc",
+          "Có context / điều kiện cụ thể (if X, due to Y) — không chỉ nói 'may not deliver'",
+          "Tone diplomatic, vẫn giữ độ chuyên nghiệp khi flag risk"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 câu trong security/compliance doc về 1 quy tắc cấm (dùng 'may not + V' hoặc 'cannot + V' formal).",
+        "sampleAnswer": "External contractors may not access production data without explicit written approval from the security team, and any access granted must be logged in the audit trail for at least 12 months.",
+        "evaluationCriteria": [
+          "Dùng 'may not + V' hoặc 'cannot + V' đúng cho context policy",
+          "Có chi tiết về điều kiện / exception (without X, except Y) — không vague",
+          "Tone formal, actionable, đủ rõ ràng để team tuân thủ"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 1 đoạn 2 câu trong RCA — câu 1 dùng 'may not have / might not have + V3' để mở 1 hypothesis tạm thời, câu 2 dùng 'couldn't have + V3' để rule out 1 hypothesis khác.",
+        "sampleAnswer": "The latency spike may not have been caused by the new query plan after all, since we observed similar patterns in a service that didn't touch the database. It couldn't have been the network either, because our other services running on the same nodes showed no impact during the same window.",
+        "evaluationCriteria": [
+          "Câu 1 dùng 'may not have / might not have + V3' để leave open một khả năng",
+          "Câu 2 dùng 'couldn't have + V3' với evidence để rule out hypothesis",
+          "Cả 2 câu có evidence cụ thể (logs, metrics, observation) — không chỉ guess"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w10-d05",
+    "week": 10,
+    "day": 5,
+    "order": 50,
+    "title": "Tổng hợp Week 10 — đề xuất nhiều option cho client không áp đặt",
+    "technicalName": "Week 10 Review",
+    "estimatedMinutes": 30,
+    "conceptMd": "Tuần này bạn học cách dùng `may / might / could` để diễn đạt khả năng + đề xuất diplomatic. Phase 2 nhấn mạnh **tone không pushy** — client phải cảm thấy được offer option, không bị ép.\n\n**Decision tree khi viết message cho client:**\n\n1. **Khả năng hiện tại / tương lai** → may / might / could + V\n   - *The release **might** slip to Tuesday.*\n\n2. **Suy đoán về quá khứ** → may have / might have / could have + V3\n   - *The error **may have been** caused by the cache.*\n\n3. **Đề xuất soft cho client** → You might want to / We could consider / It might be worth\n   - ***We could consider** phasing the rollout.*\n\n4. **Phủ định khả năng (diplomatic risk flag)** → may not / might not\n   - *We **may not** ship by Friday.*\n\n5. **Phủ định mạnh (chắc chắn không / rule out)** → won't / couldn't have\n   - *That **couldn't have been** our service.*\n\n**Pattern đề xuất nhiều option (không áp đặt):**\n\n> *We could go with **Option A** — ship behind a feature flag and gradually ramp. Alternatively, we might consider **Option B** — ship to a single tenant first as a pilot. Either approach would work, but **Option A** may give us more flexibility to roll back quickly. What does your team prefer?*\n\n**Pattern này quan trọng vì:**\n\n- Client cảm thấy có quyền lựa chọn\n- Bạn vẫn nêu được preference (recommendation)\n- Không bị mang tiếng 'dictate to client'\n\n**Common mistakes Phase 2:**\n\n- ❌ *You should do X.* → ✅ *You might want to consider X.*\n- ❌ *We will fail to deliver Friday.* → ✅ *We **may not** be able to deliver Friday — could we discuss alternatives?*\n- ❌ *The bug may caused this.* → ✅ *The bug **may have caused** this.* (modal + have + V3)\n\n(tên kỹ thuật: Week 10 Review — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "Trong client call, câu nào tự nhiên nhất để propose 2 options KHÔNG áp đặt?",
+        "options": [
+          "You must pick option A.",
+          "We could either ship behind a feature flag, or we might consider a pilot with one tenant first — which would your team prefer?",
+          "Pick option A.",
+          "Option A is the only choice."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'We could either ... or we might consider ... — which would your team prefer?' = propose options + invite input. Pattern diplomatic chuẩn."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Câu nào SAI?",
+        "options": [
+          "The deploy may have caused the latency spike.",
+          "The deploy may caused the latency spike.",
+          "The deploy might have caused the latency spike.",
+          "The deploy could have caused the latency spike."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Sai: 'may caused' — phải là 'may HAVE caused' (modal + have + V3) cho suy đoán quá khứ."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "Diplomatic flag risk: 'We ___ ___ be able to deliver by Friday given the dependency on your team's review. ___ ___ ___ ___ pushing the milestone to Monday to give everyone breathing room?'",
+        "options": [
+          "may not / Have you considered",
+          "will not / You should consider",
+          "can't / You must consider",
+          "may not / Consider"
+        ],
+        "correctAnswer": 0,
+        "explanation": "'May not be able to' = diplomatic risk + 'Have you considered + V-ing?' = soft suggestion cho alternative. Cả 2 cùng diplomatic tone."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Rewrite diplomatic: 'You should do code review faster. We will fail Friday.'",
+        "options": [
+          "You might want to consider a faster review turnaround — otherwise we may not make the Friday deadline. Could we discuss a streamlined review process together?",
+          "Do code review faster or we will fail.",
+          "Code review fast or fail.",
+          "You must speed up review."
+        ],
+        "correctAnswer": 0,
+        "explanation": "'You might want to consider + V-ing' (soft suggestion) + 'may not make' (diplomatic risk) + 'Could we discuss' (collaborative) — đầy đủ diplomatic chuyển đổi."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Trong post-mortem, câu nào diễn đạt 'có 2 khả năng và 1 khả năng đã loại trừ'?",
+        "options": [
+          "The issue may have been caused by the new query, or it could have been a cache invalidation problem. It couldn't have been the network — our other services on the same nodes showed no impact.",
+          "The issue is caused by the network.",
+          "The issue might be the network.",
+          "The issue may caused by the query."
+        ],
+        "correctAnswer": 0,
+        "explanation": "Pattern post-mortem chuẩn: 2 hypothesis 'may have / could have' + 1 rule-out 'couldn't have' + evidence. Câu D sai grammar (may caused)."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "Email cho client: 'I ___ ___ have missed your last email — ___ ___ resend it when you have a moment?'",
+        "options": [
+          "may / have / could you",
+          "might / / could you",
+          "may / / could you to",
+          "might to / / can to you"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Cấu trúc: 'I may have missed' (modal + have + V3 cho suy đoán quá khứ) + 'could you resend' (polite request). Cả 2 đều diplomatic."
+      },
+      {
+        "id": "r7",
+        "type": "multiple-choice",
+        "question": "Câu nào KHÔNG phù hợp tone Phase 2 (diplomatic)?",
+        "options": [
+          "We could consider shipping in two phases.",
+          "It might be worth running a smoke test first.",
+          "Have you considered descoping the analytics work?",
+          "You must descope the analytics work now."
+        ],
+        "correctAnswer": 3,
+        "explanation": "Câu D là demand trực tiếp ('you must ... now') — không phù hợp tone Phase 2. 3 câu khác đều dùng soft suggestion pattern."
+      },
+      {
+        "id": "r8",
+        "type": "multiple-choice",
+        "question": "Trong escalation email — câu nào diplomatic nhất để raise concern + propose action?",
+        "options": [
+          "We will not deliver. Fix this now.",
+          "We may not be able to deliver the migration on time given the open security review items. Could we set up a 20-minute call to align on which items are blocking versus nice-to-have?",
+          "Deliver is impossible.",
+          "You should fix the review."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'May not be able to' (diplomatic risk) + 'Could we set up a call' (polite request) + 'align on which items are blocking' (collaborative) — pattern escalation chuẩn cho client exec."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Rewrite diplomatic: 'You should change the scope. The deploy may failed. We will not deliver Friday.'",
+        "sampleAnswer": "We could consider revisiting the scope before sign-off — happy to walk through trade-offs together. On the deploy issue from last night, the failure may have been caused by the new config, and we are validating that hypothesis today. Regarding Friday: we may not be able to deliver the full set of stories given the open items, but we could realistically commit to the top 3 priorities — would that work for your team?",
+        "evaluationCriteria": [
+          "Sửa 'You should change' → 'We could consider + V-ing'",
+          "Sửa 'may failed' → 'may have been caused / may have failed' (modal + have + V3)",
+          "Sửa 'will not deliver' → 'may not be able to deliver + alternative + invite input'"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 đoạn 3 câu cho client: câu 1 propose 2 options dùng 'could ... or might consider ...', câu 2 dùng 'may give us / might give us' để so sánh trade-off, câu 3 hỏi preference dùng 'Which option might work best for your team?'",
+        "sampleAnswer": "We could ship the new analytics dashboard behind a feature flag for the first week, or we might consider running a 3-day pilot with a single tenant before going broader. Option A may give us more flexibility to roll back instantly if issues come up, while option B might give your team richer feedback from a real production environment. Which option might work best for your team given the upcoming exec review on the 15th?",
+        "evaluationCriteria": [
+          "Câu 1: propose 2 options dùng 'could ... or might consider ...'",
+          "Câu 2: so sánh trade-off với 'may give us ... while ... might give us ...'",
+          "Câu 3: kết bằng câu hỏi mở 'Which option might work best ...?' để invite client input"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 1 email escalation đầy đủ (3-4 câu) cho client CTO: kết hợp 'may have + V3' (post-mortem), 'may not be able to + V' (flag risk), 'You might want to consider' (soft suggestion), và 'Could we ...?' (polite request for next step).",
+        "sampleAnswer": "Hi [CTO], following up on the Friday incident: our initial analysis suggests the latency spike may have been caused by the new caching layer interacting with peak traffic in an unexpected way. Given the ongoing investigation, we may not be able to commit to the original Monday rollout for the dependent features without introducing additional risk. You might want to consider holding the rollout until we publish the full post-mortem on Wednesday, at which point we can align on a revised go-live date with full confidence. Could we set up a 20-minute call tomorrow to walk through the findings together and agree on next steps?",
+        "evaluationCriteria": [
+          "Có ít nhất 1 câu 'may have / might have / could have + V3' (post-mortem hypothesis)",
+          "Có ít nhất 1 câu 'may not / might not (be able to) + V' (diplomatic risk flag)",
+          "Có ít nhất 1 soft suggestion ('You might want to consider' / 'We could consider') + 1 polite request ('Could we...?')"
+        ]
+      }
+    ]
+  }
+]

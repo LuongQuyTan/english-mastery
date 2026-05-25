@@ -1,0 +1,1309 @@
+[
+  {
+    "id": "w05-d01",
+    "week": 5,
+    "day": 1,
+    "order": 21,
+    "title": "Báo cáo việc đã xong TRƯỚC một mốc quá khứ khác (had done)",
+    "technicalName": "Past Perfect",
+    "estimatedMinutes": 25,
+    "conceptMd": "Khi kể chuyện trong quá khứ, đôi khi cần làm rõ **việc nào xảy ra TRƯỚC việc nào**. Past Simple cho mốc quá khứ chính, **Past Perfect** (`had + V3`) cho việc đã xong TRƯỚC mốc đó.\n\n**Cấu trúc:** `had + past participle` (cho mọi chủ ngữ).\n\n**Use case business:**\n\n1. **Incident timeline** — làm rõ thứ tự sự kiện:\n   - *By the time the on-call engineer joined, the alert **had already cleared**.*\n   - *When the client emailed, we **had already shipped** the fix.*\n\n2. **Post-mortem narrative** — context trước khi sự cố xảy ra:\n   - *The team **had completed** the migration before the traffic spike hit.*\n\n3. **Giải thích lý do trong quá khứ:**\n   - *We rolled back because the new build **had broken** the auth flow.*\n\n**So sánh nhanh:**\n\n- *When I arrived, the meeting **started**.* (tôi đến rồi meeting bắt đầu — liên tiếp)\n- *When I arrived, the meeting **had started**.* (meeting bắt đầu TRƯỚC khi tôi đến — tôi đến muộn)\n\n**Sai phổ biến:** dùng Past Simple cho cả 2 sự kiện làm timeline mơ hồ. Past Perfect = mũi tên trỏ lùi vào quá khứ xa hơn.\n\n(tên kỹ thuật: Past Perfect — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "When the client called at 4 PM, our team ___ already ___ for the day.",
+        "options": ["was / leaving", "had / left", "have / left", "left / /"],
+        "correctAnswer": 1,
+        "explanation": "Team rời đi TRƯỚC khi client gọi → Past Perfect (had left). 'Already' là tín hiệu rõ."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Câu nào làm rõ thứ tự sự kiện trong incident report?",
+        "options": [
+          "When the SRE joined the call, the database recovered.",
+          "When the SRE joined the call, the database had already recovered.",
+          "When the SRE joined the call, the database was recovering.",
+          "When the SRE was joining the call, the database recovered."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Câu B: DB recover XONG TRƯỚC khi SRE join → 'had already recovered'. Câu A mơ hồ về thứ tự."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "We rolled back the deploy because the new build ___ a critical regression in the checkout flow.",
+        "options": ["introduced", "had introduced", "was introducing", "introduces"],
+        "correctAnswer": 1,
+        "explanation": "Bug được introduce TRƯỚC khi rollback xảy ra — Past Perfect làm rõ thứ tự nguyên nhân-hệ quả."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Trong post-mortem, câu nào kể context trước sự cố tốt nhất?",
+        "options": [
+          "By 9 AM, the migration completed and traffic spiked.",
+          "By 9 AM, the migration had completed and traffic spiked.",
+          "By 9 AM, the migration was completing and traffic spiked.",
+          "By 9 AM, the migration completes and traffic spiked."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Migration xong TRƯỚC khi traffic spike → Past Perfect. 'By 9 AM' là tín hiệu mạnh cho Past Perfect."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Client hỏi 'Why did you escalate so fast?' — câu trả lời nào logic nhất?",
+        "options": [
+          "We escalated because we tried 3 mitigation steps.",
+          "We escalated because we had tried 3 mitigation steps without success.",
+          "We escalated because we were trying 3 mitigation steps.",
+          "We escalated because we try 3 mitigation steps."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Đã thử 3 bước TRƯỚC khi escalate → Past Perfect (had tried) giải thích rõ thứ tự."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "By the time the demo started, the engineering team ___ ___ the new dashboard 3 times to make sure everything worked.",
+        "options": ["had / tested", "have / tested", "was / testing", "tested / /"],
+        "correctAnswer": 0,
+        "explanation": "Test 3 lần XONG TRƯỚC khi demo bắt đầu → Past Perfect (had tested). 'By the time' = signal cho Past Perfect."
+      },
+      {
+        "id": "r7",
+        "type": "multiple-choice",
+        "question": "Câu nào SAI?",
+        "options": [
+          "The client had approved the spec before we started coding.",
+          "The client had approve the spec before we started coding.",
+          "The client approved the spec before we started coding.",
+          "Before we started coding, the client had approved the spec."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Past Perfect = had + V3 (past participle 'approved'), không phải 'approve'. Cả A, C, D đều đúng nhưng nhấn mạnh thứ tự khác nhau."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 câu mô tả 1 việc team bạn ĐÃ XONG trước khi 1 mốc quá khứ khác xảy ra (dùng had + V3).",
+        "sampleAnswer": "By the time the client joined the kickoff call, we had already prepared the project charter, technical roadmap, and risk register for review.",
+        "evaluationCriteria": [
+          "Dùng đúng cấu trúc 'had + V3' (past participle, không phải V-ed sai)",
+          "Có 1 mốc quá khứ chính (Past Simple) + 1 việc đã xong trước đó (Past Perfect)",
+          "Có context business cụ thể (deliverable, meeting, milestone)"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 câu trong incident report giải thích lý do team đưa ra 1 quyết định (dùng 'because' + Past Perfect).",
+        "sampleAnswer": "We triggered an immediate rollback at 14:22 because the new release had caused a 4x spike in 500 errors within just 6 minutes of deployment.",
+        "evaluationCriteria": [
+          "Mệnh đề 'because' dùng Past Perfect (had + V3) — nguyên nhân xảy ra TRƯỚC quyết định",
+          "Mệnh đề chính dùng Past Simple cho hành động/quyết định",
+          "Có thông tin định lượng cụ thể (số liệu, thời gian, impact)"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 1 câu khoe team đã chuẩn bị kỹ trước 1 sự kiện quan trọng (dùng 'By the time...' + Past Perfect).",
+        "sampleAnswer": "By the time the executive review started on Tuesday, our team had run 5 dry-run demos, had collected feedback from 3 internal stakeholders, and had polished all the slide transitions, which is why the session went so smoothly.",
+        "evaluationCriteria": [
+          "Mở đầu bằng 'By the time...' + Past Simple",
+          "Mệnh đề chính có nhiều hành động Past Perfect ('had + V3') liệt kê sự chuẩn bị",
+          "Câu showcase được sự professional/preparedness của team"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w05-d02",
+    "week": 5,
+    "day": 2,
+    "order": 22,
+    "title": "Mô tả việc đã làm liên tục trước mốc quá khứ (had been doing)",
+    "technicalName": "Past Perfect Continuous",
+    "estimatedMinutes": 25,
+    "conceptMd": "Khi muốn nhấn **một hành động đã diễn ra liên tục một khoảng thời gian TRƯỚC mốc quá khứ**, dùng `had been + V-ing`.\n\n**Cấu trúc:** `had been + V-ing` (cho mọi chủ ngữ).\n\n**Khác biệt với Past Perfect:**\n\n- *We **had fixed** the bug.* → việc đã xong (nhấn kết quả)\n- *We **had been fixing** the bug for 3 hours.* → việc đang làm liên tục, có thể chưa xong (nhấn duration)\n\n**Use case business:**\n\n1. **Justify why team was tired/blocked:**\n   - *By Friday evening, the team **had been firefighting** production issues for 5 straight days.*\n\n2. **Explain progress before a milestone:**\n   - *Before the demo, our designers **had been iterating** on the mockups for over 2 weeks.*\n\n3. **Show effort behind a result:**\n   - *We finally shipped — we **had been working** on this migration since Q2.*\n\n**Time markers thường đi cùng:**\n\n- *for + duration*: for 3 hours, for 2 weeks\n- *since + start point*: since Monday, since Q2\n- *before / by the time + mốc quá khứ*\n\n**Lưu ý:** state verbs (know, understand, need) KHÔNG dùng dạng này — vẫn dùng Past Perfect.\n\n(tên kỹ thuật: Past Perfect Continuous — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "Before the release, our QA team ___ ___ the new flow for 3 weeks straight.",
+        "options": ["have / tested", "had / tested", "had been / testing", "was / testing"],
+        "correctAnswer": 2,
+        "explanation": "Nhấn duration liên tục (3 weeks straight) TRƯỚC release → Past Perfect Continuous (had been testing)."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Câu nào nhấn EFFORT/duration tốt nhất?",
+        "options": [
+          "By the time we shipped, we worked on this for 6 months.",
+          "By the time we shipped, we had worked on this for 6 months.",
+          "By the time we shipped, we had been working on this for 6 months.",
+          "By the time we shipped, we were working on this for 6 months."
+        ],
+        "correctAnswer": 2,
+        "explanation": "Past Perfect Continuous (had been working) nhấn mạnh effort/duration kéo dài. Past Perfect (had worked) cũng OK nhưng ít cảm xúc duration hơn."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "When the client finally approved the design, our team ___ ___ on it ___ early March.",
+        "options": [
+          "had / iterated / for",
+          "had been / iterating / since",
+          "have been / iterating / since",
+          "was / iterating / since"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Nhấn duration kéo dài tới mốc client approve → 'had been iterating'. 'Since early March' = thời điểm bắt đầu → dùng 'since'."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Câu nào dùng đúng để giải thích team mệt mỏi?",
+        "options": [
+          "The team looked exhausted because they had fixed bugs all week.",
+          "The team looked exhausted because they had been fixing bugs all week.",
+          "The team looked exhausted because they fix bugs all week.",
+          "The team looked exhausted because they were fixing bugs all week."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Had been fixing' nhấn quá trình liên tục dẫn tới trạng thái mệt mỏi. Past Perfect (had fixed) nhấn kết quả, không phù hợp context này."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Câu nào SAI?",
+        "options": [
+          "We had been debugging the issue for hours when we found the root cause.",
+          "We had been knowing the limitation for months.",
+          "She had been leading the project since January before being promoted.",
+          "They had been preparing the proposal for 2 weeks."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Know' là state verb → không dùng dạng Continuous. Phải nói 'We had known the limitation for months'."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "Before we escalated, the on-call engineer ___ ___ the issue for over an hour with no progress.",
+        "options": [
+          "had / investigated",
+          "had been / investigating",
+          "was / investigating",
+          "investigated / /"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Nhấn duration liên tục TRƯỚC escalate + 'no progress' → Past Perfect Continuous (had been investigating)."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 câu kể về 1 việc team bạn đã làm liên tục một khoảng thời gian TRƯỚC khi đạt 1 cột mốc (dùng had been + V-ing + for/since).",
+        "sampleAnswer": "Before the v3 launch, our engineering team had been refactoring the legacy notification service for nearly 4 months, which is why the migration went smoothly with zero downtime.",
+        "evaluationCriteria": [
+          "Cấu trúc 'had been + V-ing' đúng",
+          "Có duration cụ thể (for X / since Y)",
+          "Có mốc quá khứ chính (Past Simple) đánh dấu thời điểm dừng/đạt được"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 câu trong post-mortem giải thích team đã làm gì TRƯỚC khi sự cố xảy ra (had been + V-ing).",
+        "sampleAnswer": "Our SRE team had been monitoring the elevated memory usage on the payment service for several days before the OOM crash actually happened, but the dashboard alerts had not yet hit the page-out threshold.",
+        "evaluationCriteria": [
+          "'Had been + V-ing' nhấn mạnh hoạt động monitoring/preparation kéo dài",
+          "Có sự kiện chính (Past Simple) sau đó (crash, incident, escalation)",
+          "Tone post-mortem trung tính, không đổ lỗi"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 1 câu so sánh effort 2 team trước 1 release (dùng cả Past Perfect + Past Perfect Continuous).",
+        "sampleAnswer": "By the launch date, the backend team had completed 18 API endpoints, while the frontend team had been polishing the dashboard interactions for nearly 6 weeks to make sure every micro-animation felt right.",
+        "evaluationCriteria": [
+          "Có Past Perfect (had + V3) — nhấn việc đã xong (đếm được, kết quả)",
+          "Có Past Perfect Continuous (had been + V-ing) — nhấn quá trình liên tục",
+          "2 vế thể hiện 2 workstream song song dẫn tới milestone chung"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w05-d03",
+    "week": 5,
+    "day": 3,
+    "order": 23,
+    "title": "Time markers để diễn đạt thứ tự trong quá khứ (by the time, before, after, until)",
+    "technicalName": "Past Perfect Time Markers",
+    "estimatedMinutes": 25,
+    "conceptMd": "Để timeline trong báo cáo rõ ràng, dùng đúng **time markers** với Past Perfect.\n\n**1. By the time + Past Simple** → Past Perfect ở mệnh đề chính:\n- *By the time the demo started, we **had fixed** all the open bugs.*\n\n**2. Before + Past Simple** → Past Perfect (việc xong TRƯỚC):\n- *We **had completed** UAT before the client approved the release.*\n\n**3. After + Past Perfect** → Past Simple (việc xong RỒI mới làm tiếp):\n- *After the team **had reviewed** the spec, we kicked off implementation.*\n\n**4. Until + Past Perfect** → 'cho đến khi xong':\n- *We didn't roll out until QA **had validated** all edge cases.*\n\n**5. When** — tùy context:\n- *When the alert fired, the SRE **had already joined** the call.* (sẵn TRƯỚC alert)\n- *When the alert fired, the SRE **joined** the call.* (alert rồi mới join)\n\n**Mẹo nhớ:** Past Perfect = 'mũi tên lùi xa hơn' so với mốc Past Simple chính.\n\n**Lỗi phổ biến:** 2 Past Simple liền nhau làm timeline mơ hồ — *'When the demo started, we fixed the bugs.'* (bug fixed sau hay trước?)\n\n(tên kỹ thuật: Past Perfect Time Markers — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "By the time the client joined the call, we ___ ___ the technical workaround ready.",
+        "options": ["have / made", "had / made", "made / /", "were / making"],
+        "correctAnswer": 1,
+        "explanation": "'By the time' + Past Simple → Past Perfect (had made) ở mệnh đề chính."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Sắp xếp đúng: 'After the team ___ the staging tests, we ___ to production.'",
+        "options": [
+          "had completed / deployed",
+          "completed / had deployed",
+          "had completed / had deployed",
+          "completed / deployed"
+        ],
+        "correctAnswer": 0,
+        "explanation": "'After' + Past Perfect (việc xong trước) → Past Simple (việc làm tiếp). Câu D cũng grammatical OK nhưng A nhấn rõ thứ tự."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "We didn't release the feature ___ all 3 acceptance criteria ___ ___ verified.",
+        "options": [
+          "until / had / been",
+          "before / had / been",
+          "after / were / /",
+          "when / was / /"
+        ],
+        "correctAnswer": 0,
+        "explanation": "'Until' + Past Perfect Passive (had been verified) = cho tới khi điều kiện được đáp ứng. 'Before' không phù hợp ngữ nghĩa ở đây."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Câu nào timeline rõ nhất cho client?",
+        "options": [
+          "When the on-call alert fired, we already mitigated 2 similar issues this week.",
+          "When the on-call alert fired, we had already mitigated 2 similar issues this week.",
+          "When the on-call alert was firing, we mitigated 2 similar issues this week.",
+          "When the on-call alert fired, we are mitigating 2 similar issues this week."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Việc mitigate đã xong TRƯỚC alert hôm nay → 'had already mitigated' làm rõ thứ tự."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Trong sprint review: '___ the sprint ended, we ___ all committed stories.'",
+        "options": [
+          "Before / shipped",
+          "Before / had shipped",
+          "After / shipped",
+          "When / shipping"
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Before' + Past Simple (mốc sprint end) → Past Perfect (had shipped) cho việc xong trước đó."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "After our PM ___ ___ the requirements with the client, we ___ engineering estimation.",
+        "options": [
+          "had / clarified / started",
+          "clarified / had started",
+          "had / clarify / started",
+          "had been / clarifying / had started"
+        ],
+        "correctAnswer": 0,
+        "explanation": "'After' + Past Perfect (had clarified — V3 chuẩn) → Past Simple (started) cho việc tiếp theo."
+      },
+      {
+        "id": "r7",
+        "type": "multiple-choice",
+        "question": "Câu nào SAI về thứ tự?",
+        "options": [
+          "By the time the contract was signed, we had drafted the SoW twice.",
+          "By the time the contract was signed, we drafted the SoW twice.",
+          "We had drafted the SoW twice before the contract was signed.",
+          "Before signing the contract, we had drafted the SoW twice."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'By the time' yêu cầu Past Perfect ở mệnh đề chính. Câu B dùng 2 Past Simple làm thứ tự không rõ."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 câu dùng 'By the time...' để khoe team đã chuẩn bị xong nhiều thứ trước 1 mốc.",
+        "sampleAnswer": "By the time we kicked off the implementation phase last Monday, our team had finalized the technical design, had locked the API contracts, and had set up the CI/CD pipeline for the new service.",
+        "evaluationCriteria": [
+          "Cấu trúc 'By the time + Past Simple' đúng",
+          "Mệnh đề chính dùng Past Perfect ('had + V3'), có thể liệt kê nhiều việc",
+          "Showcase được sự chuẩn bị kỹ lưỡng (preparedness)"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 câu dùng 'After...' để mô tả 1 sequence trong sprint vừa rồi (việc A xong rồi mới làm việc B).",
+        "sampleAnswer": "After the design team had handed off the final Figma specs on Tuesday, our frontend engineers immediately scaffolded the component library and began building the dashboard views in parallel.",
+        "evaluationCriteria": [
+          "'After' + Past Perfect (had + V3) cho việc xong trước",
+          "Mệnh đề chính dùng Past Simple cho việc làm tiếp",
+          "2 việc có liên kết logic (handoff → tiếp tục)"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 1 câu dùng 'until' để thể hiện team không làm 1 việc cho tới khi 1 điều kiện được đảm bảo (compliance/quality gate).",
+        "sampleAnswer": "We did not promote the new payment service to production until our security team had reviewed the audit logs and confirmed that all PII fields had been properly encrypted at rest.",
+        "evaluationCriteria": [
+          "Cấu trúc 'didn't ... until + Past Perfect' đúng",
+          "Diễn đạt 1 gate/checkpoint cụ thể (security review, QA sign-off, client approval...)",
+          "Tone professional — thể hiện kỷ luật / process maturity"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w05-d04",
+    "week": 5,
+    "day": 4,
+    "order": 24,
+    "title": "Báo cáo lại lời nói trong meeting (he said he had done)",
+    "technicalName": "Reported Speech (Backshift)",
+    "estimatedMinutes": 25,
+    "conceptMd": "Khi báo cáo lại điều ai đó đã nói trong meeting trước đó, **thì lùi 1 bậc** (backshift) — đây là lý do Past Perfect xuất hiện nhiều.\n\n**Quy tắc backshift cơ bản:**\n\n| Lời nói gốc (direct) | Báo cáo lại (reported) |\n|---|---|\n| Present Simple | Past Simple |\n| Present Continuous | Past Continuous |\n| Present Perfect | Past Perfect |\n| Past Simple | Past Perfect |\n| will | would |\n| can | could |\n\n**Ví dụ business:**\n\n- *Direct: 'We **have completed** the integration.'*\n- *Reported: The client said they **had completed** the integration.*\n\n- *Direct: 'We **will ship** by Friday.'*\n- *Reported: The vendor confirmed they **would ship** by Friday.*\n\n- *Direct: 'The team **finished** UAT yesterday.'*\n- *Reported: She mentioned the team **had finished** UAT the day before.*\n\n**Time markers cũng đổi:**\n- now → then / at that time\n- today → that day\n- yesterday → the day before / the previous day\n- tomorrow → the next day / the following day\n\n**Khi NÀO không cần backshift:**\n- Sự thật vẫn còn đúng: *He said the API **is** stateless.* (vẫn đúng)\n- Reporting verb ở Present: *She **says** they will ship.*\n\n**Trong client communication, backshift cho thấy bạn đang TRÍCH DẪN, không khẳng định trực tiếp.**\n\n(tên kỹ thuật: Reported Speech — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "Direct: 'We have shipped v2.' → Reported: The PM confirmed they ___ ___ v2.",
+        "options": ["have / shipped", "had / shipped", "were / shipping", "shipped / /"],
+        "correctAnswer": 1,
+        "explanation": "Present Perfect (have shipped) → backshift thành Past Perfect (had shipped)."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Direct: 'We will deliver by Friday.' → Reported: The vendor said ___",
+        "options": [
+          "they will deliver by Friday.",
+          "they would deliver by Friday.",
+          "they delivered by Friday.",
+          "they had delivered by Friday."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Will' → backshift thành 'would' trong reported speech."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "Direct: 'We finished UAT yesterday.' → Reported: The client mentioned they ___ ___ UAT ___.",
+        "options": [
+          "had / finished / the day before",
+          "have / finished / yesterday",
+          "finished / / yesterday",
+          "were / finishing / the day before"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Past Simple → Past Perfect. 'Yesterday' → 'the day before' trong reported speech."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Câu nào báo cáo lại cuộc họp đúng nhất?",
+        "options": [
+          "In standup, Mai said she will pick up the bug today.",
+          "In standup, Mai said she would pick up the bug that day.",
+          "In standup, Mai said she picks up the bug today.",
+          "In standup, Mai said she had picked up the bug tomorrow."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Will → would. Today → that day (backshift đầy đủ cho reported speech)."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Câu nào KHÔNG cần backshift?",
+        "options": [
+          "The architect said the new system is stateless. (vẫn đúng tới hôm nay)",
+          "She said she had finished the migration. (đã xong từ lâu)",
+          "He said they would deliver next sprint.",
+          "They said they had been testing for 3 weeks."
+        ],
+        "correctAnswer": 0,
+        "explanation": "Sự thật còn đúng → có thể giữ Present Simple ('is'). Backshift là tùy chọn khi info còn relevant."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "Direct: 'I can review the PR tomorrow.' → Reported: She mentioned she ___ ___ the PR ___.",
+        "options": [
+          "can / review / tomorrow",
+          "could / review / the next day",
+          "had / reviewed / the next day",
+          "would / reviewed / tomorrow"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Can → could. Tomorrow → the next day. Cấu trúc 'could + V nguyên mẫu'."
+      },
+      {
+        "id": "r7",
+        "type": "multiple-choice",
+        "question": "Trong status email cho client, câu nào trích dẫn meeting tự nhiên nhất?",
+        "options": [
+          "Engineering reported they fixed 8 bugs and they will deploy tomorrow.",
+          "Engineering reported they had fixed 8 bugs and would deploy the next day.",
+          "Engineering report they had fixed 8 bugs and would deploy.",
+          "Engineering reported they have fixed 8 bugs and will deploy tomorrow."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Reporting verb 'reported' (past) → backshift: have fixed → had fixed, will deploy → would deploy, tomorrow → the next day."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 câu báo cáo lại điều client đã nói trong meeting tuần trước (dùng reported speech với backshift đúng).",
+        "sampleAnswer": "In last week's review meeting, the client confirmed that they had already secured budget approval for Phase 2 and would send us the signed SoW by the following Monday.",
+        "evaluationCriteria": [
+          "Có reporting verb ở past tense (said, confirmed, mentioned, reported...)",
+          "Áp dụng backshift đúng (have → had, will → would)",
+          "Time marker được backshift nếu có (next Monday → the following Monday)"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 câu trích dẫn 1 engineer trong standup hôm qua (dùng reported speech).",
+        "sampleAnswer": "In yesterday's standup, Nam mentioned that he had been investigating the cache invalidation issue since Monday and would have a root-cause summary ready by end of day.",
+        "evaluationCriteria": [
+          "Reporting verb ở Past Simple",
+          "Backshift các tense gốc (Present Perfect Continuous → Past Perfect Continuous, will → would)",
+          "Câu trích dẫn rõ ràng, không lẫn lộn giữa lời người báo cáo và lời gốc"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 2 câu liên tiếp: câu 1 là direct quote (lời client nói nguyên văn), câu 2 là reported version (báo cáo lại cho team).",
+        "sampleAnswer": "During the demo, the client said: 'We love the dashboard but we will need an audit log feature before going live.' Later, I summarized for the team: the client said they loved the dashboard but would need an audit log feature before going live.",
+        "evaluationCriteria": [
+          "Câu 1: direct quote trong dấu ngoặc kép, tense gốc giữ nguyên",
+          "Câu 2: reported speech với backshift đúng (love → loved, will → would)",
+          "2 câu nội dung giống nhau, chỉ khác cấu trúc trực tiếp vs gián tiếp"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w05-d05",
+    "week": 5,
+    "day": 5,
+    "order": 25,
+    "title": "Tổng hợp Past — viết post-mortem với timeline rõ ràng",
+    "technicalName": "Past Tenses Integration Review",
+    "estimatedMinutes": 30,
+    "conceptMd": "Tuần này tổng hợp **4 tầng past tenses** để viết post-mortem / weekly recap chuyên nghiệp.\n\n**Decision flow:**\n\n1. **Sự kiện chính trong quá khứ** → Past Simple\n   - *We deployed at 14:00.*\n\n2. **Hành động đang diễn ra khi sự cố xảy ra** → Past Continuous\n   - *The team was running load tests when the alert fired.*\n\n3. **Việc xong TRƯỚC mốc quá khứ khác** → Past Perfect\n   - *By 14:30, we had identified the root cause.*\n\n4. **Việc làm liên tục TRƯỚC mốc đó** → Past Perfect Continuous\n   - *SRE had been monitoring memory for 2 days before the OOM crash.*\n\n5. **Báo cáo lại lời người khác** → Reported speech (backshift)\n   - *Engineering said they had fixed the underlying bug.*\n\n**Pattern post-mortem chuẩn:**\n\n> *At 14:00, we **deployed** v3.2. The team **had completed** smoke tests before rollout. At 14:18, monitoring **detected** 500 errors. Investigation **showed** the build **had introduced** a regression. The engineer **rolled back** at 14:27 and the system **recovered** by 14:31. Engineering **confirmed** they **would** ship a fix by Friday.*\n\n**Trace mũi tên thời gian rõ ràng = tránh client confusion.**\n\n(tên kỹ thuật: Past Tenses Review — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "Trong post-mortem: 'At 10 AM, we ___ the deploy. By 10:15, alert ___ ___ fired.'",
+        "options": [
+          "started / has / already",
+          "started / had / already",
+          "were starting / had / already",
+          "had started / had / already"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Deploy = sự kiện điểm (Past Simple). Alert đã fire TRƯỚC 10:15 → 'had already fired' (Past Perfect)."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Câu nào nhấn EFFORT của team trước 1 release?",
+        "options": [
+          "Before the release, we worked on this for 3 months.",
+          "Before the release, we had worked on this for 3 months.",
+          "Before the release, we had been working on this for 3 months.",
+          "Before the release, we were working on this for 3 months."
+        ],
+        "correctAnswer": 2,
+        "explanation": "'Had been working' nhấn duration + effort kéo dài, phù hợp tone khoe công sức team."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "When I joined the call at 3 PM, the SRE team ___ ___ the incident ___ over an hour.",
+        "options": [
+          "had / investigated / for",
+          "had been / investigating / for",
+          "investigated / / since",
+          "were / investigating / since"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Investigation liên tục kéo dài TRƯỚC khi tôi join → 'had been investigating' + 'for + duration'."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Trích dẫn standup hôm qua: 'In yesterday's standup, Nam ___ he ___ ___ the bug and ___ deploy the fix today.'",
+        "options": [
+          "said / had / found / would",
+          "say / has / found / will",
+          "said / found / / will",
+          "said / had / found / will"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Reporting verb past → backshift: have found → had found, will deploy → would deploy."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Đoạn nào kể post-mortem TỐT NHẤT?",
+        "options": [
+          "We deployed. Errors happened. We rolled back. It was fine.",
+          "At 14:00 we deployed v3.2. At 14:18 monitoring detected 500 errors. Investigation showed the new build had introduced a regression. We rolled back at 14:27 and the system recovered by 14:31.",
+          "We are deploying v3.2 yesterday. Then errors. Then rollback.",
+          "We will deploy v3.2. Errors had happened. Rollback was happening."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Câu B có timestamps cụ thể + đúng thì cho từng layer (Past Simple events, Past Perfect cho nguyên nhân xảy ra trước)."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "Before the client meeting, our team ___ ___ the demo 3 times and ___ ___ on the QA feedback ___ Monday.",
+        "options": [
+          "had / rehearsed / had been / iterating / since",
+          "have / rehearsed / had been / iterating / since",
+          "rehearsed / / iterated / / since",
+          "had / rehearsed / were / iterating / since"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Cả 2 mệnh đề xảy ra TRƯỚC meeting → Past Perfect ('had rehearsed' — đếm được) + Past Perfect Continuous ('had been iterating' — liên tục từ Monday)."
+      },
+      {
+        "id": "r7",
+        "type": "multiple-choice",
+        "question": "Câu nào trong weekly recap có timeline RÕ NHẤT?",
+        "options": [
+          "We shipped v2. Bugs happened. We fixed.",
+          "We had shipped v2 last week. Bugs happen. We fix.",
+          "Last Tuesday, we shipped v2 after our QA team had completed full regression. Within 4 hours, we detected 2 minor bugs which had been masked by the previous test data, and we patched both by Wednesday morning.",
+          "We deploying v2 last Tuesday. The bugs happening. We fixing."
+        ],
+        "correctAnswer": 2,
+        "explanation": "Câu C có timestamps + đúng thì: Past Simple cho events chính, Past Perfect cho việc xong trước (QA completed) và bug đã bị mask trước đó."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 câu kết hợp Past Simple + Past Perfect để báo cáo 1 sự kiện và lý do (nguyên nhân xảy ra trước).",
+        "sampleAnswer": "We extended the sprint by one day on Wednesday because two of our senior engineers had been pulled into an unexpected production incident on Monday afternoon, which delayed the start of code review.",
+        "evaluationCriteria": [
+          "Mệnh đề chính (sự kiện) ở Past Simple",
+          "Mệnh đề 'because' (lý do xảy ra trước) ở Past Perfect Continuous hoặc Past Perfect",
+          "Có context business cụ thể (sprint extension, incident, root cause)"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết mini post-mortem (3-4 câu) — phải dùng: timestamp + Past Simple (sự kiện) + Past Continuous (đang làm gì khi sự cố xảy ra) + Past Perfect (việc xong trước đó).",
+        "sampleAnswer": "At 11:42 AM yesterday, our payment service started returning 503 errors. At the time, the SRE team was running a routine memory profiling on staging when the production alert fired. Investigation showed that a config change deployed at 09:30 had quietly raised the connection pool limit beyond what the database could sustain. We rolled back the config at 11:51 and the error rate returned to baseline within 4 minutes.",
+        "evaluationCriteria": [
+          "Có ít nhất 2 timestamps cụ thể",
+          "Có Past Simple (sự kiện chính), Past Continuous (context khi sự cố), Past Perfect (nguyên nhân xảy ra trước)",
+          "Tone trung tính, có closure rõ ràng (resolution + thời gian recover)"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 2-3 câu kể lại 1 cuộc họp với client tuần trước — dùng reported speech (backshift) + ít nhất 1 Past Perfect để làm rõ thứ tự.",
+        "sampleAnswer": "In our review call last Thursday, the client mentioned that their procurement team had already approved the Phase 2 budget and would share the signed SoW by the following Monday. They also confirmed that they had been waiting for the architecture diagram, which I had sent over the day before but apparently had not reached the right inbox. We agreed I would resend it that afternoon.",
+        "evaluationCriteria": [
+          "Reporting verbs ở Past Simple (mentioned, said, confirmed, agreed)",
+          "Backshift đúng (have approved → had approved, will share → would share, etc.)",
+          "Có ít nhất 1 Past Perfect làm rõ thứ tự sự kiện trong câu chuyện"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w06-d01",
+    "week": 6,
+    "day": 1,
+    "order": 26,
+    "title": "Cam kết tự phát vs kế hoạch có sẵn (will vs going to)",
+    "technicalName": "Will vs Going to",
+    "estimatedMinutes": 25,
+    "conceptMd": "Cả `will` và `be going to` đều nói về tương lai, nhưng **timing và mức độ cam kết khác nhau**.\n\n**1. Will + V (nguyên mẫu)** → quyết định **tự phát**, hứa hẹn, đề nghị giúp ngay tại chỗ:\n- *Client email vừa đến — *I'**ll review** it now and get back to you in 10 minutes.* (quyết định ngay khi nói)\n- *Don't worry, we'**ll handle** the hotfix.* (promise)\n- *I'**ll send** the meeting notes after the call.* (offer)\n\n**2. Be going to + V** → kế hoạch **đã có trước**, ý định, hoặc dự đoán dựa trên dấu hiệu hiện tại:\n- *We'**re going to migrate** the database next sprint.* (plan đã có sẵn)\n- *Based on the error rate, the system **is going to crash** within the hour.* (dự đoán có evidence)\n- *The PM **is going to present** the roadmap to leadership on Tuesday.* (đã arrange)\n\n**Khác biệt nhanh:**\n- *I'll review the PR.* → vừa quyết định lúc nói\n- *I'm going to review the PR after lunch.* → đã có plan từ trước\n\n**Trong client communication:**\n- Quick response/commit ngay → **will**\n- Báo cáo plan / roadmap đã có → **going to**\n\n**Sai phổ biến:** Dùng 'will' cho mọi tương lai làm mất sắc thái plan vs spontaneous.\n\n(tên kỹ thuật: Will vs Going to — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "Client vừa báo có bug critical. Bạn reply ngay — câu nào tự nhiên nhất?",
+        "options": [
+          "We are going to investigate now.",
+          "We will investigate right away.",
+          "We investigate now.",
+          "We have been investigating."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Quyết định tự phát, ngay khi nhận tin → 'will + V'. 'Going to' implies có plan trước, không phù hợp lúc reactive."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Trong sprint planning Monday, bạn báo cáo: 'Tuần này team ___ migrate the auth service.'",
+        "options": [
+          "will migrate",
+          "are going to migrate",
+          "migrate",
+          "are migrating"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Plan đã có sẵn từ trước sprint → 'are going to migrate'. 'Will' OK nhưng kém nhấn 'đã có plan' hơn."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "Looking at the memory usage chart — the pod ___ ___ ___ within 30 minutes if we don't intervene.",
+        "options": [
+          "will / be / crashed",
+          "is going to / crash / /",
+          "is / crashing / /",
+          "will / crash / /"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Dự đoán có evidence (chart, signals hiện tại) → 'is going to crash'. Đây là use case kinh điển của 'going to'."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Standup: 'Nam, ai sẽ pick up bug #123?' — Nam reply ngay:",
+        "options": [
+          "I am going to take it.",
+          "I'll take it.",
+          "I take it.",
+          "I have taken it."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Quyết định tự phát ngay tại chỗ → 'I'll take it'. 'I am going to' nghe như đã decide từ trước (mà câu hỏi vừa được đưa ra)."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Roadmap email cho client: 'Next quarter, we ___ launch 3 major features.'",
+        "options": [
+          "will",
+          "are going to",
+          "are",
+          "have"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Plan dài hạn đã có trên roadmap → 'are going to'. 'Will' cũng grammatical OK nhưng less specific về intention."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "Engineer đứng nhìn dashboard và thấy traffic spike: 'The cache ___ ___ ___ in 2 minutes!'",
+        "options": [
+          "will / overflow / /",
+          "is going to / overflow / /",
+          "overflows / / /",
+          "has / overflowed / /"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Dự đoán dựa evidence trước mắt (traffic spike đang xảy ra) → 'is going to overflow'."
+      },
+      {
+        "id": "r7",
+        "type": "multiple-choice",
+        "question": "Email cho stakeholder: tone của câu nào tốt hơn để commit?",
+        "options": [
+          "We will get you the report by EOD.",
+          "We are going to get you the report by EOD.",
+          "We get you the report by EOD.",
+          "We are getting you the report by EOD."
+        ],
+        "correctAnswer": 0,
+        "explanation": "'Will' = promise / commitment cá nhân, mạnh hơn 'going to' trong context cam kết với stakeholder. Cả 2 đều grammatical."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 email reply NGAY khi client báo lỗi production — cam kết action tự phát (dùng 'will').",
+        "sampleAnswer": "Thanks for flagging this — I'll loop in our on-call engineer right now and we'll send you a status update within the next 30 minutes.",
+        "evaluationCriteria": [
+          "Dùng 'will + V' (hoặc dạng rút gọn 'I'll', 'we'll')",
+          "Tone reactive, immediate — phù hợp tình huống vừa nhận tin",
+          "Có timeframe cụ thể cho commitment (within X minutes/hours)"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 câu trong sprint planning meeting về 1 việc team đã PLAN sẵn cho sprint tới (dùng 'be going to').",
+        "sampleAnswer": "Next sprint, we are going to focus on the analytics dashboard rebuild — we have already broken it down into 8 stories and assigned tech leads for the API, frontend, and migration workstreams.",
+        "evaluationCriteria": [
+          "Dùng 'be going to + V' cho plan đã có sẵn",
+          "Có evidence của planning (breakdown, assignment, scope đã clear)",
+          "Tone proactive, có structure rõ"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 2 câu liên tiếp: 1 dự đoán dựa trên evidence hiện tại ('going to') + 1 cam kết tự phát để xử lý ('will').",
+        "sampleAnswer": "Looking at the error rate trend on staging, the new release is going to hit our SLO threshold within the hour if we don't act. I'll page the SRE team now and we'll roll back the latest change as a precaution.",
+        "evaluationCriteria": [
+          "Câu 1: dự đoán dựa evidence dùng 'is/are going to'",
+          "Câu 2: quyết định reactive/cam kết dùng 'will' (hoặc dạng rút gọn)",
+          "2 câu liên kết logic — nhận biết vấn đề rồi action ngay"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w06-d02",
+    "week": 6,
+    "day": 2,
+    "order": 27,
+    "title": "Lịch hẹn đã sắp xếp với người khác (am meeting tomorrow)",
+    "technicalName": "Present Continuous for Future",
+    "estimatedMinutes": 25,
+    "conceptMd": "Khi nói về **kế hoạch tương lai đã sắp xếp với người khác** (meeting trên calendar, đã agree với bên khác), tiếng Anh dùng **Present Continuous** — dù về nghĩa là tương lai.\n\n**Cấu trúc:** `am/is/are + V-ing` + thời gian tương lai cụ thể.\n\n**Khác biệt với 'going to':**\n- *We **are going to launch** v3 next month.* → plan/intention (chưa book ai)\n- *We **are launching** v3 next Tuesday at 10 AM with the client team.* → đã arranged\n\n**Use case business:**\n\n1. **Calendar appointments:**\n   - *I **am meeting** the client at 2 PM tomorrow.*\n   - *We **are presenting** the roadmap to leadership on Friday.*\n\n2. **Confirmed arrangements:**\n   - *The vendor **is sending** new credentials by EOD.*\n   - *Our QA team **is running** the full regression on Thursday.*\n\n**Tín hiệu:** thường có **thời gian cụ thể** (tomorrow at 2, on Friday, next Tuesday at 10 AM).\n\n**Lưu ý:** chỉ dùng khi đã **commit có người khác involve** — plan tự thân chưa arranged dùng 'going to'.\n\n- ❌ *I am going on vacation maybe next month.* (chưa book)\n- ✅ *I am going on vacation from May 1 to May 8 — flights are booked.*\n\n(tên kỹ thuật: Present Continuous for Future — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "Câu nào phù hợp nhất khi báo cáo lịch họp đã đặt với client?",
+        "options": [
+          "I will meet the client at 2 PM tomorrow.",
+          "I am meeting the client at 2 PM tomorrow.",
+          "I meet the client at 2 PM tomorrow.",
+          "I have met the client at 2 PM tomorrow."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Lịch đã trên calendar, có 2 bên xác nhận → Present Continuous cho future. 'Will' nghe spontaneous, không match context."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Câu nào diễn đạt 'đã arranged' tốt nhất?",
+        "options": [
+          "Our QA team is going to run regression on Thursday.",
+          "Our QA team is running the full regression on Thursday at 9 AM.",
+          "Our QA team runs regression on Thursday.",
+          "Our QA team will run regression on Thursday."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Câu B có thời gian cụ thể (Thursday 9 AM) + arrangement đã set → Present Continuous. Các câu khác mơ hồ hơn về mức commit."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "I ___ ___ to Singapore next Monday for the client workshop — flights and hotels are confirmed.",
+        "options": [
+          "will / fly",
+          "am / flying",
+          "fly / /",
+          "have / flown"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Travel đã book (flights, hotels confirmed) → Present Continuous cho future."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Câu nào KHÔNG phù hợp dùng Present Continuous cho future?",
+        "options": [
+          "We are demoing the new feature to the executive team on Friday.",
+          "I am picking up the on-call shift this weekend.",
+          "I am thinking about taking next Friday off.",
+          "The vendor is delivering the new credentials by 5 PM today."
+        ],
+        "correctAnswer": 2,
+        "explanation": "'I am thinking about...' = chưa commit, chưa arrange. Plan tự thân chưa cứng → nên dùng 'going to' hoặc 'might'. 3 câu kia đều arranged."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Email gửi client: cách nào pro nhất để confirm meeting?",
+        "options": [
+          "I will see you at 10 AM Wednesday.",
+          "We are meeting at 10 AM Wednesday in the main conference room.",
+          "We meet at 10 AM Wednesday.",
+          "We are going to meet at 10 AM Wednesday."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Câu B confirm cụ thể — Present Continuous + thời gian + địa điểm = tone professional, đã arranged."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "Just FYI — the engineering team ___ ___ a hackathon ___ Friday from 9 AM to 6 PM, so PR reviews may be slower that day.",
+        "options": [
+          "will / run / on",
+          "are / running / on",
+          "run / / on",
+          "have / run / on"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Sự kiện đã được tổ chức (có thời gian, location, người tham gia) → Present Continuous cho future."
+      },
+      {
+        "id": "r7",
+        "type": "multiple-choice",
+        "question": "Status update cho stakeholder, câu nào tự nhiên nhất?",
+        "options": [
+          "We will present the prototype to the design team tomorrow afternoon.",
+          "We are presenting the prototype to the design team tomorrow afternoon at 2.",
+          "We present the prototype to the design team tomorrow afternoon.",
+          "We have presented the prototype to the design team tomorrow afternoon."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Đã arrange với design team + có thời gian cụ thể → Present Continuous cho future."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 câu báo cáo client về 1 cuộc họp đã được đặt lịch tuần tới (dùng Present Continuous cho future).",
+        "sampleAnswer": "Our engineering team is meeting your security team at 3 PM next Tuesday to walk through the data flow diagrams and confirm the compliance requirements before development kicks off.",
+        "evaluationCriteria": [
+          "Dùng am/is/are + V-ing + thời gian tương lai cụ thể",
+          "Có context arrangement (ai, ở đâu, làm gì)",
+          "Thời gian cụ thể (next Tuesday, Friday morning, etc.)"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 câu thông báo team về 1 event/workshop đã được setup cho tuần tới (dùng Present Continuous).",
+        "sampleAnswer": "Heads up — we are hosting a 2-hour onboarding session for the new client team next Wednesday from 10 AM to noon in the main meeting room, so the dev environment will be reserved during that window.",
+        "evaluationCriteria": [
+          "Cấu trúc Present Continuous cho future event",
+          "Thời gian + địa điểm + người tham gia cụ thể (proof of 'arranged')",
+          "Có thêm thông tin impact / heads-up cho team"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 2 câu liên tiếp về kế hoạch tuần tới: câu 1 dùng 'going to' (plan/intention), câu 2 dùng Present Continuous (specific arrangement đã book).",
+        "sampleAnswer": "Next sprint, we are going to focus on hardening the payment flow before the holiday traffic peak. To kick things off, we are running a threat modeling workshop with the security team on Monday at 9 AM and demoing the proposed mitigation plan to the client on Thursday.",
+        "evaluationCriteria": [
+          "Câu 1: 'going to + V' cho plan/intention chung",
+          "Câu 2: Present Continuous + thời gian cụ thể cho arrangement đã book",
+          "2 câu thể hiện được khác biệt: intention → specific scheduled action"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w06-d03",
+    "week": 6,
+    "day": 3,
+    "order": 28,
+    "title": "Lịch trình cố định, schedule, release calendar (the demo starts at 3)",
+    "technicalName": "Present Simple for Future",
+    "estimatedMinutes": 25,
+    "conceptMd": "Khi nói về **lịch trình cố định, schedule, calendar event** trong tương lai — đặc biệt là việc do tổ chức/hệ thống quy định (không thay đổi tùy người) — dùng **Present Simple**.\n\n**Cấu trúc:** V / V-s + thời gian tương lai.\n\n**Use case business:**\n\n1. **Meeting / event có lịch cố định:**\n   - *The all-hands **starts** at 10 AM tomorrow.*\n   - *The sprint **ends** on Friday.*\n   - *Q1 planning **kicks off** Monday morning.*\n\n2. **Release calendar / schedule cố định:**\n   - *The next release **goes live** at 14:00 UTC.*\n   - *The new pricing **takes effect** January 1st.*\n   - *The deprecation **happens** end of Q2.*\n\n3. **Recurring / scheduled events:**\n   - *Our retro **is** every other Thursday.*\n   - *The status report **goes out** every Monday morning.*\n\n**Khác biệt với Present Continuous for future:**\n- *I **am meeting** the client at 2.* → personal arrangement (calendar invite cá nhân)\n- *The kickoff **starts** at 2.* → event do tổ chức/calendar quy định\n\n**Khác biệt với 'will' / 'going to':**\n- *The demo **starts** at 3.* (lịch cố định, schedule)\n- *I **will join** the demo at 3.* (quyết định cá nhân)\n\n**Tone professional:** Present Simple cho schedule = formal, neutral, factual. Phù hợp release notes, calendar emails, status updates.\n\n(tên kỹ thuật: Present Simple for Future (Schedules) — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "Calendar email: 'The sprint planning ___ at 10 AM tomorrow in the main conference room.'",
+        "options": [
+          "is going to start",
+          "will start",
+          "starts",
+          "is starting"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Schedule cố định do calendar quy định → Present Simple ('starts'). 'Is starting' cũng OK nhưng less neutral hơn."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Release notes: 'Version 3.2 ___ live at 14:00 UTC on November 15.'",
+        "options": [
+          "is going",
+          "will go",
+          "goes",
+          "is going to go"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Release schedule cố định trên calendar → Present Simple ('goes live'). Tone formal, neutral, factual."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "Reminder: Our weekly client sync ___ every Tuesday at 9 AM Pacific.",
+        "options": [
+          "is happening",
+          "happens",
+          "will happen",
+          "is going to happen"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Recurring event cố định → Present Simple ('happens'). Đây là pattern lặp lại trên schedule."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Trong release announcement, câu nào FORMAL nhất?",
+        "options": [
+          "The new pricing is going to take effect on January 1.",
+          "The new pricing will take effect on January 1.",
+          "The new pricing takes effect on January 1.",
+          "The new pricing is taking effect on January 1."
+        ],
+        "correctAnswer": 2,
+        "explanation": "Present Simple cho schedule changes = tone official, formal nhất. Phù hợp announcement document."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "So sánh: 'The demo starts at 3.' vs 'I am demoing at 3.'",
+        "options": [
+          "Nghĩa giống hệt nhau.",
+          "Câu 1: event trên schedule. Câu 2: tôi là người demo (arranged).",
+          "Câu 1 sai grammar, câu 2 đúng.",
+          "Câu 1 nói quá khứ, câu 2 nói tương lai."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Câu 1: event được organize, thời gian cố định. Câu 2: cá nhân tôi đã arranged việc demo (vai trò chủ thể khác)."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "FYI for the team: the deprecation of API v1 ___ on March 31, 2025 — please migrate clients before then.",
+        "options": [
+          "is happening",
+          "happens",
+          "will happen",
+          "is going to happen"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Schedule cố định đã được đưa vào roadmap/calendar → Present Simple ('happens'). Tone formal, factual cho announcement."
+      },
+      {
+        "id": "r7",
+        "type": "multiple-choice",
+        "question": "Email: 'Just confirming — when does the maintenance window start?'  — câu trả lời formal nhất:",
+        "options": [
+          "It will start at 2 AM UTC.",
+          "It is going to start at 2 AM UTC.",
+          "It starts at 2 AM UTC.",
+          "It is starting at 2 AM UTC."
+        ],
+        "correctAnswer": 2,
+        "explanation": "Maintenance window = scheduled event cố định → Present Simple ('starts'). Match tone của câu hỏi formal."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 câu trong release notes thông báo schedule release sắp tới (dùng Present Simple cho future).",
+        "sampleAnswer": "Version 4.1 goes live in production at 14:00 UTC on Thursday, November 21, with a planned 5-minute maintenance window during which the API will return 503 responses.",
+        "evaluationCriteria": [
+          "Dùng Present Simple cho main scheduled event ('goes live', 'launches', 'releases')",
+          "Có thời gian cụ thể với timezone (UTC, Pacific, etc.)",
+          "Tone formal, neutral, phù hợp release notes"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 calendar reminder cho team về 1 event định kỳ (recurring) (dùng Present Simple).",
+        "sampleAnswer": "Friendly reminder — our sprint retrospective runs every other Friday at 4 PM Pacific in the team Zoom room, and the agenda template lives in the shared Notion workspace.",
+        "evaluationCriteria": [
+          "Dùng Present Simple cho recurring event ('runs', 'happens', 'meets')",
+          "Có frequency rõ ràng (every other Friday, weekly, monthly)",
+          "Có thông tin support (location, agenda link, etc.)"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 2 câu so sánh: 1 câu dùng Present Simple cho schedule cố định + 1 câu dùng Present Continuous cho personal arrangement liên quan tới schedule đó.",
+        "sampleAnswer": "The quarterly business review starts at 9 AM sharp on Monday and runs until noon. I am presenting the engineering metrics segment from 10:15 to 10:45, so I will join the call about 15 minutes early to test the screen share.",
+        "evaluationCriteria": [
+          "Câu 1: Present Simple cho event schedule cố định ('starts', 'runs')",
+          "Câu 2: Present Continuous cho personal arrangement ('am presenting', 'am demoing')",
+          "2 câu liên kết logic — schedule chung + role cá nhân trong schedule đó"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w06-d04",
+    "week": 6,
+    "day": 4,
+    "order": 29,
+    "title": "Diễn đạt mức độ tự tin về tương lai (probably, definitely, certainly)",
+    "technicalName": "Future Adverbs of Certainty",
+    "estimatedMinutes": 25,
+    "conceptMd": "Khi commit tương lai cho client, **mức độ tự tin** rất quan trọng — over-promise gây mất uy tín, under-promise gây mất cơ hội. Adverbs giúp **calibrate cam kết** chính xác.\n\n**Mức độ tự tin từ thấp đến cao:**\n\n| Adverb | % chắc chắn |\n|---|---|\n| possibly / maybe | ~30-50% |\n| probably | ~70-80% |\n| most likely | ~80-90% |\n| almost certainly | ~95% |\n| definitely / certainly | ~99-100% |\n\n**Cấu trúc:** `will + adverb + V`:\n- *We will **probably** ship by Friday.*\n- *We will **definitely** prioritize this.*\n\n**Negative form đặc biệt** — adverb đứng TRƯỚC 'won't':\n- ✅ *We **probably won't** make Friday.*\n- ❌ *We **won't probably** make Friday.* (sai word order)\n\n**Use case business:**\n\n1. **Hedged estimate:** *We **will most likely** complete UAT by Wednesday — I'll confirm Tuesday EOD.*\n2. **Strong commitment:** *We **will definitely** address the security finding before release.*\n3. **Diplomatic 'no':** *We **probably won't** add scope without pushing the date.*\n\n**Tip pro:** dùng adverbs để **avoid binary yes/no** — cho client thấy bạn đã đánh giá risk.\n\n(tên kỹ thuật: Adverbs of Certainty with Will — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "Câu nào diễn đạt mức tự tin CAO NHẤT?",
+        "options": [
+          "We will possibly ship by Friday.",
+          "We will probably ship by Friday.",
+          "We will definitely ship by Friday.",
+          "We might ship by Friday."
+        ],
+        "correctAnswer": 2,
+        "explanation": "'Definitely' = ~99% confident, cam kết mạnh nhất. Possibly < probably < definitely."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Negative form đúng của 'We will probably miss the deadline':",
+        "options": [
+          "We won't probably miss the deadline.",
+          "We probably won't miss the deadline.",
+          "We don't probably miss the deadline.",
+          "We probably don't will miss the deadline."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Negative form: adverb đứng TRƯỚC 'won't': 'probably won't'. Đây là lỗi grammar phổ biến."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "Looking at the current velocity, we ___ ___ ___ all 8 stories — let me confirm by Wednesday standup.",
+        "options": [
+          "will / definitely / complete",
+          "will / most likely / complete",
+          "complete / most likely / will",
+          "are / most likely / completing"
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Most likely' = ~80-90% confident, phù hợp với 'let me confirm' (chưa cam kết tuyệt đối)."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Diplomatic 'no' với client xin thêm scope — câu nào tone tốt nhất?",
+        "options": [
+          "We won't add scope.",
+          "We probably won't be able to add the new scope without pushing the date.",
+          "No, we will not add scope.",
+          "We are not adding scope."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Probably won't' + giải thích trade-off = diplomatic. Soft refusal mà vẫn rõ ràng về risk."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Strong commitment cho security finding — câu nào phù hợp?",
+        "options": [
+          "We might fix the security issue.",
+          "We will probably fix the security issue.",
+          "We will definitely address the finding before release.",
+          "We possibly will fix it."
+        ],
+        "correctAnswer": 2,
+        "explanation": "Security finding = không thể hedge → 'definitely' cho cam kết mạnh. 'Address the finding' = tone professional."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "We ___ have a more accurate estimate after Wednesday's planning, but we ___ won't need more than 2 sprints.",
+        "options": [
+          "will / probably",
+          "definitely / certainly",
+          "possibly / definitely",
+          "will / definitely"
+        ],
+        "correctAnswer": 0,
+        "explanation": "'Will have' (factual statement) + 'probably won't' (hedged estimate, 70-80% confident)."
+      },
+      {
+        "id": "r7",
+        "type": "multiple-choice",
+        "question": "Câu nào SAI?",
+        "options": [
+          "I will probably join the demo.",
+          "I probably will join the demo.",
+          "I probably won't make it.",
+          "I won't probably make it."
+        ],
+        "correctAnswer": 3,
+        "explanation": "Negative: adverb (probably) đứng trước 'won't', không phải sau. 'I won't probably' sai word order."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 câu cam kết MẠNH với client về 1 deliverable không thể trượt (dùng 'definitely' hoặc 'certainly').",
+        "sampleAnswer": "We will definitely have the SOC2 audit logs ready for your compliance review by November 30 — this is a hard commitment and we have already assigned a dedicated engineer to own delivery.",
+        "evaluationCriteria": [
+          "Dùng 'will definitely' hoặc 'will certainly' cho cam kết mạnh",
+          "Có evidence của commitment (assigned owner, dedicated resource, etc.)",
+          "Tone confident nhưng professional, không over-promise"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 câu hedged estimate cho client (dùng 'probably', 'most likely' hoặc 'possibly') — kèm thông tin sẽ confirm khi nào.",
+        "sampleAnswer": "Based on current velocity, we will most likely complete the integration testing by next Wednesday, but I'll send you a confirmed update after our Tuesday mid-sprint review.",
+        "evaluationCriteria": [
+          "Dùng 'most likely' / 'probably' để hedge (không over-commit)",
+          "Có giải thích về evidence (velocity, current progress, dependencies)",
+          "Có timeline để follow up với client (khi nào confirm)"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 1 câu diplomatic push-back về scope mới — dùng 'probably won't' + giải thích trade-off + đề xuất alternative.",
+        "sampleAnswer": "We probably won't be able to fit the new analytics dashboard into the current sprint without sliding the payment integration into next sprint — would you like to swap priorities, or shall we tackle the dashboard as the first item next sprint?",
+        "evaluationCriteria": [
+          "Dùng 'probably won't' (word order đúng — adverb TRƯỚC won't)",
+          "Giải thích trade-off rõ ràng (cái gì phải hy sinh nếu accept scope mới)",
+          "Có alternative / next step để move conversation forward"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w06-d05",
+    "week": 6,
+    "day": 5,
+    "order": 30,
+    "title": "Tổng hợp Future — viết email cam kết và softening với client",
+    "technicalName": "Future Forms Review",
+    "estimatedMinutes": 30,
+    "conceptMd": "Tuần này tổng hợp 4 cách diễn đạt tương lai để chọn đúng cho từng context business.\n\n**Decision flow:**\n\n1. **Quyết định ngay / promise / offer** → **will**\n   - *Thanks for the report — I'll review it this afternoon.*\n\n2. **Plan đã có trước, hoặc dự đoán có evidence** → **be going to**\n   - *We're going to refactor the auth service next quarter.*\n\n3. **Arrangement đã book, có thời gian cụ thể** → **Present Continuous**\n   - *I'm meeting the client at 2 PM Wednesday.*\n\n4. **Schedule cố định / release calendar** → **Present Simple**\n   - *The maintenance window starts at 2 AM UTC.*\n\n5. **Calibrate độ tự tin** → **will + adverb**\n   - *We will probably ship Friday.* / *We definitely won't miss the deadline.*\n\n**Pattern email cam kết:**\n\n> *Our team **is going to** prioritize the integration this sprint. I'**m meeting** the engineering lead tomorrow at 10 AM. The first demo **happens** Friday at 3 PM. We **will most likely** have a production-ready version by end of next sprint.*\n\n**Soften over-commitment:**\n- 'We will ship' → 'We will most likely ship' (hedge)\n- 'We will fix' → 'We are going to investigate first, then commit'\n\n(tên kỹ thuật: Future Forms Review — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "Client vừa báo lỗi production. Reply nào phù hợp tone nhất?",
+        "options": [
+          "I am investigating it now.",
+          "I'll investigate right away and update you within 15 minutes.",
+          "I investigate it now.",
+          "I am going to investigate it tomorrow."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Quyết định reactive ngay khi nhận tin → 'will' (I'll). Có timeline cụ thể cho commit."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Roadmap email: 'Next quarter, we ___ launch 3 features. The first demo ___ at 10 AM Pacific on January 15.'",
+        "options": [
+          "will launch / is starting",
+          "are going to launch / starts",
+          "launch / will start",
+          "are launching / is going to start"
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Are going to launch' = plan đã có trên roadmap. Demo schedule cố định → 'starts' (Present Simple)."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "Status email: 'I ___ ___ the security team tomorrow at 2 PM to walk through the findings, and we ___ ___ have a remediation plan by Friday.'",
+        "options": [
+          "will / meet / will / definitely",
+          "am / meeting / will / most likely",
+          "meet / / will / certainly",
+          "am / going to meet / will / probably"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Meeting đã arranged với security team → Present Continuous ('am meeting'). 'Most likely' hedge cho commitment chưa hard."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Câu nào diplomatic push-back tốt nhất?",
+        "options": [
+          "We won't add the new scope.",
+          "We probably won't be able to add the new scope without pushing the date.",
+          "We are not going to add the new scope.",
+          "We don't add the new scope."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Probably won't' hedge + giải thích trade-off = diplomatic. 'Won't' (cứng) làm tone đối đầu hơn."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Email FYI cho team: 'The new pricing ___ effect on January 1.'",
+        "options": [
+          "will take",
+          "is going to take",
+          "takes",
+          "is taking"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Schedule cố định cho announcement → Present Simple ('takes'). Tone formal, neutral nhất."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "Reply tới client: 'Thanks for flagging this — I ___ loop in our SRE team now. We ___ ___ have RCA ready ___ EOD.'",
+        "options": [
+          "will / will / definitely / by",
+          "am going to / probably / will / before",
+          "am / are / certainly / on",
+          "/ will / possibly / at"
+        ],
+        "correctAnswer": 0,
+        "explanation": "'I'll loop in' = reactive commit. 'Will definitely have RCA by EOD' = strong commitment với deadline."
+      },
+      {
+        "id": "r7",
+        "type": "multiple-choice",
+        "question": "Trong status email TỔNG HỢP, đoạn nào dùng future forms TỐT NHẤT?",
+        "options": [
+          "We will refactor auth. I will meet client tomorrow. The demo will be at 3.",
+          "We are going to refactor auth next sprint. I am meeting the client at 10 AM tomorrow. The demo starts at 3 PM Friday. We will most likely have v1 ready by EOM.",
+          "We refactor auth. I meet client. Demo happens.",
+          "We are refactoring auth. I will be meeting client. The demo is going to start at 3."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Câu B dùng đúng từng form: 'going to' cho plan, Present Continuous cho meeting đã arranged, Present Simple cho schedule, 'most likely' cho hedged estimate."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 reactive reply cho client (vừa nhận tin bug) — dùng 'will' cho commitment ngay + 'going to' cho plan tiếp theo.",
+        "sampleAnswer": "Thanks for flagging this — I'll page our on-call engineer immediately and we'll send you a status update within 30 minutes. Once we have root cause confirmed, we are going to share a detailed RCA and remediation plan by tomorrow EOD.",
+        "evaluationCriteria": [
+          "Có 'will' (hoặc rút gọn 'I'll', 'we'll') cho reactive commitment",
+          "Có 'going to' cho plan/next step đã có sequence",
+          "Có timeframe cụ thể cho mỗi commitment (within X, by Y)"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 status email (3-4 câu) cho client kết hợp: 'going to' (plan sprint), Present Continuous (meeting đã arranged), Present Simple (release schedule), 'will + adverb' (hedged estimate).",
+        "sampleAnswer": "Quick update on the integration: next sprint, we are going to focus on the webhook event pipeline. Our engineering lead is meeting your API team at 2 PM Wednesday to lock the contract spec. The first staging deployment goes live at 14:00 UTC on Friday, and we will most likely have a production candidate by end of the following sprint — I'll confirm the exact date after Wednesday's review.",
+        "evaluationCriteria": [
+          "Có cả 4 future forms (going to + Present Continuous + Present Simple + will + adverb)",
+          "Mỗi form match đúng context (plan, arranged meeting, schedule, hedged estimate)",
+          "Tone professional và proactive, có timeline rõ"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 1 email diplomatic push-back về scope client mới xin — dùng 'probably won't' để soften + 'will' để commit alternative + 'going to' để propose new plan.",
+        "sampleAnswer": "Thanks for raising the new analytics requirement — we probably won't be able to fit it into the current sprint without pushing the payment integration into next sprint, which I know is your priority. Here's what I'd propose: we will lock the payment integration this sprint as planned, and starting next sprint we are going to dedicate one engineer to the analytics work so you have a working prototype within 2 weeks. Happy to discuss on our Thursday sync if helpful.",
+        "evaluationCriteria": [
+          "'Probably won't' (word order đúng) để hedge cho refusal",
+          "'Will' để commit alternative ngay (deliver scope đã agree)",
+          "'Going to' để propose plan mới cho scope thêm — sequence rõ"
+        ]
+      }
+    ]
+  }
+]

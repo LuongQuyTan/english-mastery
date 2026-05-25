@@ -1,0 +1,690 @@
+[
+  {
+    "id": "w15-d01",
+    "week": 15,
+    "day": 1,
+    "order": 71,
+    "title": "Diễn đạt sự không chắc chắn cho client (seems / appears / looks like)",
+    "technicalName": "Hedging with Seems / Appears / Looks Like",
+    "estimatedMinutes": 25,
+    "conceptMd": "Khi báo cáo về **trạng thái kỹ thuật hoặc nguyên nhân** mà bạn **chưa 100% chắc chắn**, đừng dùng câu khẳng định mạnh — dùng `seems / appears / looks like` để **hedge (làm mềm)**. Phase 2 nhấn mạnh đây là default tone cho client communication khi chưa có full data.\n\n**3 cấu trúc cốt lõi:**\n\n1. **It seems (that) + clause** — phổ biến nhất, neutral:\n   - *It **seems** the issue is isolated to one tenant.*\n   - *It **seems that** the cache invalidation is firing twice.*\n\n2. **It appears (that) + clause** — formal hơn, thường dùng trong written report:\n   - *It **appears** the bug was introduced in the v2.3 release.*\n\n3. **It looks like + clause** — casual hơn, OK trong Slack / standup:\n   - *It **looks like** we hit a rate limit on the third-party API.*\n\n**Cấu trúc với subject cụ thể:**\n\n- *The error **seems to be** related to the new query plan.* (seems to + V)\n- *The user **appears to have abandoned** the checkout at step 3.* (appears to have + V3)\n\n**Vì sao quan trọng:**\n\n- ❌ *The bug is in the auth service.* (chưa chắc → bị đọc là khẳng định)\n- ✅ *The bug **seems to be** in the auth service — we're still confirming.* (diplomatic)\n\n**Pair với 'based on what we've seen so far' / 'pending further investigation':**\n\n- *Based on what we've seen, it **seems** the latency is tied to the new index.*\n- *It **appears** the rollback succeeded, pending the post-deploy verification.*\n\n(tên kỹ thuật: Hedging with Seems / Appears — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "Báo cáo client trong incident (chưa root-caused) — câu nào diplomatic nhất?",
+        "options": [
+          "The bug is in the auth service.",
+          "It seems the bug is in the auth service — we're still confirming with logs.",
+          "The bug will be in the auth service.",
+          "The bug was in the auth service."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Chưa root-caused → 'seems' + 'we're still confirming' = hedge + transparent. Câu A khẳng định khi chưa có evidence — rủi ro tone cho client."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Written incident report cho client exec — câu nào formal phù hợp nhất?",
+        "options": [
+          "Looks like the bug came from v2.3.",
+          "It appears the bug was introduced in the v2.3 release, based on the regression range identified by git bisect.",
+          "The bug came from v2.3 maybe.",
+          "Bug from v2.3."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'It appears + clause + evidence' = formal hedge phù hợp cho written report gửi exec. Câu A casual hơn, phù hợp Slack."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "Slack message cho on-call team: 'It ___ ___ we hit a rate limit on the third-party API — getting 429s on about 20% of requests.'",
+        "options": [
+          "looks like",
+          "look like",
+          "looks alike",
+          "is looks"
+        ],
+        "correctAnswer": 0,
+        "explanation": "'It looks like + clause' = casual hedge phù hợp Slack/standup. 'Looks' (3rd person singular 's') vì subject là 'it'."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Phân biệt: 'The cache is stale' vs 'The cache seems to be stale.' Sự khác biệt?",
+        "options": [
+          "Nghĩa giống hệt nhau.",
+          "Câu 1 = khẳng định chắc chắn; Câu 2 = hedge, suy luận chưa 100% chắc.",
+          "Câu 1 = hiện tại; Câu 2 = quá khứ.",
+          "Câu 2 sai grammar."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Seems to be' = hedge — diplomatic khi chưa có full evidence. 'Is' = khẳng định, chỉ dùng khi đã confirm bằng log/metric."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Standup update: 'Story 4 sẽ trễ — chưa chắc nhưng có vẻ vậy.' Câu nào diplomatic nhất?",
+        "options": [
+          "Story 4 will slip.",
+          "It looks like story 4 might slip — the API dependency is taking longer than estimated, but we'll know for sure by EOD.",
+          "Story 4 slip.",
+          "Story 4 must slip."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'It looks like + might + by EOD' = hedge + timeline để re-confirm. Câu A khẳng định khi chưa chắc — over-commit risk."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "Status report: 'The user ___ ___ ___ ___ the checkout at step 3 — drop-off jumps from 12% to 47% there.'",
+        "options": [
+          "appears to have abandoned",
+          "appears to abandoned",
+          "appear to has abandoned",
+          "is appear to abandon"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Cấu trúc: 'appears to have + V3' = hedge về việc đã xảy ra trong quá khứ. Đúng: 'appears to have abandoned'."
+      },
+      {
+        "id": "r7",
+        "type": "multiple-choice",
+        "question": "Câu nào KHÔNG phải hedging?",
+        "options": [
+          "It seems the issue is isolated to one tenant.",
+          "It appears the rollback succeeded.",
+          "It looks like we hit a rate limit.",
+          "The issue is definitely in the auth service."
+        ],
+        "correctAnswer": 3,
+        "explanation": "Câu D dùng 'definitely' = khẳng định mạnh, ngược với hedging. 3 câu khác đều mở đầu bằng seems / appears / looks like."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 Slack message báo on-call team về 1 incident mới phát hiện — chưa chắc nguyên nhân (dùng 'It looks like...' + observation).",
+        "sampleAnswer": "It looks like we're getting elevated 5xx errors on the search endpoint — about 8% over the last 10 minutes — and the timing matches the deploy we pushed at 2:15 PM. Looking into it now and will post an update in 15.",
+        "evaluationCriteria": [
+          "Dùng 'It looks like + clause' đúng cho tone casual Slack",
+          "Có observation cụ thể (số liệu, timing, endpoint) — không vague",
+          "Có next step / commit timeline để team theo dõi"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 câu cho client trong status email — báo 1 hypothesis về root cause (dùng 'It seems / The X seems to be...' + caveat 'still confirming').",
+        "sampleAnswer": "It seems the latency degradation is tied to the new caching layer interacting poorly with the cold-start traffic pattern, though we are still confirming this with a targeted test in staging today before committing to a fix.",
+        "evaluationCriteria": [
+          "Dùng 'It seems' hoặc 'X seems to be' đúng cấu trúc hedge",
+          "Có hypothesis cụ thể (kỹ thuật, không chung chung)",
+          "Có caveat ('still confirming' / 'pending verification') để giữ tone transparent"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 1 đoạn 2 câu trong incident report formal cho client exec — câu 1 dùng 'It appears + clause' để summarize finding sơ bộ, câu 2 dùng 'X appears to have + V3' để mô tả user behavior trong incident.",
+        "sampleAnswer": "It appears the database connection pool was exhausted during the 2:30 PM traffic burst, based on the timeout pattern observed in the application logs and the connection-count metric. Approximately 1,400 users appear to have experienced failed checkout attempts during the 12-minute window, and we are reaching out individually to those tenants whose orders were affected.",
+        "evaluationCriteria": [
+          "Câu 1: dùng 'It appears + clause' + evidence (logs, metrics) — tone formal phù hợp exec",
+          "Câu 2: dùng 'X appears to have + V3' để hedge về user behavior trong quá khứ",
+          "Cả 2 câu giữ tone professional, không over-claim khi chưa hoàn tất post-mortem"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w15-d02",
+    "week": 15,
+    "day": 2,
+    "order": 72,
+    "title": "Diễn đạt xu hướng và xác suất (tends to / generally / usually)",
+    "technicalName": "Probabilistic Hedging (Tends to / Generally / Usually)",
+    "estimatedMinutes": 25,
+    "conceptMd": "Khi mô tả **một xu hướng chung** thay vì **một sự thật tuyệt đối**, dùng `tends to / generally / usually / typically`. Đây là cách diplomatic để **không over-generalize** — quan trọng khi nói về behavior của user, performance của hệ thống, hoặc quy trình của team client.\n\n**Pattern 1: Subject + tends to + V** (xu hướng):\n\n- *Our deploys **tend to take** about 8 minutes on average.*\n- *Clients in this tier **tend to ask** for custom SLAs.*\n\n**Pattern 2: Adverbs (generally / usually / typically) + V**:\n\n- *We **generally** ship on Wednesdays to avoid Friday firefights.*\n- *Production deploys **usually** complete in under 10 minutes.*\n- *Sprint retros **typically** run 45 minutes.*\n\n**Pattern 3: 'In most cases' / 'More often than not' (formal hơn):**\n\n- *In most cases, the auto-scaler kicks in within 90 seconds.*\n- *More often than not, the bottleneck is the database, not the API layer.*\n\n**Vì sao quan trọng:**\n\n- ❌ *Our deploys take 8 minutes.* (sounds absolute — 1 lần slow là counter-example)\n- ✅ *Our deploys **tend to take** about 8 minutes.* (hedge — cho phép exception)\n\n**Trong client estimate:**\n\n- *Migrations of this size **typically** take 2-3 sprints, though we'll know more after the discovery spike.*\n\n**Tránh combo over-hedging** (yếu tone):\n\n- ❌ *It might possibly maybe tend to perhaps take 8 minutes.* (over-hedged = vague)\n- ✅ *It **typically** takes about 8 minutes.* (1 hedge đủ rồi)\n\n(tên kỹ thuật: Probabilistic Adverbs — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "Estimation cho client mới về deploy time — câu nào diplomatic và accurate nhất?",
+        "options": [
+          "Our deploys take 8 minutes.",
+          "Our production deploys typically take 8-12 minutes, depending on the size of the change.",
+          "Our deploys always take 8 minutes.",
+          "Our deploys will take 8 minutes."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Typically + range + depending on' = hedge cho xu hướng chung + cho phép variation. Câu A,C khẳng định tuyệt đối — 1 deploy slow là gãy commitment."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Mô tả behavior của user segment cho client — câu nào tự nhiên?",
+        "options": [
+          "Enterprise clients always need custom SLAs.",
+          "Enterprise clients in this tier tend to ask for custom SLA terms during contract negotiation.",
+          "Enterprise clients ask custom SLAs.",
+          "Enterprise clients will ask custom SLAs."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Tend to + V' = mô tả xu hướng chung — không absolute. Câu A dùng 'always' nguy hiểm vì chỉ cần 1 client không yêu cầu là phản chứng."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "Sprint retro insight: 'Bottlenecks ___ ___ ___ in the integration testing phase, not in development itself — based on the last 5 sprints.'",
+        "options": [
+          "tend to occur",
+          "tends to occur",
+          "tend to occurs",
+          "tending to occur"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Subject plural ('bottlenecks') → 'tend to + V nguyên mẫu'. Không 's' ở 'tend' và không 's' ở 'occur'."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Phân biệt: 'Migrations take 2 sprints' vs 'Migrations typically take 2 sprints.' Sự khác biệt?",
+        "options": [
+          "Nghĩa giống hệt nhau.",
+          "Câu 1 = absolute (rủi ro over-commit); Câu 2 = hedge cho xu hướng chung (cho phép variation).",
+          "Câu 2 sai grammar.",
+          "Câu 1 formal hơn câu 2."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Typically' = hedge cho xu hướng. Khi client hỏi estimate, nên dùng để client hiểu là 'thường' chứ không phải 'luôn luôn'."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Câu nào OVER-HEDGED (yếu tone)?",
+        "options": [
+          "Our deploys typically take 8 minutes.",
+          "Our deploys might possibly maybe tend to perhaps take around 8 minutes or so.",
+          "Our deploys tend to take 8 minutes.",
+          "Our deploys generally complete in under 10 minutes."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Quá nhiều hedge stacked (might+possibly+maybe+tend+perhaps+around+or so) = vague, không actionable. Dùng 1 hedge là đủ."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "Pre-sales call: 'Migrations of this size ___ ___ 2-3 sprints, though we will know more after the discovery spike next week.'",
+        "options": [
+          "typically take",
+          "typical takes",
+          "typically takes",
+          "typical take"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Adverb 'typically' + verb 'take' nguyên mẫu (subject 'migrations' số nhiều). 'Typical' là tính từ, không dùng làm adverb ở đây."
+      },
+      {
+        "id": "r7",
+        "type": "multiple-choice",
+        "question": "Câu nào diplomatic nhất trong status email cho client?",
+        "options": [
+          "The bottleneck is the database.",
+          "More often than not, the bottleneck in workloads like yours is the database layer rather than the API gateway, which is why we want to start there.",
+          "Database is always the bottleneck.",
+          "Database bottleneck."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'More often than not + caveat (in workloads like yours) + reasoning' = formal hedge + actionable. Câu A,C quá absolute."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 câu estimate cho client mới về một số liệu vận hành (dùng 'typically' hoặc 'generally' + range).",
+        "sampleAnswer": "Our production deploys typically complete in 8-12 minutes, with about 90% of them finishing inside that window over the last quarter, though larger schema changes can push that to 20 minutes.",
+        "evaluationCriteria": [
+          "Dùng 'typically' hoặc 'generally' + verb đúng",
+          "Có range hoặc số liệu cụ thể (không vague)",
+          "Có caveat cho exception ('though larger ... can ...') để giữ accurate"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 câu mô tả xu hướng behavior của user/client segment (dùng 'tend to + V' + observation period).",
+        "sampleAnswer": "Enterprise customers in the financial services segment tend to request additional compliance reviews before any production data is touched, which usually adds 1-2 weeks to the onboarding timeline based on what we've seen in the last 6 deals.",
+        "evaluationCriteria": [
+          "Dùng 'tend to + V nguyên mẫu' đúng cấu trúc",
+          "Mô tả xu hướng cụ thể của 1 segment / nhóm",
+          "Có observation basis ('based on the last 6 deals' / 'over the past quarter') để xu hướng đáng tin"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 1 đoạn 2 câu trong sprint retro — câu 1 dùng 'X tends to + V' để identify pattern, câu 2 dùng 'we generally / typically + V' để propose adjustment.",
+        "sampleAnswer": "Looking at the last 5 sprints, integration tests tend to slip into the final 2 days, which compresses regression testing and creates Friday firefights. Going forward, we generally ship safer when integration work is closed by mid-sprint, so we are proposing to time-box it explicitly at day 5 of each sprint to protect the testing window.",
+        "evaluationCriteria": [
+          "Câu 1: 'tend to + V' identify 1 pattern cụ thể từ retro data",
+          "Câu 2: 'generally / typically + V' propose adjustment dựa trên xu hướng",
+          "2 câu có liên kết logic — pattern → adjustment, không rời rạc"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w15-d03",
+    "week": 15,
+    "day": 3,
+    "order": 73,
+    "title": "Làm mềm cường độ của nhận xét (somewhat / fairly / quite / a bit)",
+    "technicalName": "Intensity Hedging (Somewhat / Fairly / Quite / A Bit)",
+    "estimatedMinutes": 25,
+    "conceptMd": "Khi đưa ra **nhận xét tiêu cực hoặc khó nghe** (về code, scope, timeline, hoặc design của client), dùng **intensity hedge** để làm mềm — không pull punches nhưng cũng không gay gắt. Phase 2 PM cần thành thạo cấp độ này.\n\n**4 hedge cường độ phổ biến (từ nhẹ → mạnh hơn):**\n\n1. **A bit / a little + adjective** = nhẹ nhất, casual:\n   - *The current API response is **a bit slow** under peak load.*\n   - *That estimate feels **a little optimistic** to me.*\n\n2. **Somewhat + adjective** = neutral, formal hơn 'a bit':\n   - *The current architecture is **somewhat fragile** when traffic doubles.*\n\n3. **Fairly + adjective** = trung bình, formal:\n   - *The integration is **fairly complex** — we should budget extra time.*\n\n4. **Quite + adjective** = mạnh hơn các hedge trên (nhưng vẫn diplomatic):\n   - *This is **quite different** from what we discussed last week.* (= khá khác — push-back nhẹ)\n\n**Sức mạnh tone:**\n\n- *The plan is **bad**.* (gay gắt, tránh)\n- *The plan is **a bit risky**.* (nhẹ — push-back lịch sự)\n- *The plan is **somewhat risky**.* (neutral)\n- *The plan is **quite risky**.* (mạnh hơn — nhưng vẫn không gay gắt)\n- *The plan is **risky**.* (direct — OK với teammate, có thể harsh với client)\n\n**Pattern push-back diplomatic:**\n\n- *I think this approach might be **a bit overengineered** for the use case — could we simplify by ...?*\n- *The proposed timeline feels **somewhat tight** given the dependencies — would 1 extra sprint be feasible?*\n\n**Cẩn thận 'quite':**\n\n- US English: *quite good* = khá tốt (positive)\n- UK English: *quite good* = không tệ (lukewarm)\n- → Trong client communication quốc tế, dùng 'fairly' an toàn hơn.\n\n(tên kỹ thuật: Intensity Hedges — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "PR review feedback cho engineer khác — câu nào diplomatic nhất?",
+        "options": [
+          "This code is bad.",
+          "This implementation is a bit complex — could we extract the validation into a helper to make it easier to test?",
+          "Bad code.",
+          "Rewrite this."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'A bit + adjective + actionable suggestion' = push-back lịch sự, mentoring tone. Câu A,C,D đều gay gắt, không phù hợp PR review."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Push-back diplomatic với client về timeline — câu nào tốt nhất?",
+        "options": [
+          "Your timeline is impossible.",
+          "The proposed timeline feels somewhat tight given the security review dependency — would adding 1 extra sprint be feasible to absorb the risk?",
+          "We can't do it.",
+          "Timeline is bad."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Somewhat + tight + dependency + propose alternative' = diplomatic push-back với reasoning + collaborative ask. Câu A,C,D gay gắt."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "Engineering chat: 'The new spec is ___ ___ ___ from what we discussed last week — worth a quick sync to align?'",
+        "options": [
+          "quite different",
+          "very different",
+          "extremely different",
+          "totally different"
+        ],
+        "correctAnswer": 0,
+        "explanation": "'Quite different' = hedged push-back (flag khác biệt nhưng không over-react). 'Very/extremely/totally' khá gay gắt, có thể bị đọc là criticism."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Phân biệt sức mạnh tone: 'The estimate is optimistic' vs 'The estimate is a little optimistic.'",
+        "options": [
+          "Nghĩa giống hệt nhau.",
+          "Câu 1 = direct (OK với teammate, có thể harsh với client); Câu 2 = mềm hơn nhờ 'a little' hedge.",
+          "Câu 1 formal hơn câu 2.",
+          "Câu 2 sai grammar."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'A little / a bit' làm mềm tone đáng kể — khi đưa critique cho client/exec, hedge giúp giữ relationship."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Câu nào KHÔNG có hedge cường độ?",
+        "options": [
+          "The API is a bit slow under load.",
+          "The architecture is somewhat fragile.",
+          "The integration is fairly complex.",
+          "The system is broken."
+        ],
+        "correctAnswer": 3,
+        "explanation": "Câu D không có hedge — khẳng định trực tiếp 'broken'. 3 câu kia đều có a bit / somewhat / fairly để soften."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "Diplomatic critique cho client design: 'I think the proposed flow might be ___ ___ for the typical user — could we run a quick usability test before we commit?'",
+        "options": [
+          "a bit overengineered",
+          "extremely overengineered",
+          "totally overengineered",
+          "very much overengineered"
+        ],
+        "correctAnswer": 0,
+        "explanation": "'A bit + overengineered' = mềm + actionable next step. Câu B,C,D quá strong cho critique gửi client — risk relationship."
+      },
+      {
+        "id": "r7",
+        "type": "multiple-choice",
+        "question": "Trong international client comms, hedge nào AN TOÀN nhất khi muốn nói 'khá tốt'?",
+        "options": [
+          "Quite good (có thể bị hiểu khác giữa US/UK English)",
+          "Fairly good (neutral, ít gây hiểu lầm)",
+          "Pretty good (casual, không phù hợp formal)",
+          "Sort of good (vague)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "'Quite good' nghĩa khác giữa US (positive) và UK (lukewarm). 'Fairly good' = neutral và an toàn cho client quốc tế."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 câu PR review feedback hedged cho teammate (dùng 'a bit / a little + adjective' + actionable suggestion).",
+        "sampleAnswer": "This controller is a bit hard to follow with the nested conditions — would it be worth extracting the validation block into a separate function so the happy path reads more clearly?",
+        "evaluationCriteria": [
+          "Dùng 'a bit' hoặc 'a little' + adjective đúng tone PR review",
+          "Critique cụ thể (không vague 'this is bad')",
+          "Có actionable suggestion + tone hỏi mở ('would it be worth') chứ không demand"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 câu push-back diplomatic với client về scope/timeline (dùng 'somewhat' hoặc 'fairly' + adjective + propose alternative).",
+        "sampleAnswer": "The proposed Q4 scope feels fairly aggressive given the engineering capacity we have committed to the existing roadmap — could we look at moving the analytics workstream to Q1 so the team can focus on the must-have launch features first?",
+        "evaluationCriteria": [
+          "Dùng 'somewhat' hoặc 'fairly' + adjective đúng cho tone formal client comms",
+          "Push-back có reasoning cụ thể (capacity, dependency, risk)",
+          "Có propose alternative + invite collaboration, không chỉ từ chối"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 1 đoạn 2 câu trong design review với client — câu 1 dùng 'quite different' để flag concern, câu 2 kết hợp 'a bit + adj' và đề xuất bước tiếp theo.",
+        "sampleAnswer": "The latest mockups are quite different from the direction we aligned on in last week's review — particularly the move from a single-page checkout to a three-step wizard. The new flow may also be a bit confusing for returning customers who are used to the existing one-page experience, so could we set up a 30-minute walkthrough this week to align on the trade-offs before engineering scopes the rebuild?",
+        "evaluationCriteria": [
+          "Câu 1: dùng 'quite different' để flag concern + specifics (single-page → wizard)",
+          "Câu 2: dùng 'a bit + adjective' để soften critique về UX",
+          "Kết bằng propose collaborative next step ('could we set up a walkthrough') — không hard reject"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w15-d04",
+    "week": 15,
+    "day": 4,
+    "order": 74,
+    "title": "Mở đầu push-back lịch sự (I wonder if / I'm not sure but / it might be worth)",
+    "technicalName": "Polite Push-Back Openers",
+    "estimatedMinutes": 25,
+    "conceptMd": "Khi cần **disagree, push-back, hoặc raise concern với senior stakeholders** (client exec, manager, senior teammate), đừng nói thẳng — dùng **opener phrase** để mở cửa cho đối thoại. Đây là phong cách giao tiếp cấp senior PM.\n\n**5 opener phổ biến (từ nhẹ → trực tiếp hơn):**\n\n1. **I wonder if + clause** = mềm nhất, mở cửa cho thảo luận:\n   - *I **wonder if** we should validate the assumptions before committing to the timeline.*\n   - *I **wonder if** there's a way to phase this rollout to reduce risk.*\n\n2. **I'm not sure (that) + clause** = bày tỏ doubt mà không bác bỏ:\n   - *I'm **not sure** that approach will scale to our peak traffic — worth a load test first?*\n\n3. **It might be worth + V-ing** = đề xuất bằng cách gợi:\n   - *It **might be worth** running this by the security team before we ship.*\n\n4. **I'd be inclined to + V** = personal preference, không áp đặt:\n   - *I'**d be inclined to** delay the launch by a week to absorb the test failures.*\n\n5. **One concern I have is + clause** = direct hơn nhưng vẫn hedged:\n   - *One **concern I have is** that the new vendor doesn't have SOC 2.*\n\n**Pattern push-back đầy đủ (sandwich):**\n\n1. Acknowledge — *I understand the pressure to ship by Friday,*\n2. Opener + concern — *but I wonder if rushing the QA cycle would create more risk than it saves.*\n3. Propose — *Would it be feasible to ship Monday with a full test pass?*\n\n**Tránh:**\n\n- ❌ *You're wrong.* / *That won't work.* (direct disagreement)\n- ❌ *I disagree.* (OK trong team thân, harsh với client/exec)\n- ✅ *I wonder if + concern + alternative* (diplomatic push-back)\n\n**Bí quyết:** càng senior người nghe, càng cần opener — không phải để 'nịnh' mà để **mở dialogue** thay vì close it với disagreement trực tiếp.\n\n(tên kỹ thuật: Polite Push-Back Openers — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "Trong meeting với client CTO — push-back về 1 architectural decision. Câu nào diplomatic nhất?",
+        "options": [
+          "Your design won't scale.",
+          "I wonder if the proposed architecture will hold up at our projected peak — would it be worth running a load test before we commit?",
+          "I disagree with the design.",
+          "Bad design."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'I wonder if + concern + propose alternative' = diplomatic push-back chuẩn cho client exec. Câu A,C,D đều direct disagreement — risk relationship."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Trong sprint planning — express doubt về estimate của teammate (tone tôn trọng):",
+        "options": [
+          "That estimate is wrong.",
+          "I'm not sure that 3 days is enough for the auth refactor — would you be open to bumping it to 5 to absorb the unknowns?",
+          "Your estimate is too low.",
+          "I don't believe you."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'I'm not sure that + reason + would you be open to' = bày tỏ doubt + propose alternative + ask permission. Tôn trọng teammate."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "Pre-launch review: '___ ___ ___ ___ running this by the security team before we ship — the data flow touches PII for the first time.'",
+        "options": [
+          "It might be worth",
+          "It will worth",
+          "It is worth to",
+          "It might worth"
+        ],
+        "correctAnswer": 0,
+        "explanation": "'It might be worth + V-ing' = soft suggestion. Cấu trúc đúng có 'be' giữa 'might' và 'worth'."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Phân biệt: 'You're wrong about the timeline' vs 'I wonder if the timeline is realistic.' Sự khác biệt?",
+        "options": [
+          "Nghĩa giống nhau.",
+          "Câu 1 = direct disagreement (đóng dialogue); Câu 2 = opener mở dialogue với góc nhìn của mình.",
+          "Câu 1 polite hơn câu 2.",
+          "Cả 2 đều rude."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Direct 'you're wrong' đóng cửa dialogue. 'I wonder if' mở cửa thảo luận về góc nhìn — relationship stays intact."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Express personal preference diplomatically — câu nào tốt nhất?",
+        "options": [
+          "I want to delay the launch.",
+          "I'd be inclined to delay the launch by a week to absorb the test failures we're still seeing in staging.",
+          "Delay the launch.",
+          "Launch should be delayed."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'I'd be inclined to + V' = personal preference, không áp đặt + có reasoning. Mở dialogue thay vì command."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "Direct hơn nhưng vẫn hedged: '___ ___ ___ ___ ___ that the new vendor doesn't have SOC 2 — could we put compliance review on the critical path?'",
+        "options": [
+          "One concern I have is",
+          "I am very concerned that",
+          "One concern have I is",
+          "I have one concern is"
+        ],
+        "correctAnswer": 0,
+        "explanation": "'One concern I have is + clause' = direct hơn các opener khác nhưng vẫn hedged. Pattern chuẩn để raise concern formal."
+      },
+      {
+        "id": "r7",
+        "type": "multiple-choice",
+        "question": "Pattern sandwich push-back đầy đủ — câu nào tốt nhất?",
+        "options": [
+          "I understand the pressure to ship Friday, but I wonder if rushing the QA cycle would create more risk than it saves. Would it be feasible to ship Monday with a full test pass instead?",
+          "Friday is impossible.",
+          "We won't ship Friday.",
+          "You're rushing too much."
+        ],
+        "correctAnswer": 0,
+        "explanation": "Sandwich: acknowledge ('I understand') + opener + concern ('I wonder if') + propose alternative ('Would it be feasible'). Pattern senior PM chuẩn."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Viết 1 câu push-back lịch sự với senior teammate về estimate (dùng 'I'm not sure that + clause' + propose alternative).",
+        "sampleAnswer": "I'm not sure that 5 days is enough for the database migration given how many tables depend on the user schema — would you be open to extending it to 8 and pulling in someone to pair on the riskier joins?",
+        "evaluationCriteria": [
+          "Dùng 'I'm not sure that + clause' đúng để bày tỏ doubt",
+          "Có lý do cụ thể cho doubt (technical, dependency, history)",
+          "Propose alternative + ask permission ('would you be open to'), không demand"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 câu push-back diplomatic với client trong design review (dùng 'I wonder if...' + concern về user impact + propose validation step).",
+        "sampleAnswer": "I wonder if breaking the checkout into three steps might actually increase drop-off for returning users who are used to the one-page flow — would it be worth running a quick A/B test on a small segment before we commit engineering to the rebuild?",
+        "evaluationCriteria": [
+          "Dùng 'I wonder if + clause' để mở dialogue mềm",
+          "Concern cụ thể về business impact (drop-off, conversion, UX)",
+          "Propose validation step (A/B test, usability test) — actionable, không chỉ phàn nàn"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 1 đoạn sandwich push-back (3 câu) cho client exec: câu 1 acknowledge ('I understand...'), câu 2 dùng opener ('One concern I have is...' hoặc 'I'd be inclined to...'), câu 3 propose alternative diplomatic.",
+        "sampleAnswer": "I completely understand the pressure to launch before the trade show next month, and we are aligned on the importance of that date. One concern I have is that compressing the security review into 3 days may leave us exposed if any high-severity findings come up late in the cycle. I'd be inclined to propose either pushing the launch by one week with a full review, or going live with a limited beta to your top 5 customers first — which option might work better for your team?",
+        "evaluationCriteria": [
+          "Câu 1: acknowledge sự pressure / priority của client (không dismissive)",
+          "Câu 2: dùng 'One concern I have is' hoặc 'I'd be inclined to' để raise concern hedged",
+          "Câu 3: propose 2 alternatives cụ thể + invite client choice ('which option might work better')"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w15-d05",
+    "week": 15,
+    "day": 5,
+    "order": 75,
+    "title": "Tổng hợp Week 15 — từ chối lịch sự và escalation diplomatic",
+    "technicalName": "Week 15 Review — Diplomatic Communication Drill",
+    "estimatedMinutes": 30,
+    "conceptMd": "Tuần này tổng hợp toàn bộ **hedging toolkit** — đỉnh cao của Phase 2. Senior PM dùng hedging hằng ngày để **từ chối client mà không mất relationship, escalate problem mà không sound panic, và push-back scope mà vẫn collaborative**.\n\n**Decision tree hedging:**\n\n1. **Báo cáo trạng thái chưa chắc** → It seems / appears / looks like + clause\n2. **Mô tả xu hướng (không absolute)** → tends to / typically / generally\n3. **Critique mềm** → a bit / somewhat / fairly + adjective\n4. **Mở push-back** → I wonder if / I'm not sure that / It might be worth\n5. **Khả năng** (Week 10) → may / might / could + V\n6. **Đề xuất soft** → You might want to / We could consider\n\n**Pattern 1: Decline politely (từ chối client):**\n\n> *Thanks for the request. **It seems** the new scope might be **a bit larger** than what we can absorb this sprint without impacting the in-flight work. **I wonder if** we could phase it — ship the critical-path items now and the nice-to-haves next sprint?*\n\n**Pattern 2: Escalate gently (báo bad news cho exec):**\n\n> *Following up on the Q4 milestone: **it appears** we **may not be able to** hit the original date given the security review findings. **I'd be inclined to** propose a 2-week extension to absorb the remediation work safely. **Would you be open to** a 20-minute call this week to align on a revised timeline?*\n\n**Pattern 3: Deliver uncomfortable news (timeline miss / scope cut):**\n\n> *I want to be transparent: **it looks like** we **will not be able to** complete the analytics workstream by go-live. **One concern I have** is that rushing it would introduce instability. **It might be worth** considering shipping V1 without analytics and adding it in the first post-launch sprint — **would that be workable** for your team?*\n\n**Anti-pattern (Phase 1 amateur):**\n\n- ❌ *We can't do this scope. Won't make Friday. Bug is in your system.*\n- ✅ *We may struggle with this scope. It seems Friday will be tight. The issue appears to be on the integration side — let's debug together.*\n\n**Bí quyết Phase 2:** hedge **một** layer là đủ (đừng stack 3-4 hedge). 1 hedge + reasoning + alternative = professional. Stacked hedges = vague.\n\n(tên kỹ thuật: Week 15 Review — không cần nhớ)",
+    "recognizeExercises": [
+      {
+        "id": "r1",
+        "type": "multiple-choice",
+        "question": "Từ chối lịch sự client về scope tăng thêm — câu nào diplomatic nhất?",
+        "options": [
+          "We can't take more scope.",
+          "Thanks for the request. It seems the new scope might be a bit larger than what we can absorb this sprint — I wonder if we could phase it: critical-path items now, the rest next sprint?",
+          "No.",
+          "Scope is full."
+        ],
+        "correctAnswer": 1,
+        "explanation": "'It seems + a bit larger' (hedge) + 'I wonder if' (opener) + phase proposal = pattern decline diplomatic. Câu A,C,D đóng dialogue ngay."
+      },
+      {
+        "id": "r2",
+        "type": "multiple-choice",
+        "question": "Câu nào OVER-HEDGED (vague, yếu tone)?",
+        "options": [
+          "It seems the deploy may have possibly perhaps tended to maybe slow down a little bit.",
+          "It seems the deploy slowed down — average from 8 to 14 minutes over the last week.",
+          "The deploy appears to have slowed down.",
+          "It looks like the deploy is taking longer."
+        ],
+        "correctAnswer": 0,
+        "explanation": "Câu A stack quá nhiều hedge (seems + may have + possibly + perhaps + tended to + maybe + a little bit) = vague. Một hedge + data cụ thể (như câu B) là chuẩn."
+      },
+      {
+        "id": "r3",
+        "type": "fill-in-blank",
+        "question": "Escalation cho CTO: 'Following up on Q4: ___ ___ we ___ ___ ___ ___ hit the original date given the security findings. ___ ___ ___ ___ propose a 2-week extension to absorb remediation safely.'",
+        "options": [
+          "it appears / may not be able to / I'd be inclined to",
+          "it is / will not / I want to",
+          "it must / cannot / I demand to",
+          "it would / shall not / I propose to"
+        ],
+        "correctAnswer": 0,
+        "explanation": "'It appears' (hedge findings) + 'may not be able to' (diplomatic future inability) + 'I'd be inclined to' (personal preference, không áp đặt) = escalation diplomatic chuẩn."
+      },
+      {
+        "id": "r4",
+        "type": "multiple-choice",
+        "question": "Phase 1 amateur vs Phase 2 senior — câu nào Phase 2?",
+        "options": [
+          "We can't do this scope. Won't make Friday. Bug is in your system.",
+          "We may struggle with this scope. It seems Friday will be tight. The issue appears to be on the integration side — let's debug together.",
+          "Scope is impossible.",
+          "Your bug, your problem."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Phase 2: 'may + it seems + appears to be + let's debug together' = hedge + collaborative tone. Phase 1 amateur (A,C,D): direct, đóng dialogue, đẩy trách nhiệm."
+      },
+      {
+        "id": "r5",
+        "type": "multiple-choice",
+        "question": "Báo bad news cho client về timeline miss — câu nào tốt nhất?",
+        "options": [
+          "We will miss the deadline.",
+          "I want to be transparent: it looks like we may not be able to complete the analytics workstream by go-live. It might be worth considering shipping V1 without analytics and adding it in the first post-launch sprint — would that be workable for your team?",
+          "Deadline missed.",
+          "Sorry, late."
+        ],
+        "correctAnswer": 1,
+        "explanation": "Pattern: 'I want to be transparent' (frame) + 'it looks like + may not be able to' (hedge bad news) + 'it might be worth' (alternative) + 'would that be workable' (invite). Đầy đủ diplomatic."
+      },
+      {
+        "id": "r6",
+        "type": "fill-in-blank",
+        "question": "Push-back diplomatic về client design decision: 'I ___ ___ the three-step checkout might be ___ ___ for returning users — ___ ___ ___ ___ a quick A/B test before we commit?'",
+        "options": [
+          "wonder if / a bit confusing / would it be worth running",
+          "know that / very confusing / you must run",
+          "tell you / extremely confusing / run",
+          "demand that / totally confusing / run immediately"
+        ],
+        "correctAnswer": 0,
+        "explanation": "'I wonder if' (opener) + 'a bit confusing' (intensity hedge) + 'would it be worth running' (soft suggest action) = layered hedging tự nhiên."
+      },
+      {
+        "id": "r7",
+        "type": "multiple-choice",
+        "question": "Câu nào KHÔNG phù hợp tone Phase 2 (diplomatic)?",
+        "options": [
+          "It seems the issue is isolated to one tenant.",
+          "I wonder if we should validate the assumptions first.",
+          "The proposed timeline feels somewhat tight.",
+          "Your timeline is impossible — fix it."
+        ],
+        "correctAnswer": 3,
+        "explanation": "Câu D direct + command ('fix it') — không có hedge, không có collaborative tone. 3 câu kia đều dùng pattern hedging chuẩn."
+      },
+      {
+        "id": "r8",
+        "type": "multiple-choice",
+        "question": "Sandwich escalation cho exec — câu nào tốt nhất?",
+        "options": [
+          "We are completely aligned on the importance of the launch date, and the team has been pushing hard to hit it. One concern I have is that the open security findings may not be safely closeable in 3 days without rushing the testing — I'd be inclined to propose either a 1-week extension with full review or a limited beta launch with your top 5 customers. Would you be open to a quick call to decide which path fits best?",
+          "Launch will fail. Push it.",
+          "Security is blocking. Your problem.",
+          "Move launch."
+        ],
+        "correctAnswer": 0,
+        "explanation": "Sandwich: acknowledge ('completely aligned') + concern ('One concern I have is + may not') + propose 2 alternatives + invite ('Would you be open to'). Pattern senior PM cho escalation."
+      }
+    ],
+    "produceExercises": [
+      {
+        "id": "p1",
+        "prompt": "Rewrite cho diplomatic: 'We can't take more scope. Friday is impossible. Bug is in your system.'",
+        "sampleAnswer": "It seems the new scope might be a bit more than we can safely absorb this sprint without impacting the in-flight commitments — I wonder if we could phase it across two sprints? On Friday, it looks like the timeline will be quite tight given the open dependencies, so we may need to align on a revised target. And on the issue itself, the root cause appears to sit on the integration boundary — happy to jump on a debug session together and trace it end-to-end.",
+        "evaluationCriteria": [
+          "Sửa 'can't take' → 'seems ... a bit more than we can absorb + I wonder if + phase it'",
+          "Sửa 'Friday is impossible' → 'looks like ... quite tight + revised target'",
+          "Sửa 'Bug is in your system' → 'appears to sit on the integration boundary + happy to debug together' (no blame)"
+        ]
+      },
+      {
+        "id": "p2",
+        "prompt": "Viết 1 email từ chối lịch sự (3 câu) cho client khi họ yêu cầu thêm 1 tính năng vào sprint hiện tại — kết hợp 'It seems + a bit + I wonder if' và propose 2 alternatives.",
+        "sampleAnswer": "Thanks for flagging the export feature — it sounds genuinely valuable for your operations team. It seems adding it to the current sprint might be a bit risky, since the team is already at capacity finishing the reporting workstream we committed to in planning. I wonder if it would work to either include it in the next sprint as a top-priority story, or carve out a small spike this week to validate the technical approach so we can size it confidently — which option feels better for your team?",
+        "evaluationCriteria": [
+          "Câu 1: acknowledge value của request (không dismissive)",
+          "Câu 2: dùng 'It seems + a bit + risky/larger' + reasoning capacity",
+          "Câu 3: 'I wonder if' + propose 2 alternatives + invite client choice"
+        ]
+      },
+      {
+        "id": "p3",
+        "prompt": "Viết 1 email escalation đầy đủ (4-5 câu) cho client CTO báo bad news (timeline miss + security finding) — kết hợp tất cả hedging tools: it appears, may not be able to, somewhat, one concern I have is, I'd be inclined to, would you be open to.",
+        "sampleAnswer": "Hi [CTO], wanted to flag something proactively before our weekly sync. It appears the recent penetration test surfaced two high-severity findings in the payment integration that we are still investigating, and the remediation work is somewhat more involved than our initial assessment suggested. Based on what we are seeing today, we may not be able to hit the original go-live date of the 22nd without compressing testing in a way that would introduce additional risk. One concern I have is that releasing under pressure would undo the trust the recent stability work has built with your enterprise customers. I'd be inclined to propose either a 10-day extension to close the findings cleanly, or a limited launch to your internal users on the 22nd followed by general availability the following week — would you be open to a short call tomorrow to walk through both options and decide on a path together?",
+        "evaluationCriteria": [
+          "Có 'it appears' + 'may not be able to' (hedge findings + future inability)",
+          "Có 'somewhat' + 'one concern I have is' (intensity hedge + direct concern frame)",
+          "Có 'I'd be inclined to propose' + 'would you be open to' (personal preference + invite) + 2 alternatives cụ thể"
+        ]
+      }
+    ]
+  }
+]
