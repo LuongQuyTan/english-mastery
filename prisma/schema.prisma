@@ -1,0 +1,101 @@
+// Prisma schema for English Mastery
+// Reference: PRD section 5
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id        String   @id @default(cuid())
+  name      String   @default("Lương")
+  createdAt DateTime @default(now())
+
+  lessonProgress    LessonProgress[]
+  sentences         UserSentence[]
+  dailyActivity     DailyActivity[]
+  weeklyQuizResults WeeklyQuizResult[]
+}
+
+model Lesson {
+  id               String @id // e.g. "w01-d01"
+  week             Int
+  day              Int
+  order            Int    @unique // global order 1..120
+  title            String // functional Vietnamese name
+  technicalName    String // e.g. "Present Simple" (small text in UI)
+  conceptMd        String @db.Text
+  estimatedMinutes Int    @default(25)
+
+  // JSON arrays — schema described in seed README
+  recognizeExercises Json
+  produceExercises   Json
+
+  progress LessonProgress[]
+
+  @@index([week, day])
+}
+
+model LessonProgress {
+  id               String    @id @default(cuid())
+  userId           String
+  lessonId         String
+  conceptViewedAt  DateTime?
+  recognizeDoneAt  DateTime?
+  produceDoneAt    DateTime?
+  completedAt      DateTime?
+  timeSpentSeconds Int       @default(0)
+
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+  lesson Lesson @relation(fields: [lessonId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, lessonId])
+  @@index([userId])
+}
+
+model UserSentence {
+  id             String   @id @default(cuid())
+  userId         String
+  lessonId       String
+  exerciseId     String // id of the produce exercise
+  prompt         String   @db.Text
+  userAnswer     String   @db.Text
+  sampleAnswer   String   @db.Text
+  selfAssessment String // "pass" | "improve"
+  createdAt      DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, createdAt])
+  @@index([userId, lessonId])
+}
+
+model DailyActivity {
+  id               String   @id @default(cuid())
+  userId           String
+  date             DateTime @db.Date // date only
+  lessonsCompleted Int      @default(0)
+  totalMinutes     Int      @default(0)
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, date])
+  @@index([userId, date])
+}
+
+model WeeklyQuizResult {
+  id      String   @id @default(cuid())
+  userId  String
+  week    Int
+  score   Int // out of 10
+  takenAt DateTime @default(now())
+  answers Json // user's answers for review
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, week])
+}
