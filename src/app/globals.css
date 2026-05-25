@@ -2,25 +2,81 @@
 
 :root {
   --background: #ffffff;
-  --foreground: #171717;
+  --foreground: #18181b; /* zinc-900 */
+  --muted: #71717a; /* zinc-500 */
+  --muted-bg: #f4f4f5; /* zinc-100 */
+  --border: #e4e4e7; /* zinc-200 */
+  --primary: #4f46e5; /* indigo-600 */
+  --primary-hover: #4338ca; /* indigo-700 */
+  --accent: #10b981; /* emerald-500 */
+  --accent-soft: #d1fae5; /* emerald-100 */
+  --warning: #f59e0b; /* amber-500 */
+  --danger: #ef4444; /* red-500 */
+  --success-bg: #ecfdf5; /* emerald-50 */
+  --danger-bg: #fef2f2; /* red-50 */
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-muted-bg: var(--muted-bg);
+  --color-border: var(--border);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-warning: var(--warning);
+  --color-danger: var(--danger);
+  --color-success-bg: var(--success-bg);
+  --color-danger-bg: var(--danger-bg);
   --font-sans: var(--font-geist-sans);
+  --font-serif: ui-serif, Georgia, "Times New Roman", serif;
   --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Concept content — serif feel like reading a book */
+.prose-concept {
+  font-family: var(--font-serif);
+  font-size: 1.0625rem;
+  line-height: 1.7;
+  color: var(--foreground);
+}
+.prose-concept p { margin: 0 0 0.85em; }
+.prose-concept p:last-child { margin-bottom: 0; }
+.prose-concept strong { font-weight: 600; }
+.prose-concept em { font-style: italic; color: #3f3f46; }
+.prose-concept ul,
+.prose-concept ol { margin: 0.5em 0 1em 1.5em; }
+.prose-concept ul { list-style-type: disc; }
+.prose-concept ol { list-style-type: decimal; }
+.prose-concept li { margin-bottom: 0.3em; }
+.prose-concept code {
+  background: var(--muted-bg);
+  padding: 0.1em 0.35em;
+  border-radius: 4px;
+  font-family: var(--font-mono);
+  font-size: 0.88em;
+}
+.prose-concept blockquote {
+  border-left: 3px solid var(--border);
+  padding: 0.5em 1em;
+  margin: 1em 0;
+  color: var(--muted);
+  background: #fafafa;
+  border-radius: 0 4px 4px 0;
+}
+.prose-concept h1,
+.prose-concept h2,
+.prose-concept h3 {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  margin: 1.25em 0 0.5em;
 }
