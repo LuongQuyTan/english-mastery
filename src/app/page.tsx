@@ -89,18 +89,14 @@ export default async function Dashboard() {
           </Link>
           <Link
             href="/sentences"
-            className="inline-flex items-center gap-1.5 rounded-md px-3 py-1.5 hover:bg-muted-bg transition-colors text-muted"
-            aria-disabled="true"
-            title="Day 5"
+            className="inline-flex items-center gap-1.5 rounded-md px-3 py-1.5 hover:bg-muted-bg transition-colors"
           >
             <BookMarked className="h-4 w-4" />
             Sentences
           </Link>
           <Link
             href="/settings"
-            className="inline-flex items-center gap-1.5 rounded-md px-3 py-1.5 hover:bg-muted-bg transition-colors text-muted"
-            aria-disabled="true"
-            title="Day 5"
+            className="inline-flex items-center gap-1.5 rounded-md px-3 py-1.5 hover:bg-muted-bg transition-colors"
           >
             <SettingsIcon className="h-4 w-4" />
             Settings
